@@ -43,7 +43,7 @@ def rete(url, **_):
 
 def storia(i, n=3, ore=1):
     parola = ["alfa", "bravo", "charlie", "delta", "echo", "foxtrot", "golf", "hotel"][i]
-    return {"id": str(i), "t": f"{parola}uno {parola}due {parola}tre {parola}", "u": "https://x.it/" + str(i),
+    return {"ids": [str(i)], "t": f"{parola}uno {parola}due {parola}tre {parola}", "u": "https://x.it/" + str(i),
             "p": (ORA - timedelta(hours=ore)).isoformat(), "fonti": [{"f": str(k), "u": ""} for k in range(n)]}
 
 
@@ -64,8 +64,24 @@ class Prove(unittest.TestCase):
             self.assertEqual([f["nome"] for f in d["fonti"] if not f["ok"]], ["Lercio (satira)"])
             self.assertEqual(len(self.giro(base)["faceto"]), len(d["faceto"]))
 
-    def test_storie_diverse_restano_separate(self):
-        self.assertFalse(a.simili(a.parole("Trump incontra Putin a Budapest"), a.parole("Trump attacca la Cina sui chip")))
+    def test_limite_per_tema(self):
+        storie, stato, inviati = [storia(i) for i in range(6)], {}, []
+        for s in storie:
+            s["t"] = "Cuba " + s["t"]
+        for _ in range(4):
+            a.avvisa(storie, stato, IMP, ORA, lambda t: inviati.append(t) or True)
+        self.assertEqual(len(inviati), IMP["avvisi_massimi_per_tema"])
+
+    def test_storia_che_cresce_non_si_ripete(self):
+        s, stato, inviati = storia(0), {}, []
+        for ids in (["0"], ["9", "0"], ["9"]):
+            a.avvisa([{**s, "ids": ids}], stato, IMP, ORA, lambda t: inviati.append(t) or True)
+        self.assertEqual(len(inviati), 1)
+
+    def test_data_italiana_e_link_nel_guid(self):
+        x = b"<rss><item><title>T</title><guid>https://a.it/1</guid><pubDate>lun, 28 dic 2026 21:45:00 GMT</pubDate></item></rss>"
+        v = a.leggi_feed(x, "f", "serio", "c", ORA)
+        self.assertEqual((v[0]["u"], v[0]["p"][:16]), ("https://a.it/1", "2026-12-28T21:45"))
 
     def test_link_non_web_scartato(self):
         x = rss("Titolo").replace(b"https://", b"javascript:")

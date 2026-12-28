@@ -6,6 +6,7 @@ Solo libreria standard. Se una fonte non risponde, restano le sue ultime voci.
 import hashlib
 import html
 import json
+import math
 import os
 import re
 import sys
@@ -14,6 +15,7 @@ import unicodedata
 import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
+from collections import Counter
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from pathlib import Path
@@ -23,7 +25,7 @@ BASE = Path(__file__).resolve().parent
 ROMA = ZoneInfo("Europe/Rome")
 AGENTE = "Mozilla/5.0 (compatible; SerioEFaceto/1.0; lettore RSS personale)"
 ORE_MAX = {"serio": 36, "faceto": 72, "video": 24 * 14}
-MAX_PER_FONTE = 25
+MAX_PER_FONTE = 40
 VUOTE = set("""alla alle allo agli anche ancora ansa come con contro cosa dagli dal dalla dalle
 dallo degli dei del della delle dello dopo dove ecco era fra gli hanno nel nella nelle nello negli
 non per perche piu poi prima quando quello questa questo sia sono stata stati stato sua sue sugli sui
@@ -94,7 +96,7 @@ def quando(s):
     return (d if d.tzinfo else d.replace(tzinfo=timezone.utc)).astimezone(timezone.utc)
 
 
-def leggi_feed(dati, fonte, sezione, categoria, adesso):
+def leggi_feed(dati, fonte, sezione, categoria, adesso, escludi=None):
     voci = []
     for it in ET.fromstring(dati).iter():
         if nome(it) not in ("item", "entry"):
@@ -116,7 +118,7 @@ def leggi_feed(dati, fonte, sezione, categoria, adesso):
         link = url_ok(link or c.get("link")) or url_ok(c.get("guid"))
         titolo = testo(c.get("title"))
         data = quando(c.get("pubdate") or c.get("published") or c.get("updated") or c.get("date"))
-        if not (link and titolo and data):
+        if not (link and titolo and data) or (escludi and re.search(escludi, titolo, re.I)):
             continue
         if not re.fullmatch(r"[\w-]{11}", yt):
             yt = ""
@@ -151,14 +153,15 @@ def id_canale(canale, stato):
 
 def raccogli(conf, vecchie, stato, adesso):
     tutte, salute = [], []
-    lavori = [(f["nome"], f["sezione"], f["categoria"], lambda f=f: f["url"]) for f in conf["feed"]]
+    lavori = [(f["nome"], f["sezione"], f["categoria"], lambda f=f: f["url"], f.get("escludi"))
+              for f in conf["feed"]]
     lavori += [(y["nome"], "faceto", y["categoria"],
-                lambda y=y: "https://www.youtube.com/feeds/videos.xml?channel_id=" + id_canale(y, stato))
-               for y in conf["youtube"]]
-    for fonte, sezione, cat, trova_url in lavori:
+                lambda y=y: "https://www.youtube.com/feeds/videos.xml?channel_id=" + id_canale(y, stato),
+                y.get("escludi")) for y in conf["youtube"]]
+    for fonte, sezione, cat, trova_url, escludi in lavori:
         nuove, errore = [], ""
         try:
-            nuove = leggi_feed(scarica(trova_url()), fonte, sezione, cat, adesso)
+            nuove = leggi_feed(scarica(trova_url()), fonte, sezione, cat, adesso, escludi)
             if not nuove:
                 errore = "nessuna voce leggibile"
         except Exception as e:  # una fonte rotta non deve fermare le altre
@@ -176,33 +179,67 @@ def raccogli(conf, vecchie, stato, adesso):
 
 
 # ---------- stesso fatto su più testate ----------
-def parole(titolo):
-    s = unicodedata.normalize("NFKD", titolo.lower()).encode("ascii", "ignore").decode()
-    return {p[:6] for p in re.findall(r"[a-z0-9]{3,}", s) if p not in VUOTE}
+SOGLIA = 0.22  # più alta: unisce meno storie; più bassa: ne unisce di più
+SINONIMI = [(re.compile(r), f" {x} ") for r, x in (
+    (r"\bstati uniti\b|\bamerican\w+|\bstatunit\w+|\bwashington\b", "usa"),
+    (r"\bcuban\w+|\bavana\b", "cuba"),
+    (r"\bruss\w+|\bmosca\b|\bcremlino\b", "russia"),
+    (r"\bucrain\w+|\bkiev\b", "ucraina"),
+    (r"\bcines\w+|\bpechino\b", "cina"),
+    (r"\bisraelian\w+|\btel aviv\b", "israele"),
+    (r"\biranian\w+|\bteheran\b", "iran"),
+    (r"\b(attacc|raid|bombard|colpit)\w*", "attacco"))]
 
 
-def simili(a, b):
-    comuni = len(a & b)
-    return comuni >= 3 and comuni / min(len(a), len(b)) >= 0.5
+def parole(t):
+    t = re.sub(r"['’]", " ", t.lower())
+    t = unicodedata.normalize("NFKD", t).encode("ascii", "ignore").decode()
+    for r, x in SINONIMI:
+        t = r.sub(x, t)
+    return [p[:6] for p in re.findall(r"[a-z0-9]{3,}", t) if p not in VUOTE]
+
+
+def pesi(voci):
+    """Per ogni voce, parole pesate: il titolo conta di più, le parole comuni di meno."""
+    conti = []
+    for v in voci:
+        c = Counter(set(parole(v["t"])))
+        for p in set(parole(v["d"])):
+            c[p] += 0.4
+        conti.append(c)
+    frequenza = Counter(p for c in conti for p in c)
+    ris = []
+    for c in conti:
+        w = {p: n * math.log(1 + len(voci) / frequenza[p]) for p, n in c.items()}
+        norma = math.sqrt(sum(x * x for x in w.values())) or 1
+        ris.append({p: x / norma for p, x in w.items()})
+    return ris
 
 
 def raggruppa(voci):
+    voci = sorted(voci, key=lambda v: v["p"])
+    w = pesi(voci)
+
+    def vicinanza(i, gruppo):
+        return sum(sum(x * w[j].get(p, 0) for p, x in w[i].items()) for j in gruppo) / len(gruppo)
+
     gruppi = []
-    for v in sorted(voci, key=lambda v: v["p"], reverse=True):
-        w = parole(v["t"])
-        g = next((g for g in gruppi if any(simili(w, x) for x in g["w"])), None)
-        if g:
-            g["v"].append(v)
-            g["w"].append(w)
+    for i in range(len(voci)):
+        punti, g = max(((vicinanza(i, g), g) for g in gruppi), key=lambda x: x[0], default=(0, None))
+        if punti >= SOGLIA:
+            g.append(i)
         else:
-            gruppi.append({"v": [v], "w": [w]})
+            gruppi.append([i])
     storie = []
     for g in gruppi:
+        articoli = [voci[i] for i in reversed(g)]  # dal più recente
         fonti = {}
-        for v in g["v"]:
+        for v in articoli:
             fonti.setdefault(v["f"], v["u"])
-        capo = next((v for v in g["v"] if v["img"]), g["v"][0])
-        storie.append({**capo, "p": g["v"][0]["p"], "fonti": [{"f": f, "u": u} for f, u in fonti.items()]})
+        # Titolo dall'articolo più recente, foto dal primo che ne ha una
+        img = next((v["img"] for v in articoli if v["img"]), "")
+        storie.append({**articoli[0], "img": img, "ids": [v["id"] for v in articoli],
+                       "fonti": [{"f": f, "u": u} for f, u in fonti.items()]})
     return storie
 
 
@@ -225,23 +262,36 @@ def avvisa(storie, stato, imp, adesso, invia):
         return
     recente = (adesso - timedelta(hours=12)).isoformat()
 
-    def gia_detto(s):
-        return any(a["id"] == s["id"] or simili(parole(a["t"]), parole(s["t"])) for a in avvisi)
+    # Ricorda anche gli articoli che si aggiungono a una storia già segnalata
+    for s in storie:
+        for a in avvisi:
+            if set(a["ids"]) & set(s["ids"]):
+                a["ids"] = sorted(set(a["ids"]) | set(s["ids"]))
+    detti = lambda: {i for a in avvisi for i in a["ids"]}
+
+    # Temi che dominano la giornata: pochi avvisi ciascuno, il resto nel riepilogo
+    diffuse = Counter(p for s in storie for p in set(parole(s["t"])))
+    temi = {p for p, n in diffuse.items() if n >= max(4, len(storie) * 0.15)} - {"usa", "trump", "attacc"}
+
+    def tema_pieno(s):
+        return any(sum(a["giorno"] == oggi and t in parole(a["t"]) for a in avvisi)
+                   >= imp["avvisi_massimi_per_tema"] for t in temi & set(parole(s["t"])))
 
     def candidate():
+        gia = detti()
         return [s for s in storie if len(s["fonti"]) >= imp["testate_minime_per_avviso"]
-                and s["p"] >= recente and not gia_detto(s)]
+                and s["p"] >= recente and not gia & set(s["ids"])]
 
     for _ in range(imp["avvisi_massimi_per_giro"]):
         usati = sum(a["giorno"] == oggi for a in avvisi)
-        coda = candidate()
+        coda = [s for s in candidate() if not tema_pieno(s)]
         if not coda or usati >= imp["avvisi_massimi_al_giorno"]:
             break
         s = coda[0]
         nomi = ", ".join(f["f"] for f in s["fonti"])
         if not invia(f'<b>{html.escape(s["t"])}</b>\n{html.escape(nomi)}\n{html.escape(s["u"])}'):
             return
-        avvisi.append({"id": s["id"], "t": s["t"], "u": s["u"], "giorno": oggi,
+        avvisi.append({"ids": s["ids"], "t": s["t"], "u": s["u"], "giorno": oggi,
                        "quando": adesso.isoformat(timespec="seconds")})
 
     if ora >= imp["riepilogo_dalle"] and stato.get("riepilogo") != oggi:

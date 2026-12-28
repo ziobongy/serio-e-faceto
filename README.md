@@ -40,11 +40,11 @@ Senza questi valori l'app funziona lo stesso, ma non manda avvisi.
 Tutto è in `fonti.json`.
 
 - `testate_minime_per_avviso`: quante testate devono riportare lo stesso fatto. Il valore iniziale è 3 su 4. Con 2 arrivano più avvisi.
-- `avvisi_massimi_al_giorno`, `avvisi_massimi_per_giro`, orari di silenzio e del riepilogo serale (ora italiana).
-- `feed`: aggiungi un oggetto con nome, sezione (`serio` o `faceto`), categoria e URL.
+- `avvisi_massimi_al_giorno`, `avvisi_massimi_per_giro`, `avvisi_massimi_per_tema`, orari di silenzio e del riepilogo serale (ora italiana).
+- `feed`: aggiungi un oggetto con nome, sezione (`serio` o `faceto`), categoria e URL. Con `escludi` scarti i titoli che corrispondono a un’espressione regolare.
 - `youtube`: indica `handle` (come `@NomeCanale`) oppure `id` (inizia con `UC`).
 
-Due titoli contano come lo stesso fatto se hanno almeno tre parole importanti in comune, pari ad almeno metà del titolo più corto. È una regola semplice: ogni tanto unirà o separerà storie per errore. Si regola nella funzione `simili`.
+Lo script confronta titoli e sommari: le parole rare pesano di più, quelle comuni di meno. La sensibilità si regola con `SOGLIA` in `aggiorna.py`. Ogni tanto unirà o separerà storie per errore.
 
 ## Prova sul computer
 
