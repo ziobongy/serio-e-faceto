@@ -1,0 +1,24 @@
+{
+  "impostazioni": {
+    "testate_minime_per_avviso": 3,
+    "avvisi_massimi_al_giorno": 5,
+    "avvisi_massimi_per_giro": 2,
+    "silenzio_dalle": "23:00",
+    "silenzio_alle": "07:30",
+    "riepilogo_dalle": "20:00"
+  },
+  "feed": [
+    {"nome": "ANSA", "sezione": "serio", "categoria": "Mondo", "url": "https://www.ansa.it/sito/notizie/mondo/mondo_rss.xml"},
+    {"nome": "Sky TG24", "sezione": "serio", "categoria": "Mondo", "url": "https://tg24.sky.it/rss/tg24_mondo.xml"},
+    {"nome": "AGI", "sezione": "serio", "categoria": "Mondo", "url": "https://www.agi.it/estero/rss"},
+    {"nome": "Il Post", "sezione": "serio", "categoria": "Attualità", "url": "https://www.ilpost.it/feed/"},
+    {"nome": "Biccy", "sezione": "faceto", "categoria": "Gossip e TV", "url": "https://www.biccy.it/feed/"},
+    {"nome": "Davide Maggio", "sezione": "faceto", "categoria": "Gossip e TV", "url": "https://www.davidemaggio.it/feed"},
+    {"nome": "Lercio (satira)", "sezione": "faceto", "categoria": "Satira", "url": "https://www.lercio.it/feed/"}
+  ],
+  "youtube": [
+    {"nome": "Comedy Central Italia", "categoria": "Comici italiani", "handle": "@ComedyCentralItalia"},
+    {"nome": "Comedy Central Stand-Up", "categoria": "Comici dal mondo", "id": "UCtw7q4SyOeoCwM1i_3x8lDg"},
+    {"nome": "Dry Bar Comedy", "categoria": "Comici dal mondo", "handle": "@DryBarComedy"}
+  ]
+}
