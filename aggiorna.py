@@ -77,7 +77,13 @@ def url_ok(u):
     return u if re.match(r"https?://", u) else ""
 
 
+MESI = dict(zip("gen mag giu lug ago set ott dic".split(), "Jan May Jun Jul Aug Sep Oct Dec".split()))
+
+
 def quando(s):
+    # Alcuni feed scrivono la data in italiano: "lun, 28 dic 2026 21:45:00 GMT"
+    s = re.sub(r"^\s*\w{3},\s*", "", s or "")
+    s = re.sub(r"\b(" + "|".join(MESI) + r")\b", lambda m: MESI[m[1].lower()], s, flags=re.I)
     try:
         d = parsedate_to_datetime(s)
     except (TypeError, ValueError):
@@ -107,7 +113,7 @@ def leggi_feed(dati, fonte, sezione, categoria, adesso):
                 yt = (el.text or "").strip()
             elif n not in c and el.text:
                 c[n] = el.text
-        link = url_ok(link or c.get("link"))
+        link = url_ok(link or c.get("link")) or url_ok(c.get("guid"))
         titolo = testo(c.get("title"))
         data = quando(c.get("pubdate") or c.get("published") or c.get("updated") or c.get("date"))
         if not (link and titolo and data):
@@ -122,7 +128,10 @@ def leggi_feed(dati, fonte, sezione, categoria, adesso):
             "u": link, "p": min(data, adesso).isoformat(timespec="seconds"),
             "img": url_ok(img).replace("http://", "https://"), "yt": yt})
     voci.sort(key=lambda v: v["p"], reverse=True)
-    return voci[:MAX_PER_FONTE]
+    uniche = {}
+    for v in voci:  # certi feed ripetono la stessa notizia con link diversi
+        uniche.setdefault(v["t"], v)
+    return list(uniche.values())[:MAX_PER_FONTE]
 
 
 def id_canale(canale, stato):
@@ -156,8 +165,8 @@ def raccogli(conf, vecchie, stato, adesso):
             errore = f"{type(e).__name__}: {e}"[:140]
         if errore:
             print(f"::warning::{fonte}: {errore}")
-        visti = {v["id"] for v in nuove}
-        nuove += [v for v in vecchie if v["f"] == fonte and v["id"] not in visti]
+        visti = {v["id"] for v in nuove} | {v["t"] for v in nuove}
+        nuove += [v for v in vecchie if v["f"] == fonte and v["id"] not in visti and v["t"] not in visti]
         for v in nuove:
             limite = ORE_MAX["video" if v["yt"] else sezione]
             if adesso - datetime.fromisoformat(v["p"]) <= timedelta(hours=limite):

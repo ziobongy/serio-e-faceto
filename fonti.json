@@ -11,7 +11,8 @@
     {"nome": "ANSA", "sezione": "serio", "categoria": "Mondo", "url": "https://www.ansa.it/sito/notizie/mondo/mondo_rss.xml"},
     {"nome": "Sky TG24", "sezione": "serio", "categoria": "Mondo", "url": "https://tg24.sky.it/rss/tg24_mondo.xml"},
     {"nome": "AGI", "sezione": "serio", "categoria": "Mondo", "url": "https://www.agi.it/estero/rss"},
-    {"nome": "Il Post", "sezione": "serio", "categoria": "Attualità", "url": "https://www.ilpost.it/feed/"},
+    {"nome": "Fanpage", "sezione": "serio", "categoria": "Mondo", "url": "https://www.fanpage.it/esteri/feed/"},
+    {"nome": "Euronews", "sezione": "serio", "categoria": "Mondo", "url": "https://it.euronews.com/rss?level=theme&name=news"},
     {"nome": "Biccy", "sezione": "faceto", "categoria": "Gossip e TV", "url": "https://www.biccy.it/feed/"},
     {"nome": "Davide Maggio", "sezione": "faceto", "categoria": "Gossip e TV", "url": "https://www.davidemaggio.it/feed"},
     {"nome": "Lercio (satira)", "sezione": "faceto", "categoria": "Satira", "url": "https://www.lercio.it/feed/"}
