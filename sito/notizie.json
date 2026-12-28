@@ -1,21 +1,63 @@
 {
- "aggiornato": "2026-12-28T23:46:08+00:00",
+ "aggiornato": "2026-12-28T23:48:28+00:00",
  "serio": [
   {
-   "id": "a2eebc109dd8",
+   "id": "e06f94a3f788",
    "s": "serio",
    "c": "Mondo",
    "f": "AGI",
-   "t": "Gaesa, il colosso economico di Cuba nel mirino degli Usa",
-   "d": "È uno dei principali pilastri dell'economia di Cuba, controlla attività strategiche che spaziano dal turismo alla finanza ed è da anni nel mirino delle…",
-   "u": "https://www.agi.it/estero/news/2026-12-28/cuba-gaesa-colosso-mirino-usa-40696592/",
-   "p": "2026-12-28T23:24:00+00:00",
-   "img": "https://images.agi.it/pictures/agi/agi/2026/12/28/131729386-61aaf59b-0505-494b-813b-703da28ec5a3.jpg",
+   "t": "Esuli in festa a Miami dopo il raid Usa sull'Avana",
+   "d": "AGI - Esuli e immigrati cubani sono scesi in strada in Florida per festeggiare l'attacco degli Stati Uniti all'Avana. Le tv americane hanno mostrato numerose…",
+   "u": "https://www.agi.it/estero/news/2026-12-28/cuba-miami-esuli-festa-40695099/",
+   "p": "2026-12-28T23:48:28+00:00",
+   "img": "https://images.agi.it/pictures/agi/agi/2026/12/28/115134479-5d3a17a5-85ea-4d61-8e29-219bb9bbde4b.jpg",
    "yt": "",
    "fonti": [
     {
+     "f": "Sky TG24",
+     "u": "https://tg24.sky.it/mondo/video/2026/12/29/attacco-a-cuba-riunione-consiglio-di-sicurezza-onu-1150223"
+    },
+    {
+     "f": "ANSA",
+     "u": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/riunione-di-emergenza-del-consiglio-sicurezza-onu-su-cuba-domani_6a923425-eab2-403f-8514-6ae846f59bd4.html"
+    },
+    {
      "f": "AGI",
-     "u": "https://www.agi.it/estero/news/2026-12-28/cuba-gaesa-colosso-mirino-usa-40696592/"
+     "u": "https://www.agi.it/estero/news/2026-12-28/cuba-miami-esuli-festa-40695099/"
+    },
+    {
+     "f": "Euronews",
+     "u": "https://it.euronews.com/video/2026/12/28/miami-little-havana-in-festa-per-i-raid-militari-usa-contro-cuba"
+    }
+   ]
+  },
+  {
+   "id": "22b2695bd898",
+   "s": "serio",
+   "c": "Mondo",
+   "f": "AGI",
+   "t": "Cuba è l'ottavo Paese attaccato da Trump da inizio mandato",
+   "d": "AGI - Dal suo ritorno alla Casa Bianca, Donald Trump ha autorizzato o promosso operazioni militari statunitensi in almeno otto Paesi: Yemen , Siria , Iran…",
+   "u": "https://www.agi.it/estero/news/2026-12-28/numero-paesi-attaccati-trump-40695954/",
+   "p": "2026-12-28T23:48:28+00:00",
+   "img": "https://images.agi.it/pictures/agi/agi/2026/12/28/125256786-3cde239a-35fd-4756-94b3-d1e6a89db4aa.jpg",
+   "yt": "",
+   "fonti": [
+    {
+     "f": "Sky TG24",
+     "u": "https://tg24.sky.it/mondo/video/2026/12/29/attacco-cuba-trump-1150221"
+    },
+    {
+     "f": "Euronews",
+     "u": "https://it.euronews.com/2026/12/28/trump-accusa-cuba-lisola-usata-come-base-di-spionaggio-per-anni-lavana-rompe-relazioni-dip"
+    },
+    {
+     "f": "ANSA",
+     "u": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/28/trump-cuba-usata-come-base-di-spionaggio-ha-dato-rifugio-ai-nostri-nemici_75576d00-26de-46ca-9329-b3c780dd8f35.html"
+    },
+    {
+     "f": "AGI",
+     "u": "https://www.agi.it/estero/news/2026-12-28/numero-paesi-attaccati-trump-40695954/"
     }
    ]
   },
@@ -34,6 +76,168 @@
     {
      "f": "AGI",
      "u": "https://www.agi.it/estero/news/2026-12-28/trump-cuba-ragioni-attacco-40699223/"
+    },
+    {
+     "f": "Sky TG24",
+     "u": "https://tg24.sky.it/mondo/video/2026/12/28/attacco-usa-cuba-diaz-canel-1150212"
+    },
+    {
+     "f": "ANSA",
+     "u": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/diaz-canel-non-attaccheremo-mai-gli-usa-ma-non-rinunciamo-a-diritto_e7b05538-cb7c-4d87-8646-916fcd466ea6.html"
+    }
+   ]
+  },
+  {
+   "id": "5029cea02bd4",
+   "s": "serio",
+   "c": "Mondo",
+   "f": "Sky TG24",
+   "t": "Guerra Ucraina, Stubb: Putin ha riconosciuto violazione missile per malfunzionamento",
+   "d": "Il presidente finlandese ha avuto un colloquio telefonico con Putin in merito alla violazione dello spazio aereo finlandese del 23 dicembre. Secondo Helsinki…",
+   "u": "https://tg24.sky.it/mondo/2026/12/28/guerra-ucraina-russia-ultime-notizie-diretta",
+   "p": "2026-12-28T23:48:28+00:00",
+   "img": "",
+   "yt": "",
+   "fonti": [
+    {
+     "f": "Sky TG24",
+     "u": "https://tg24.sky.it/mondo/2026/12/28/guerra-ucraina-russia-ultime-notizie-diretta"
+    },
+    {
+     "f": "ANSA",
+     "u": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/28/stubb-sente-putin-ha-riconosciuto-violazione-missile-per-malfunzionamento_daf576e1-294b-4c62-85cf-5c8f5892dfcb.html"
+    }
+   ]
+  },
+  {
+   "id": "a16677a519c4",
+   "s": "serio",
+   "c": "Mondo",
+   "f": "AGI",
+   "t": "Missile russo nello spazio aereo finlandese, Putin adesso ammette la violazione",
+   "d": "AGI - Il presidente russo Vladimir Putin ha ammesso che un missile (seguito il 23 dicembre per 35 minuti da caccia F/A-18 Hornet, prima di essere intercettato…",
+   "u": "https://www.agi.it/estero/news/2026-12-28/missile-russo-finlandia-putin-40701205/",
+   "p": "2026-12-28T23:46:51+00:00",
+   "img": "https://images.agi.it/pictures/agi/agi/2026/12/28/164028286-7601b96f-140c-4203-93d4-7da21a7483a7.jpg",
+   "yt": "",
+   "fonti": [
+    {
+     "f": "Sky TG24",
+     "u": "https://tg24.sky.it/mondo/video/2026/12/28/putin-stubb-russia-finlandia-1150220"
+    },
+    {
+     "f": "AGI",
+     "u": "https://www.agi.it/estero/news/2026-12-28/missile-russo-finlandia-putin-40701205/"
+    }
+   ]
+  },
+  {
+   "id": "a2eebc109dd8",
+   "s": "serio",
+   "c": "Mondo",
+   "f": "AGI",
+   "t": "Gaesa, il colosso economico di Cuba nel mirino degli Usa",
+   "d": "È uno dei principali pilastri dell'economia di Cuba, controlla attività strategiche che spaziano dal turismo alla finanza ed è da anni nel mirino delle…",
+   "u": "https://www.agi.it/estero/news/2026-12-28/cuba-gaesa-colosso-mirino-usa-40696592/",
+   "p": "2026-12-28T23:24:00+00:00",
+   "img": "https://images.agi.it/pictures/agi/agi/2026/12/28/131729386-61aaf59b-0505-494b-813b-703da28ec5a3.jpg",
+   "yt": "",
+   "fonti": [
+    {
+     "f": "AGI",
+     "u": "https://www.agi.it/estero/news/2026-12-28/cuba-gaesa-colosso-mirino-usa-40696592/"
+    },
+    {
+     "f": "Euronews",
+     "u": "https://it.euronews.com/2026/12/28/gaesa-il-colosso-economico-controllato-dai-militari-che-gli-usa-vogliono-colpire-a-cuba"
+    }
+   ]
+  },
+  {
+   "id": "89b93d119280",
+   "s": "serio",
+   "c": "Mondo",
+   "f": "AGI",
+   "t": "Elezioni in Serbia: Radomir Saicic è il nuovo presidente",
+   "d": "AGI - Il sessantacinquenne professore di chimica Radomir Saicic il nuovo presidente della Serbia . Lo rende noto la Lista Studentesca, che lo aveva candidato…",
+   "u": "https://www.agi.it/estero/news/2026-12-27/elezioni-serbia-saicic-presidente-40677509/",
+   "p": "2026-12-28T15:39:44+00:00",
+   "img": "https://images.agi.it/pictures/agi/agi/2026/12/27/210324973-93bfc52e-0009-44fd-af7b-34bd9e45dbe7.jpg",
+   "yt": "",
+   "fonti": [
+    {
+     "f": "Sky TG24",
+     "u": "https://tg24.sky.it/mondo/video/2026/12/28/serbia-il-candidato-degli-studenti-eletto-presidente-1150137"
+    },
+    {
+     "f": "Euronews",
+     "u": "https://it.euronews.com/2026/12/28/serbia-saicic-del-movimento-studentesco-vince-le-presidenziali-saro-presidente-per-tutti"
+    },
+    {
+     "f": "AGI",
+     "u": "https://www.agi.it/estero/news/2026-12-27/elezioni-serbia-saicic-presidente-40677509/"
+    }
+   ]
+  },
+  {
+   "id": "e406ffd216e1",
+   "s": "serio",
+   "c": "Mondo",
+   "f": "Sky TG24",
+   "t": "Cuba, il raid di Trump e l'insofferenza MAGA",
+   "d": "Da quasi settant'anni gli Stati Uniti sperano di rovesciare il regime dell'Avana. Con Trump, però, il dossier Cuba assume anche altri significati, in linea con…",
+   "u": "https://tg24.sky.it/mondo/video/2026/12/28/cuba-raid-trump-maga-1150201",
+   "p": "2026-12-28T20:38:44+00:00",
+   "img": "",
+   "yt": "",
+   "fonti": [
+    {
+     "f": "Sky TG24",
+     "u": "https://tg24.sky.it/mondo/video/2026/12/28/cuba-raid-trump-maga-1150201"
+    },
+    {
+     "f": "Euronews",
+     "u": "https://it.euronews.com/2026/12/28/cuba-lue-chiede-a-trump-massima-moderazione-e-rispetto-del-diritto-internazionale-dopo-il-"
+    }
+   ]
+  },
+  {
+   "id": "95efc4bb8e83",
+   "s": "serio",
+   "c": "Mondo",
+   "f": "Sky TG24",
+   "t": "Trump attacca anche Macron: \"Perché si occupa di Cuba? Pensi alla rivoluzione in Francia\"",
+   "d": "Il presidente americano replica al post del suo omologo francese che aveva criticato l'intervento degli Usa sull'isola perché \"contrario al diritto…",
+   "u": "https://tg24.sky.it/mondo/2026/12/28/attacco-cuba-scontro-trump-macron",
+   "p": "2026-12-28T19:42:30+00:00",
+   "img": "",
+   "yt": "",
+   "fonti": [
+    {
+     "f": "Sky TG24",
+     "u": "https://tg24.sky.it/mondo/2026/12/28/attacco-cuba-scontro-trump-macron"
+    },
+    {
+     "f": "ANSA",
+     "u": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/28/trump-macron-si-occupi-della-rivoluzione-in-corso-in-francia-non-di-cuba_44e4e92d-6ef1-4c6f-b61c-8accec1826d6.html"
+    }
+   ]
+  },
+  {
+   "id": "3bb4bc882ea0",
+   "s": "serio",
+   "c": "Mondo",
+   "f": "Sky TG24",
+   "t": "Guerra Iran, Teheran: \"Attacco Usa a Cuba è violazione del diritto internazionale\"",
+   "d": "\"Condanniamo l'aggressione militare degli Stati Uniti contro Cuba\", ha affermato il portavoce del ministero degli Esteri dell'Iran Esmaeil Baghaei. Intanto…",
+   "u": "https://tg24.sky.it/mondo/2026/12/28/guerra-iran-usa-trump-news-diretta",
+   "p": "2026-12-28T23:48:28+00:00",
+   "img": "",
+   "yt": "",
+   "fonti": [
+    {
+     "f": "Sky TG24",
+     "u": "https://tg24.sky.it/mondo/2026/12/28/guerra-iran-usa-trump-news-diretta"
     }
    ]
   },
@@ -56,60 +260,200 @@
    ]
   },
   {
-   "id": "c9d56d172b2d",
+   "id": "7aa90d03eea5",
    "s": "serio",
    "c": "Mondo",
-   "f": "AGI",
-   "t": "Gli Usa attaccano Cuba. Trump: \"Li abbiamo avvertiti e abbiamo cancellato il loro arsenale...",
-   "d": "AGI - \"Le Forze armate e il Comando Sud degli Stati Uniti (United States Southern Command) hanno sferrato un attacco di precisione contro Cuba per eliminare il…",
-   "u": "https://www.agi.it/estero/news/2026-12-28/cuba-trump-attacco-droni-missili-40685004/",
-   "p": "2026-12-28T14:45:58+00:00",
-   "img": "https://images.agi.it/pictures/agi/agi/2026/12/28/133820483-885121bb-3240-4862-a492-fb615b019c93.jpg",
-   "yt": "",
-   "fonti": [
-    {
-     "f": "ANSA",
-     "u": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/28/dem-spingono-per-limpeachment-contro-trump-dopo-lattacco-a-cuba_0e085fc1-fee9-439f-bbc3-85d60f492050.html"
-    },
-    {
-     "f": "AGI",
-     "u": "https://www.agi.it/estero/news/2026-12-28/cuba-trump-attacco-droni-missili-40685004/"
-    }
-   ]
-  },
-  {
-   "id": "b251118d9864",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "ANSA",
-   "t": "Riunione di emergenza del consiglio Sicurezza Onu su Cuba domani",
-   "d": "Alle 16 ora italiana. Lo ha annunciato la missione russa presso le Nazionui Unite",
-   "u": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/riunione-di-emergenza-del-consiglio-sicurezza-onu-su-cuba-domani_6a923425-eab2-403f-8514-6ae846f59bd4.html",
-   "p": "2026-12-28T20:34:13+00:00",
+   "f": "Sky TG24",
+   "t": "Attacco a Cuba, Díaz-Canel davanti all’ambasciata Usa: “Non siamo un minaccia”",
+   "d": "Il presidente cubano ha radunato migliaia di manifestanti davanti all’ambasciata statunitense all’Avana, assicurando che il popolo cubano non si arrenderà. Ha…",
+   "u": "https://tg24.sky.it/mondo/2026/12/28/cuba-attacco-usa-diaz-canel",
+   "p": "2026-12-28T21:36:53+00:00",
    "img": "",
    "yt": "",
    "fonti": [
     {
-     "f": "ANSA",
-     "u": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/riunione-di-emergenza-del-consiglio-sicurezza-onu-su-cuba-domani_6a923425-eab2-403f-8514-6ae846f59bd4.html"
+     "f": "Sky TG24",
+     "u": "https://tg24.sky.it/mondo/2026/12/28/cuba-attacco-usa-diaz-canel"
     }
    ]
   },
   {
-   "id": "1d9366a4ca96",
+   "id": "a126882b9c6e",
    "s": "serio",
    "c": "Mondo",
-   "f": "ANSA",
-   "t": "Díaz-Canel, 'non attaccheremo mai gli Usa ma non rinunciamo a diritto a difenderci'",
-   "d": "Così il presidente di Cuba in un video pubblicato sui social",
-   "u": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/diaz-canel-non-attaccheremo-mai-gli-usa-ma-non-rinunciamo-a-diritto_e7b05538-cb7c-4d87-8646-916fcd466ea6.html",
-   "p": "2026-12-28T18:59:01+00:00",
+   "f": "Sky TG24",
+   "t": "Cuba, arsenale rudimentale ma temibile per guerra ibrida",
+   "d": "Il presidente Trump ha citato il crescente arsenale militare cubano come ragione principale dell'attacco. Ma dalle informazioni a disposizione, siamo ben…",
+   "u": "https://tg24.sky.it/mondo/video/2026/12/28/cuba-arsenale-1150202",
+   "p": "2026-12-28T20:38:43+00:00",
    "img": "",
    "yt": "",
    "fonti": [
     {
-     "f": "ANSA",
-     "u": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/diaz-canel-non-attaccheremo-mai-gli-usa-ma-non-rinunciamo-a-diritto_e7b05538-cb7c-4d87-8646-916fcd466ea6.html"
+     "f": "Sky TG24",
+     "u": "https://tg24.sky.it/mondo/video/2026/12/28/cuba-arsenale-1150202"
+    }
+   ]
+  },
+  {
+   "id": "8f4d0af94887",
+   "s": "serio",
+   "c": "Mondo",
+   "f": "Euronews",
+   "t": "Kashmir, la nevicata più intensa del decennio blocca viaggi e servizi",
+   "d": "Le abbondanti nevicate a Srinagar, nel Kashmir amministrato dall'India, hanno danneggiato veicoli e una houseboat, interrotto l'elettricità e bloccato turisti…",
+   "u": "https://it.euronews.com/video/2026/12/28/kashmir-la-nevicata-piu-intensa-del-decennio-blocca-viaggi-e-servizi",
+   "p": "2026-12-28T20:08:49+00:00",
+   "img": "",
+   "yt": "",
+   "fonti": [
+    {
+     "f": "Euronews",
+     "u": "https://it.euronews.com/video/2026/12/28/kashmir-la-nevicata-piu-intensa-del-decennio-blocca-viaggi-e-servizi"
+    }
+   ]
+  },
+  {
+   "id": "76a3cfbeb149",
+   "s": "serio",
+   "c": "Mondo",
+   "f": "Sky TG24",
+   "t": "Cuba dopo l'attacco Usa, le macerie degli edifici colpiti a L'Avana. FOTO",
+   "d": "Gli Stati Uniti hanno preso di mira obiettivi \"di precisione\", come ha spiegato il presidente Trump, tra cui il complesso industriale-militare (EMI), noto come…",
+   "u": "https://tg24.sky.it/mondo/2026/12/28/cuba-attacco-trump-stati-uniti-foto",
+   "p": "2026-12-28T19:55:00+00:00",
+   "img": "",
+   "yt": "",
+   "fonti": [
+    {
+     "f": "Sky TG24",
+     "u": "https://tg24.sky.it/mondo/2026/12/28/cuba-attacco-trump-stati-uniti-foto"
+    }
+   ]
+  },
+  {
+   "id": "e07820ee74e9",
+   "s": "serio",
+   "c": "Mondo",
+   "f": "Euronews",
+   "t": "Istanbul, demolizione controllata fallisce: palazzo crolla sull'autostrada E-5",
+   "d": "Un edificio di 11 piani è crollato verso la trafficata autostrada E-5 di Istanbul durante lavori di demolizione lunedì 28 dicembre 2026. Diversi veicoli sono…",
+   "u": "https://it.euronews.com/video/2026/12/28/istanbul-demolizione-controllata-fallisce-palazzo-crolla-sullautostrada-e-5",
+   "p": "2026-12-28T19:45:45+00:00",
+   "img": "",
+   "yt": "",
+   "fonti": [
+    {
+     "f": "Euronews",
+     "u": "https://it.euronews.com/video/2026/12/28/istanbul-demolizione-controllata-fallisce-palazzo-crolla-sullautostrada-e-5"
+    }
+   ]
+  },
+  {
+   "id": "0ddbb27e6188",
+   "s": "serio",
+   "c": "Mondo",
+   "f": "Sky TG24",
+   "t": "Il bombardamento a Cuba: l'operazione Usa nel dettaglio",
+   "d": "Un'operazione mirata quella americana su Cuba, per distruggere una base in cui venivano - secondo Trump - assemblati e testati velivoli senza pilota…",
+   "u": "https://tg24.sky.it/mondo/video/2026/12/28/attacco-cuba-operazione-usa-1150189",
+   "p": "2026-12-28T19:39:20+00:00",
+   "img": "",
+   "yt": "",
+   "fonti": [
+    {
+     "f": "Sky TG24",
+     "u": "https://tg24.sky.it/mondo/video/2026/12/28/attacco-cuba-operazione-usa-1150189"
+    }
+   ]
+  },
+  {
+   "id": "2616987991c7",
+   "s": "serio",
+   "c": "Mondo",
+   "f": "Sky TG24",
+   "t": "Attacco a Cuba, ministro degli Esteri: \"Patria o morte\"",
+   "d": "",
+   "u": "https://tg24.sky.it/mondo/video/2026/12/28/attacco-cuba-ministro-degli-esteri-1150194",
+   "p": "2026-12-28T19:39:20+00:00",
+   "img": "",
+   "yt": "",
+   "fonti": [
+    {
+     "f": "Sky TG24",
+     "u": "https://tg24.sky.it/mondo/video/2026/12/28/attacco-cuba-ministro-degli-esteri-1150194"
+    }
+   ]
+  },
+  {
+   "id": "dfe0e8593526",
+   "s": "serio",
+   "c": "Mondo",
+   "f": "Sky TG24",
+   "t": "Ucraina accusa Mosca: \"Pronta a massicci attacchi\"",
+   "d": "Colloquio telefonico tra Putin e Stubb durante il quale il presidente russo ammette la violazione dello spazio aereo finlandese del 23 dicembre. Zelensky…",
+   "u": "https://tg24.sky.it/mondo/video/2026/12/28/ucraina-intelligence-attacchi-russia-1150193",
+   "p": "2026-12-28T19:24:17+00:00",
+   "img": "",
+   "yt": "",
+   "fonti": [
+    {
+     "f": "Sky TG24",
+     "u": "https://tg24.sky.it/mondo/video/2026/12/28/ucraina-intelligence-attacchi-russia-1150193"
+    }
+   ]
+  },
+  {
+   "id": "cf7318c871e2",
+   "s": "serio",
+   "c": "Mondo",
+   "f": "Euronews",
+   "t": "Cuba, l'esperto sulla strategia Usa per piegare L’Avana: pressione militare, negoziati e calcolo geopolitico",
+   "d": "Perché gli Stati Un attaccano Cuba ora? L'analista Rogelio Núñez spiega la strategia di Trump per aggirare il Congresso, fare pressione sulla leadership cubana…",
+   "u": "https://it.euronews.com/2026/12/28/cuba-lesperto-sulla-strategia-usa-per-piegare-lavana-pressione-militare-negoziati-e-calcol",
+   "p": "2026-12-28T19:22:06+00:00",
+   "img": "",
+   "yt": "",
+   "fonti": [
+    {
+     "f": "Euronews",
+     "u": "https://it.euronews.com/2026/12/28/cuba-lesperto-sulla-strategia-usa-per-piegare-lavana-pressione-militare-negoziati-e-calcol"
+    }
+   ]
+  },
+  {
+   "id": "4973f45b4644",
+   "s": "serio",
+   "c": "Mondo",
+   "f": "Euronews",
+   "t": "Proteste a Roma e Berlino contro gli attacchi aerei USA su Cuba",
+   "d": "Manifestanti si sono radunati lunedì 28 dicembre 2026 davanti alle ambasciate statunitensi a Roma e Berlino per protestare contro gli attacchi aerei americani…",
+   "u": "https://it.euronews.com/video/2026/12/28/proteste-a-roma-e-berlino-contro-gli-attacchi-aerei-usa-su-cuba",
+   "p": "2026-12-28T19:11:39+00:00",
+   "img": "",
+   "yt": "",
+   "fonti": [
+    {
+     "f": "Euronews",
+     "u": "https://it.euronews.com/video/2026/12/28/proteste-a-roma-e-berlino-contro-gli-attacchi-aerei-usa-su-cuba"
+    }
+   ]
+  },
+  {
+   "id": "d4b8672a5d1f",
+   "s": "serio",
+   "c": "Mondo",
+   "f": "Euronews",
+   "t": "Camerun, calca prima del concerto del rapper Tiakola: i morti salgono a 21",
+   "d": "Scarpe abbandonate e effetti personali giacevano sparse fuori dallo Stadio Militare di Yaoundé domenica 27 dicembre 2026, il giorno dopo una calca mortale…",
+   "u": "https://it.euronews.com/video/2026/12/28/camerun-calca-prima-del-concerto-del-rapper-tiakola-i-morti-salgono-a-21",
+   "p": "2026-12-28T18:59:52+00:00",
+   "img": "",
+   "yt": "",
+   "fonti": [
+    {
+     "f": "Euronews",
+     "u": "https://it.euronews.com/video/2026/12/28/camerun-calca-prima-del-concerto-del-rapper-tiakola-i-morti-salgono-a-21"
     }
    ]
   },
@@ -150,24 +494,6 @@
    ]
   },
   {
-   "id": "c459e14cc8eb",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "ANSA",
-   "t": "Trump, 'Macron si occupi della rivoluzione in corso in Francia non di Cuba'",
-   "d": "Il tycoon: \"A differenza di Emmanuel, io mi occupo di questioni concrete\"",
-   "u": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/28/trump-macron-si-occupi-della-rivoluzione-in-corso-in-francia-non-di-cuba_44e4e92d-6ef1-4c6f-b61c-8accec1826d6.html",
-   "p": "2026-12-28T18:41:00+00:00",
-   "img": "",
-   "yt": "",
-   "fonti": [
-    {
-     "f": "ANSA",
-     "u": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/28/trump-macron-si-occupi-della-rivoluzione-in-corso-in-francia-non-di-cuba_44e4e92d-6ef1-4c6f-b61c-8accec1826d6.html"
-    }
-   ]
-  },
-  {
    "id": "79d0da6cae65",
    "s": "serio",
    "c": "Mondo",
@@ -204,6 +530,24 @@
    ]
   },
   {
+   "id": "43e7ecb64847",
+   "s": "serio",
+   "c": "Mondo",
+   "f": "Sky TG24",
+   "t": "Rubio: Cuba era minaccia costante per Stati Uniti",
+   "d": "",
+   "u": "https://tg24.sky.it/mondo/video/2026/12/28/rubio-cuba-era-minaccia-costante-per-stati-uniti-1150163",
+   "p": "2026-12-28T17:13:44+00:00",
+   "img": "",
+   "yt": "",
+   "fonti": [
+    {
+     "f": "Sky TG24",
+     "u": "https://tg24.sky.it/mondo/video/2026/12/28/rubio-cuba-era-minaccia-costante-per-stati-uniti-1150163"
+    }
+   ]
+  },
+  {
    "id": "d7eb04843b5d",
    "s": "serio",
    "c": "Mondo",
@@ -222,20 +566,38 @@
    ]
   },
   {
-   "id": "e06f94a3f788",
+   "id": "55f751722308",
    "s": "serio",
    "c": "Mondo",
-   "f": "AGI",
-   "t": "Esuli in festa a Miami dopo il raid Usa sull'Avana",
-   "d": "AGI - Esuli e immigrati cubani sono scesi in strada in Florida per festeggiare l'attacco degli Stati Uniti all'Avana. Le tv americane hanno mostrato numerose…",
-   "u": "https://www.agi.it/estero/news/2026-12-28/cuba-miami-esuli-festa-40695099/",
-   "p": "2026-12-28T17:07:35+00:00",
-   "img": "https://images.agi.it/pictures/agi/agi/2026/12/28/115134479-5d3a17a5-85ea-4d61-8e29-219bb9bbde4b.jpg",
+   "f": "Sky TG24",
+   "t": "Sky Cube 28/12 - Attacco a Cuba, cosa può succedere adesso?",
+   "d": "Gli Stati Uniti hanno lanciato un \"attacco di precisione\" contro Cuba, con missili su strutture militari nel porto dell'Avana. Quali sono gli obiettivi…",
+   "u": "https://tg24.sky.it/mondo/video/2026/12/28/skycube-attacco-a-cuba-cosa-puo-succedere-adesso-1150161",
+   "p": "2026-12-28T17:03:12+00:00",
+   "img": "",
    "yt": "",
    "fonti": [
     {
-     "f": "AGI",
-     "u": "https://www.agi.it/estero/news/2026-12-28/cuba-miami-esuli-festa-40695099/"
+     "f": "Sky TG24",
+     "u": "https://tg24.sky.it/mondo/video/2026/12/28/skycube-attacco-a-cuba-cosa-puo-succedere-adesso-1150161"
+    }
+   ]
+  },
+  {
+   "id": "272b6162c354",
+   "s": "serio",
+   "c": "Mondo",
+   "f": "Euronews",
+   "t": "Le notizie del giorno | 28 dicembre 2026 - Serale",
+   "d": "Segui l'attualità dall'Europa e dal mondo del 28 dicembre 2026. Ricevi le ultime notizie su economia, spettacolo, politica, cultura, viaggi.",
+   "u": "https://it.euronews.com/video/2026/12/28/le-notizie-del-giorno-28-dicembre-2026-serale",
+   "p": "2026-12-28T17:00:21+00:00",
+   "img": "",
+   "yt": "",
+   "fonti": [
+    {
+     "f": "Euronews",
+     "u": "https://it.euronews.com/video/2026/12/28/le-notizie-del-giorno-28-dicembre-2026-serale"
     }
    ]
   },
@@ -272,24 +634,6 @@
     {
      "f": "ANSA",
      "u": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/domani-alle-9-informativa-del-ministro-tajani-al-senato-su-cuba_754de9a7-c6a6-4fec-b07a-103fb60d2304.html"
-    }
-   ]
-  },
-  {
-   "id": "a16677a519c4",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "AGI",
-   "t": "Missile russo nello spazio aereo finlandese, Putin adesso ammette la violazione",
-   "d": "AGI - Il presidente russo Vladimir Putin ha ammesso che un missile (seguito il 23 dicembre per 35 minuti da caccia F/A-18 Hornet, prima di essere intercettato…",
-   "u": "https://www.agi.it/estero/news/2026-12-28/missile-russo-finlandia-putin-40701205/",
-   "p": "2026-12-28T16:48:09+00:00",
-   "img": "https://images.agi.it/pictures/agi/agi/2026/12/28/164028286-7601b96f-140c-4203-93d4-7da21a7483a7.jpg",
-   "yt": "",
-   "fonti": [
-    {
-     "f": "AGI",
-     "u": "https://www.agi.it/estero/news/2026-12-28/missile-russo-finlandia-putin-40701205/"
     }
    ]
   },
@@ -366,96 +710,6 @@
    ]
   },
   {
-   "id": "a446c28d1c6e",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "ANSA",
-   "t": "Von der Leyen, 'monitoriamo dopo attacchi Usa a Cuba, moderazione'",
-   "d": "Ora 'rapido allentamento delle tensioni e il rispetto del diritto internazionale'",
-   "u": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/von-der-leyen-monitoriamo-dopo-attacchi-usa-a-cuba-moderazione_cec761b3-1ec3-47f2-b645-8708c125021f.html",
-   "p": "2026-12-28T15:30:36+00:00",
-   "img": "",
-   "yt": "",
-   "fonti": [
-    {
-     "f": "ANSA",
-     "u": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/von-der-leyen-monitoriamo-dopo-attacchi-usa-a-cuba-moderazione_cec761b3-1ec3-47f2-b645-8708c125021f.html"
-    }
-   ]
-  },
-  {
-   "id": "bb8c58a038aa",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "ANSA",
-   "t": "Stubb sente Putin, 'ha riconosciuto violazione missile per malfunzionamento'",
-   "d": "'La telefonata su iniziativa del presidente russo'",
-   "u": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/28/stubb-sente-putin-ha-riconosciuto-violazione-missile-per-malfunzionamento_daf576e1-294b-4c62-85cf-5c8f5892dfcb.html",
-   "p": "2026-12-28T15:29:21+00:00",
-   "img": "",
-   "yt": "",
-   "fonti": [
-    {
-     "f": "ANSA",
-     "u": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/28/stubb-sente-putin-ha-riconosciuto-violazione-missile-per-malfunzionamento_daf576e1-294b-4c62-85cf-5c8f5892dfcb.html"
-    }
-   ]
-  },
-  {
-   "id": "bfc8211204ca",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "ANSA",
-   "t": "Guterres, attacco Usa a Cuba viola il diritto internazionale",
-   "d": "'Le parti si astengano da qualsiasi ulteriore azione militare'",
-   "u": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/guterres-attacco-usa-a-cuba-viola-il-diritto-internazionale_b6ca401d-ca38-4041-9238-4b413d3671e2.html",
-   "p": "2026-12-28T15:16:10+00:00",
-   "img": "",
-   "yt": "",
-   "fonti": [
-    {
-     "f": "ANSA",
-     "u": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/guterres-attacco-usa-a-cuba-viola-il-diritto-internazionale_b6ca401d-ca38-4041-9238-4b413d3671e2.html"
-    }
-   ]
-  },
-  {
-   "id": "9cf79b4e68bf",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "ANSA",
-   "t": "Trump, 'scopriremo chi ha fornito a Cuba armi sofisticate'",
-   "d": "Lo ha detto nel corso della conferenza stampa a Mar-a-Lago",
-   "u": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/trump-scopriremo-chi-ha-fornito-a-cuba-armi-sofisticate_e8b61ced-20dd-4d7d-a9c2-1a0b4e766a0c.html",
-   "p": "2026-12-28T15:06:16+00:00",
-   "img": "",
-   "yt": "",
-   "fonti": [
-    {
-     "f": "ANSA",
-     "u": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/trump-scopriremo-chi-ha-fornito-a-cuba-armi-sofisticate_e8b61ced-20dd-4d7d-a9c2-1a0b4e766a0c.html"
-    }
-   ]
-  },
-  {
-   "id": "8cf969ec0b6a",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "ANSA",
-   "t": "Trump, 'Cuba usata come base di spionaggio, ha dato rifugio ai nostri nemici'",
-   "d": "",
-   "u": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/28/trump-cuba-usata-come-base-di-spionaggio-ha-dato-rifugio-ai-nostri-nemici_75576d00-26de-46ca-9329-b3c780dd8f35.html",
-   "p": "2026-12-28T15:00:25+00:00",
-   "img": "",
-   "yt": "",
-   "fonti": [
-    {
-     "f": "ANSA",
-     "u": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/28/trump-cuba-usata-come-base-di-spionaggio-ha-dato-rifugio-ai-nostri-nemici_75576d00-26de-46ca-9329-b3c780dd8f35.html"
-    }
-   ]
-  },
-  {
    "id": "0dd408107ae2",
    "s": "serio",
    "c": "Mondo",
@@ -474,218 +728,56 @@
    ]
   },
   {
-   "id": "81214ca5ea90",
+   "id": "1de79f2da0e9",
    "s": "serio",
    "c": "Mondo",
-   "f": "AGI",
-   "t": "Dalla Baia dei Porci al disgelo di Obama fino alla retromarcia di Trump",
-   "d": "AGI - L' attacco di questa notte all'Avana riporta le lancette dell'orologio dei rapporti tra Stati Uniti e Cuba indietro di quasi 70 anni, a quel primo…",
-   "u": "https://www.agi.it/estero/news/2026-12-28/stati-uniti-cuba-storia-40693616/",
-   "p": "2026-12-28T11:45:14+00:00",
-   "img": "https://images.agi.it/pictures/agi/agi/2026/12/28/111730883-99d33143-728b-4815-8042-e1be895091f3.jpg",
+   "f": "Sky TG24",
+   "t": "Kate Middleton e Georgina Sperling, cosa è successo durante la passeggiata di Natale",
+   "d": "La principessa del Galles stava camminando accanto al marito William e ai tre figli quando si è voltata verso la 13enne per sussurrarle qualcosa. Poco dopo…",
+   "u": "https://tg24.sky.it/mondo/2026/12/28/kate-middleton-georgina-sperling-natale",
+   "p": "2026-12-28T14:56:52+00:00",
+   "img": "",
    "yt": "",
    "fonti": [
     {
-     "f": "AGI",
-     "u": "https://www.agi.it/estero/news/2026-12-28/stati-uniti-cuba-storia-40693616/"
+     "f": "Sky TG24",
+     "u": "https://tg24.sky.it/mondo/2026/12/28/kate-middleton-georgina-sperling-natale"
     }
    ]
   },
   {
-   "id": "52fb75c3b3a3",
+   "id": "6a5e59cefb84",
    "s": "serio",
    "c": "Mondo",
-   "f": "AGI",
-   "t": "Cina e Russia condannano i raid e promettono sostegno",
-   "d": "AGI - La Russia ha promesso di sostenere il governo e il popolo di Cuba dopo l'attacco militare americano al presunto programma di droni e missili dell'isola…",
-   "u": "https://www.agi.it/estero/news/2026-12-28/cuba-rubio-iran-russia-cina-pace-40686041/",
-   "p": "2026-12-28T11:39:59+00:00",
-   "img": "https://images.agi.it/pictures/agi/agi/2026/12/28/113735663-aa0e8daf-28c0-40f0-b064-cfff0b9b5616.jpg",
+   "f": "ANSA",
+   "t": "Ministro cubano, nessun colloquio con Washington prima o dopo il raid",
+   "d": "Bruno Rodriguez, 'menzogne del Dipartimento di Stato americano'",
+   "u": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/ministro-cubano-nessun-colloquio-con-washington-prima-o-dopo-il-raid_2fdd8967-0420-491c-85a7-227427f25c67.html",
+   "p": "2026-12-28T14:44:35+00:00",
+   "img": "",
    "yt": "",
    "fonti": [
     {
-     "f": "AGI",
-     "u": "https://www.agi.it/estero/news/2026-12-28/cuba-rubio-iran-russia-cina-pace-40686041/"
+     "f": "ANSA",
+     "u": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/ministro-cubano-nessun-colloquio-con-washington-prima-o-dopo-il-raid_2fdd8967-0420-491c-85a7-227427f25c67.html"
     }
    ]
   },
   {
-   "id": "8a27fc05e698",
+   "id": "017198f37210",
    "s": "serio",
    "c": "Mondo",
-   "f": "AGI",
-   "t": "L'arsenale di Cuba: 300 droni e armi obsolete",
-   "d": "AGI - Se, per stessa ammissione di Donald Trump , sono bastate 32 bombe a cancellarlo, il programma di riarmo di Cuba non doveva rappresentare una minaccia…",
-   "u": "https://www.agi.it/estero/news/2026-12-28/arsenale-cuba-esercito-40692716/",
-   "p": "2026-12-28T10:43:28+00:00",
-   "img": "https://images.agi.it/pictures/agi/agi/2026/12/28/104126327-3c415b49-749b-4206-8f35-d47a4f2e7d5e.jpg",
+   "f": "Euronews",
+   "t": "Mosca, il premier slovacco Fico incontra Putin e invoca lo stop alle sanzioni: \"L'Ue ha bisogno della Russia\"",
+   "d": "È il quinto incontro tra il premier slovacco e il leader russo dall'inizio dell'invasione dell'Ucraina nel 2022. Fico è tra i principali interlocutori…",
+   "u": "https://it.euronews.com/2026/12/28/mosca-il-premier-slovacco-fico-incontra-putin-e-invoca-lo-stop-alle-sanzioni-lue-ha-bisogn",
+   "p": "2026-12-28T14:23:20+00:00",
+   "img": "",
    "yt": "",
    "fonti": [
     {
-     "f": "AGI",
-     "u": "https://www.agi.it/estero/news/2026-12-28/arsenale-cuba-esercito-40692716/"
-    }
-   ]
-  },
-  {
-   "id": "7c78422e8528",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "AGI",
-   "t": "IA, l'allarme del Nobel Geoffrey Hinton: \"Potrebbe prendere il sopravvento\"",
-   "d": "AGI - Una nuova, e molto rispettata, voce si è levata per chiedere che l'intelligenza artificiale sia arginata dall'uomo , quella del premio Nobel Geoffrey…",
-   "u": "https://www.agi.it/estero/news/2026-12-28/ia-nobel-geoffrey-hinton--40672490/",
-   "p": "2026-12-28T02:47:00+00:00",
-   "img": "https://images.agi.it/pictures/agi/agi/2026/12/27/165503164-198bbd94-9474-4c9e-8edb-f9b630e0c547.jpg",
-   "yt": "",
-   "fonti": [
-    {
-     "f": "AGI",
-     "u": "https://www.agi.it/estero/news/2026-12-28/ia-nobel-geoffrey-hinton--40672490/"
-    }
-   ]
-  },
-  {
-   "id": "bf504ee01afa",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "AGI",
-   "t": "Israele, Eisenkot nomina Daniel Hagari portavoce dello Stato",
-   "d": "AGI - Il primo ministro israeliano Gadi Eisenkot ha deciso di nominare il generale Daniel Hagari portavoce dello Stato di Israele e capo della comunicazione…",
-   "u": "https://www.agi.it/estero/news/2026-12-28/israele-eisenkot-hagari-portavoce-40673782/",
-   "p": "2026-12-28T02:31:00+00:00",
-   "img": "https://images.agi.it/pictures/agi/agi/2026/12/27/173606384-12188748-3177-4e57-b78d-c8b5326cad5b.jpg",
-   "yt": "",
-   "fonti": [
-    {
-     "f": "AGI",
-     "u": "https://www.agi.it/estero/news/2026-12-28/israele-eisenkot-hagari-portavoce-40673782/"
-    }
-   ]
-  },
-  {
-   "id": "50587ca1625e",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "AGI",
-   "t": "Francia, la ex residenza di de Gaulle diventa monumento storico nazionale",
-   "d": "AGI - La ex residenza del generale Charles de Gaulle a Colombey-les-Deux-Eglises, nell'Alta Marna, è stata classificata monumento nazionale e deve rimanere…",
-   "u": "https://www.agi.it/estero/news/2026-12-28/francia-residenza-de-gaulle-monumento-storico-40674525/",
-   "p": "2026-12-28T01:02:00+00:00",
-   "img": "https://images.agi.it/pictures/agi/agi/2026/12/27/181640533-45167ce0-2d71-487b-9f7b-3165682b11e1.jpg",
-   "yt": "",
-   "fonti": [
-    {
-     "f": "AGI",
-     "u": "https://www.agi.it/estero/news/2026-12-28/francia-residenza-de-gaulle-monumento-storico-40674525/"
-    }
-   ]
-  },
-  {
-   "id": "3e484bed653a",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "AGI",
-   "t": "Tensione Cuba-Usa: il presidente Diaz-Canel, pronti all'aggressione. Washington sposta aer...",
-   "d": "AGI - L'Avana non si arrenderà mai in caso di aggressione da parte degli Stati Uniti. Lo ha dichiarato il presidente di Cuba, Miguel Díaz-Canel , durante un…",
-   "u": "https://www.agi.it/estero/news/2026-12-27/crisi-usa-cuba-19-aerei-florida-attacco-40662277/",
-   "p": "2026-12-27T21:09:04+00:00",
-   "img": "https://images.agi.it/pictures/agi/agi/2026/12/27/072953451-5fc57520-92fd-475c-8f2d-0bb238c63e7b.jpg",
-   "yt": "",
-   "fonti": [
-    {
-     "f": "AGI",
-     "u": "https://www.agi.it/estero/news/2026-12-27/crisi-usa-cuba-19-aerei-florida-attacco-40662277/"
-    }
-   ]
-  },
-  {
-   "id": "89b93d119280",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "AGI",
-   "t": "Elezioni in Serbia: Radomir Saicic è il nuovo presidente",
-   "d": "AGI - Il sessantacinquenne professore di chimica Radomir Saicic il nuovo presidente della Serbia . Lo rende noto la Lista Studentesca, che lo aveva candidato…",
-   "u": "https://www.agi.it/estero/news/2026-12-27/elezioni-serbia-saicic-presidente-40677509/",
-   "p": "2026-12-27T21:03:44+00:00",
-   "img": "https://images.agi.it/pictures/agi/agi/2026/12/27/210324973-93bfc52e-0009-44fd-af7b-34bd9e45dbe7.jpg",
-   "yt": "",
-   "fonti": [
-    {
-     "f": "AGI",
-     "u": "https://www.agi.it/estero/news/2026-12-27/elezioni-serbia-saicic-presidente-40677509/"
-    }
-   ]
-  },
-  {
-   "id": "58b77055fccb",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "AGI",
-   "t": "NBA e Disney, Knicks-Spurs diventa un cartone animato in diretta",
-   "d": "AGI - Se non fosse per il punteggio, per i canestri e la palla che continua a rimbalzare, si potrebbe pensare di essere finiti dentro un episodio di Topolino…",
-   "u": "https://www.agi.it/estero/video/2026-12-27/nba-disney-knicks-spurs-cartone-animato-40676556/",
-   "p": "2026-12-27T19:37:49+00:00",
-   "img": "https://images.agi.it/pictures/agi/agi/2026/12/27/193337149-e82a51bd-cdeb-4af4-9c4a-7cfd1b8e1c64.jpeg",
-   "yt": "",
-   "fonti": [
-    {
-     "f": "AGI",
-     "u": "https://www.agi.it/estero/video/2026-12-27/nba-disney-knicks-spurs-cartone-animato-40676556/"
-    }
-   ]
-  },
-  {
-   "id": "b6a009efdeb5",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "AGI",
-   "t": "Allarme attacco aereo (poi revocato) al confine con l'Ucraina, alta tensione in Polonia",
-   "d": "AGI - Il centro governativo della Polonia per la sicurezza (Rcb) ha diramato un allarme per un possibile attacco aereo in alcune zone dei voivodati di Lublino…",
-   "u": "https://www.agi.it/estero/news/2026-12-27/polonia-ucraina-allarme-aereo-40672583/",
-   "p": "2026-12-27T17:15:36+00:00",
-   "img": "https://images.agi.it/pictures/agi/agi/2026/12/27/171307021-081e7fff-8f82-4592-91ff-782e0007bb00.jpg",
-   "yt": "",
-   "fonti": [
-    {
-     "f": "AGI",
-     "u": "https://www.agi.it/estero/news/2026-12-27/polonia-ucraina-allarme-aereo-40672583/"
-    }
-   ]
-  },
-  {
-   "id": "6695001f1b79",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "AGI",
-   "t": "Niente Natale e Capodanno alle Maldive? Dietrofront dopo la furia Usa",
-   "d": "AGI - ll governo delle Maldive ha revocato il divieto di festeggiare il Natale e il Capodanno , a pochi giorni dall'annuncio che aveva suscitato le critiche di…",
-   "u": "https://www.agi.it/estero/news/2026-12-27/maldive-dietrofront-divieto-natale-capodanno-40663516/",
-   "p": "2026-12-27T16:44:04+00:00",
-   "img": "https://images.agi.it/pictures/agi/agi/2026/12/27/091457133-1ca02ce9-7bd8-4bc3-8326-950be2f029f1.jpg",
-   "yt": "",
-   "fonti": [
-    {
-     "f": "AGI",
-     "u": "https://www.agi.it/estero/news/2026-12-27/maldive-dietrofront-divieto-natale-capodanno-40663516/"
-    }
-   ]
-  },
-  {
-   "id": "541b748736be",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "AGI",
-   "t": "Zelensky: \"Colpito un sito russo per la prima volta solo con le nostre forze\". Putin: \"Pri...",
-   "d": "AGI - La Russia sta preparando nuovi attacchi contro l'Ucraina prima della tregua concordata per Capodanno. Lo ha denunciato il presidente ucraino Volodymyr…",
-   "u": "https://www.agi.it/estero/news/2026-12-27/guerra-ucraina-russia-zelensky-attacco-capodanno-40662963/",
-   "p": "2026-12-27T15:04:52+00:00",
-   "img": "https://images.agi.it/pictures/agi/agi/2026/12/27/121302725-212c3864-eda4-4f3a-ad83-3b98c98c3da9.jpg",
-   "yt": "",
-   "fonti": [
-    {
-     "f": "AGI",
-     "u": "https://www.agi.it/estero/news/2026-12-27/guerra-ucraina-russia-zelensky-attacco-capodanno-40662963/"
+     "f": "Euronews",
+     "u": "https://it.euronews.com/2026/12/28/mosca-il-premier-slovacco-fico-incontra-putin-e-invoca-lo-stop-alle-sanzioni-lue-ha-bisogn"
     }
    ]
   }
@@ -1420,15 +1512,19 @@
   },
   {
    "nome": "Sky TG24",
-   "ok": false
+   "ok": true
   },
   {
    "nome": "AGI",
    "ok": true
   },
   {
-   "nome": "Il Post",
+   "nome": "Fanpage",
    "ok": false
+  },
+  {
+   "nome": "Euronews",
+   "ok": true
   },
   {
    "nome": "Biccy",
