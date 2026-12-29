@@ -324,6 +324,9 @@ def main(adesso=None, base=BASE):
     storie = sorted(raggruppa([v for v in voci if v["s"] == "serio"]),
                     key=lambda v: peso(v, adesso), reverse=True)
     if os.getenv("TELEGRAM_TOKEN") and os.getenv("TELEGRAM_CHAT_ID"):
+        if not stato.get("telegram_ok"):  # una volta sola, anche di notte
+            stato["telegram_ok"] = telegram("<b>Serio e faceto</b>\nAvvisi attivi: tutto funziona.")
+            print("Messaggio di prova:", "inviato" if stato["telegram_ok"] else "NON inviato")
         avvisa(storie, stato, conf["impostazioni"], adesso, telegram)
     else:
         print("Telegram non configurato: nessun avviso inviato.")
