@@ -1,6 +1,367 @@
 {
- "aggiornato": "2026-12-29T00:50:40+00:00",
+ "aggiornato": "2026-12-29T13:36:22+00:00",
  "serio": [
+  {
+   "id": "4a654e0559a0",
+   "s": "serio",
+   "c": "Mondo",
+   "f": "Sky TG24",
+   "t": "Guerra Ucraina, possibile nuovo scambio progionieri",
+   "d": "Settecento prigionieri per parte: Russia e Ucraina preparano un nuovo scambio, da domani. E Putin ammette: era russo il missile abbattuto in Finlandia. Si…",
+   "u": "https://tg24.sky.it/mondo/video/2026/12/29/guerra-ucraina-possibile-nuovo-scambio-progionieri-1150259",
+   "p": "2026-12-29T12:08:27+00:00",
+   "img": "https://images.agi.it/pictures/agi/agi/2026/12/29/065430820-d0718e95-3618-40e8-b701-5b5b8e5e90fe.jpg",
+   "yt": "",
+   "ids": [
+    "4a654e0559a0",
+    "3fd794ff9482",
+    "e3902ccfcde6"
+   ],
+   "fonti": [
+    {
+     "f": "Sky TG24",
+     "u": "https://tg24.sky.it/mondo/video/2026/12/29/guerra-ucraina-possibile-nuovo-scambio-progionieri-1150259"
+    },
+    {
+     "f": "AGI",
+     "u": "https://www.agi.it/estero/news/2026-12-29/ucraina-russia-scambio-prigionieri-40710468/"
+    },
+    {
+     "f": "ANSA",
+     "u": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/29/ucraina-e-russia-annunciano-uno-scambio-di-700-prigionieri-questa-settimana_b92d5776-a2ee-4b31-aa8f-fb66aab65d6c.html"
+    }
+   ]
+  },
+  {
+   "id": "fe3a851e1821",
+   "s": "serio",
+   "c": "Mondo",
+   "f": "Sky TG24",
+   "t": "Attacco Usa a Cuba, oggi riunione Consiglio sicurezza Onu. Russia: Mantenere dialogo. LIVE",
+   "d": "Trump ha attaccato Cuba. Quattro F-35 hanno lanciato 32 bombe su una base militare nel porto dell'Avana per colpire \"droni e missili offensivi\". Il regime…",
+   "u": "https://tg24.sky.it/mondo/2026/12/29/cuba-attacco-usa-news-diretta",
+   "p": "2026-12-29T13:28:00+00:00",
+   "img": "",
+   "yt": "",
+   "ids": [
+    "fe3a851e1821",
+    "65b0b34bdbeb"
+   ],
+   "fonti": [
+    {
+     "f": "Sky TG24",
+     "u": "https://tg24.sky.it/mondo/2026/12/29/cuba-attacco-usa-news-diretta"
+    },
+    {
+     "f": "ANSA",
+     "u": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/29/cremlino-manteniamo-il-dialogo-con-gli-usa-anche-dopo-lattacco-a-cuba_7b2b0747-9adb-4dd6-8c6a-647731e8607d.html"
+    }
+   ]
+  },
+  {
+   "id": "e06b20e7b721",
+   "s": "serio",
+   "c": "Mondo",
+   "f": "Sky TG24",
+   "t": "Mongolia, bambino di 11 anni è il nuovo capo spirituale del buddismo",
+   "d": "Il ragazzo è stato nominato decimo Jebtsundamba Khutuktu, ovvero il Bogd, e ha preso posto sul tradizionale Trono del Leone presso il monastero di…",
+   "u": "https://tg24.sky.it/mondo/2026/12/29/mongolia-bambino-guida-spirituale-buddismo",
+   "p": "2026-12-29T12:33:41+00:00",
+   "img": "",
+   "yt": "",
+   "ids": [
+    "e06b20e7b721",
+    "b921e79d1076"
+   ],
+   "fonti": [
+    {
+     "f": "Sky TG24",
+     "u": "https://tg24.sky.it/mondo/2026/12/29/mongolia-bambino-guida-spirituale-buddismo"
+    },
+    {
+     "f": "Euronews",
+     "u": "https://it.euronews.com/2026/12/29/in-mongolia-un-ragazzo-di-11-anni-e-il-nuovo-leader-spirituale-buddista-pechino-contraria"
+    }
+   ]
+  },
+  {
+   "id": "1133ac8bc338",
+   "s": "serio",
+   "c": "Mondo",
+   "f": "Sky TG24",
+   "t": "Dalla dottrina Monroe alla dottrina Donroe di Trump: come influenza la politica Usa",
+   "d": "L'attacco americano a Cuba scrive una nuova pagina della Dottrina Donroe, la reinterpretazione in chiave trumpiana della Dottrina Monroe del 1823, con la quale…",
+   "u": "https://tg24.sky.it/mondo/2026/12/29/dottrina-monroe-dottrina-donroe-usa-trump",
+   "p": "2026-12-29T12:30:39+00:00",
+   "img": "https://images.agi.it/pictures/agi/agi/2026/12/29/074619491-08684497-e20a-4a00-8589-201d9ff85c08.jpg",
+   "yt": "",
+   "ids": [
+    "1133ac8bc338",
+    "59a3a17233ac"
+   ],
+   "fonti": [
+    {
+     "f": "Sky TG24",
+     "u": "https://tg24.sky.it/mondo/2026/12/29/dottrina-monroe-dottrina-donroe-usa-trump"
+    },
+    {
+     "f": "AGI",
+     "u": "https://www.agi.it/estero/news/2026-12-29/cuba-mckinley-trump-dottrina-monroe-40711005/"
+    }
+   ]
+  },
+  {
+   "id": "68766541306d",
+   "s": "serio",
+   "c": "Mondo",
+   "f": "Euronews",
+   "t": "Fiume Paraguay a livelli record: evacuazioni precauzionali ad Alberdi",
+   "d": "Il Paraguay dichiara lo stato di calamità climatica nazionale dopo le piene record del fiume Paraguay che colpiscono Asunción e Alberdi, costringendo a…",
+   "u": "https://it.euronews.com/video/2026/12/29/fiume-paraguay-a-livelli-record-evacuazioni-precauzionali-ad-alberdi",
+   "p": "2026-12-29T12:13:19+00:00",
+   "img": "",
+   "yt": "",
+   "ids": [
+    "68766541306d",
+    "4993dfea1821"
+   ],
+   "fonti": [
+    {
+     "f": "Euronews",
+     "u": "https://it.euronews.com/video/2026/12/29/fiume-paraguay-a-livelli-record-evacuazioni-precauzionali-ad-alberdi"
+    },
+    {
+     "f": "ANSA",
+     "u": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/livello-del-fiume-paraguay-supera-record-del-1983-sono-50-mila_de39612f-d200-4dfe-8e21-af966e69c9c3.html"
+    }
+   ]
+  },
+  {
+   "id": "4b90c46ef161",
+   "s": "serio",
+   "c": "Mondo",
+   "f": "AGI",
+   "t": "Putin non informato da Trump dell'attacco. Il Cremlino: \"Ma il dialogo con gli Usa resta\"",
+   "d": "AGI - Il presidente degli Stati Uniti Donald Trump non ha informato il leader russo Vladimir Putin dell'attacco statunitense contro Cuba. Lo ha reso noto il…",
+   "u": "https://www.agi.it/estero/news/2026-12-29/trump-putin-attacco-cuba--40712021/",
+   "p": "2026-12-29T10:48:16+00:00",
+   "img": "https://images.agi.it/pictures/agi/agi/2026/12/29/103106427-5587b3c1-fd96-4e75-bd5b-8954f1757636.jpg",
+   "yt": "",
+   "ids": [
+    "4b90c46ef161",
+    "a7269cfe919b"
+   ],
+   "fonti": [
+    {
+     "f": "AGI",
+     "u": "https://www.agi.it/estero/news/2026-12-29/trump-putin-attacco-cuba--40712021/"
+    },
+    {
+     "f": "ANSA",
+     "u": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/domani-alle-9-informativa-del-ministro-tajani-al-senato-su-cuba_754de9a7-c6a6-4fec-b07a-103fb60d2304.html"
+    }
+   ]
+  },
+  {
+   "id": "d3d347bf7e55",
+   "s": "serio",
+   "c": "Mondo",
+   "f": "Sky TG24",
+   "t": "Il mondo in piazza contro l'attacco degli Usa a Cuba",
+   "d": "Dall'Avana a New York, dall'America Latina all'Europa fino alla Corea del Sud, manifestazioni di protesta contro i raid statunitensi su Cuba. Migliaia di…",
+   "u": "https://tg24.sky.it/mondo/video/2026/12/29/mondo-in-piazza-contro-attacco-usa-a-cuba-1150242",
+   "p": "2026-12-29T09:57:36+00:00",
+   "img": "",
+   "yt": "",
+   "ids": [
+    "d3d347bf7e55",
+    "5fcc6e5196e1",
+    "d44bfde8bff4"
+   ],
+   "fonti": [
+    {
+     "f": "Sky TG24",
+     "u": "https://tg24.sky.it/mondo/video/2026/12/29/mondo-in-piazza-contro-attacco-usa-a-cuba-1150242"
+    },
+    {
+     "f": "Euronews",
+     "u": "https://it.euronews.com/video/2026/12/29/proteste-a-new-york-e-washington-contro-gli-attacchi-militari-di-trump-a-cuba"
+    }
+   ]
+  },
+  {
+   "id": "bfc12745fc2b",
+   "s": "serio",
+   "c": "Mondo",
+   "f": "ANSA",
+   "t": "Tajani, preoccupazioni Usa su Cuba trovino risposta nel rispetto del diritto",
+   "d": "'L'opzione militare non è la soluzione. Sosteniamo via diplomatica e auspichiamo dialogo'",
+   "u": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/29/tajani-preoccupazioni-usa-su-cuba-trovino-risposta-nel-rispetto-del-diritto_c69e40d9-50cc-4d09-b94e-9f791b223ab3.html",
+   "p": "2026-12-29T09:37:09+00:00",
+   "img": "https://images.agi.it/pictures/agi/agi/2026/12/29/083921571-9f118f0e-c7c0-44c7-98b9-51c248853fc9.jpg",
+   "yt": "",
+   "ids": [
+    "bfc12745fc2b",
+    "1dd825b54855"
+   ],
+   "fonti": [
+    {
+     "f": "ANSA",
+     "u": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/29/tajani-preoccupazioni-usa-su-cuba-trovino-risposta-nel-rispetto-del-diritto_c69e40d9-50cc-4d09-b94e-9f791b223ab3.html"
+    },
+    {
+     "f": "AGI",
+     "u": "https://www.agi.it/estero/news/2026-12-29/tajani-cuba-usa-informativa-40711358/"
+    }
+   ]
+  },
+  {
+   "id": "4584d4ec6def",
+   "s": "serio",
+   "c": "Mondo",
+   "f": "Sky TG24",
+   "t": "Guerra Ucraina Russia, 3 morti in regione di Sumy e 4 a Kharkiv per raid russi. LIVE",
+   "d": "Un attacco di droni russi ha ucciso una donna di 52 anni e due uomini, di 34 e 48 anni, nella regione di Sumy: uno dei velivoli ha colpito nei pressi…",
+   "u": "https://tg24.sky.it/mondo/2026/12/29/guerra-ucraina-russia-ultime-notizie-diretta",
+   "p": "2026-12-29T13:29:00+00:00",
+   "img": "",
+   "yt": "",
+   "ids": [
+    "4584d4ec6def"
+   ],
+   "fonti": [
+    {
+     "f": "Sky TG24",
+     "u": "https://tg24.sky.it/mondo/2026/12/29/guerra-ucraina-russia-ultime-notizie-diretta"
+    }
+   ]
+  },
+  {
+   "id": "9d50007fb08c",
+   "s": "serio",
+   "c": "Mondo",
+   "f": "Sky TG24",
+   "t": "Medioriente, Hamas: \"A Gaza raggiunti 75mila morti dall'inizio della guerra\". LIVE",
+   "d": "Il bilancio delle vittime nella Striscia dal 7 ottobre 2023 ha raggiunto quota 75mila morti, secondo il ministero della Salute di Gaza controllato da Hamas. Il…",
+   "u": "https://tg24.sky.it/mondo/2026/12/29/guerra-iran-usa-trump-news-diretta",
+   "p": "2026-12-29T13:28:00+00:00",
+   "img": "",
+   "yt": "",
+   "ids": [
+    "9d50007fb08c"
+   ],
+   "fonti": [
+    {
+     "f": "Sky TG24",
+     "u": "https://tg24.sky.it/mondo/2026/12/29/guerra-iran-usa-trump-news-diretta"
+    }
+   ]
+  },
+  {
+   "id": "5d6b191d0538",
+   "s": "serio",
+   "c": "Mondo",
+   "f": "AGI",
+   "t": "Lavrov: \"La Nato deve tornare ai confini del 1997\"",
+   "d": "AGI - Le richieste della Russia, che riguardano il non ulteriore allargamento della Nato e il ripristino della sua configurazione a quella del 1997 , rimangono…",
+   "u": "https://www.agi.it/estero/news/2026-12-29/lavrov-nato-confini-40714325/",
+   "p": "2026-12-29T13:03:07+00:00",
+   "img": "https://images.agi.it/pictures/agi/agi/2026/12/29/130228437-72afefc0-9f49-474f-822f-fdbad0d24e92.jpg",
+   "yt": "",
+   "ids": [
+    "5d6b191d0538"
+   ],
+   "fonti": [
+    {
+     "f": "AGI",
+     "u": "https://www.agi.it/estero/news/2026-12-29/lavrov-nato-confini-40714325/"
+    }
+   ]
+  },
+  {
+   "id": "41339cfba5fc",
+   "s": "serio",
+   "c": "Mondo",
+   "f": "Sky TG24",
+   "t": "Crans-Montana, incendio al Constellation: l'inchiesta a un anno dal rogo di Capodanno",
+   "d": "È passato quasi un anno dalla notte di Capodanno in cui 41 giovani sono morti nel rogo di Crans-Montana . Un anno di dolore per le famiglie di coloro che non…",
+   "u": "https://tg24.sky.it/mondo/2026/12/29/crans-montana-incendio-constellation-inchiesta-indagini",
+   "p": "2026-12-29T12:41:32+00:00",
+   "img": "",
+   "yt": "",
+   "ids": [
+    "41339cfba5fc"
+   ],
+   "fonti": [
+    {
+     "f": "Sky TG24",
+     "u": "https://tg24.sky.it/mondo/2026/12/29/crans-montana-incendio-constellation-inchiesta-indagini"
+    }
+   ]
+  },
+  {
+   "id": "c99800367718",
+   "s": "serio",
+   "c": "Mondo",
+   "f": "AGI",
+   "t": "Tutti i dubbi sulla pericolosità dei droni cubani mostrati da Trump",
+   "d": "L'amministrazione Trump ha accusato Cuba di aver sviluppato un programma di droni \"sofisticato\" e pericoloso che secondo Washington avrebbe giustificato…",
+   "u": "https://www.agi.it/estero/news/2026-12-29/cuba-droni-trump-dubbi-40713858/",
+   "p": "2026-12-29T12:28:03+00:00",
+   "img": "https://images.agi.it/pictures/agi/agi/2026/12/29/122712073-10a7d4d9-b9c2-4518-b4a3-c8c8743f8b07.jpg",
+   "yt": "",
+   "ids": [
+    "c99800367718"
+   ],
+   "fonti": [
+    {
+     "f": "AGI",
+     "u": "https://www.agi.it/estero/news/2026-12-29/cuba-droni-trump-dubbi-40713858/"
+    }
+   ]
+  },
+  {
+   "id": "564e75111594",
+   "s": "serio",
+   "c": "Mondo",
+   "f": "AGI",
+   "t": "Direttore russo al Concerto di Capodanno di Vienna, Kiev torna a protestare",
+   "d": "AGI - L'ambasciata ucraina in Austria è tornata a esprimere rammarico per la scelta del cittadino russo Tugan Sokhiev come direttore del Concerto di Capodanno…",
+   "u": "https://www.agi.it/estero/news/2026-12-29/concerto-capodanno-vienna--40713482/",
+   "p": "2026-12-29T12:13:27+00:00",
+   "img": "https://images.agi.it/pictures/agi/agi/2026/12/29/120353146-89304649-8ba4-4fb8-955e-66e044246c3b.jpg",
+   "yt": "",
+   "ids": [
+    "564e75111594"
+   ],
+   "fonti": [
+    {
+     "f": "AGI",
+     "u": "https://www.agi.it/estero/news/2026-12-29/concerto-capodanno-vienna--40713482/"
+    }
+   ]
+  },
+  {
+   "id": "25c1c3796e31",
+   "s": "serio",
+   "c": "Mondo",
+   "f": "ANSA",
+   "t": "Slovacchia, 'nel testo Ue su Cuba neppure indicati gli Usa come responsabili'",
+   "d": "Ministero Esteri: 'Noi respinto violazione internazionale, senza attendere Bruxelles'",
+   "u": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/29/slovacchia-nel-testo-ue-su-cuba-neppure-indicati-gli-usa-come-responsabili_f8af6840-4b23-4e79-a428-655720407d1a.html",
+   "p": "2026-12-29T12:05:00+00:00",
+   "img": "",
+   "yt": "",
+   "ids": [
+    "25c1c3796e31"
+   ],
+   "fonti": [
+    {
+     "f": "ANSA",
+     "u": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/29/slovacchia-nel-testo-ue-su-cuba-neppure-indicati-gli-usa-come-responsabili_f8af6840-4b23-4e79-a428-655720407d1a.html"
+    }
+   ]
+  },
   {
    "id": "5029cea02bd4",
    "s": "serio",
@@ -35,364 +396,108 @@
    ]
   },
   {
-   "id": "2d644248d285",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "ANSA",
-   "t": "Díaz-Canel, 'ogni aggressione ci unisce, difenderemo la patria'",
-   "d": "Il presidente di Cuba denuncia il raid Usa, 'qui non si arrende nessuno, dannazione!'",
-   "u": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/diaz-canel-ogni-aggressione-ci-unisce-difenderemo-la-patria_c153e7e7-2350-425b-8466-64865ae0ba82.html",
-   "p": "2026-12-28T22:00:53+00:00",
-   "img": "https://images.agi.it/pictures/agi/agi/2026/12/27/072953451-5fc57520-92fd-475c-8f2d-0bb238c63e7b.jpg",
-   "yt": "",
-   "ids": [
-    "2d644248d285",
-    "7aa90d03eea5",
-    "a483f44ef0dd",
-    "1d9366a4ca96",
-    "3e484bed653a"
-   ],
-   "fonti": [
-    {
-     "f": "ANSA",
-     "u": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/diaz-canel-ogni-aggressione-ci-unisce-difenderemo-la-patria_c153e7e7-2350-425b-8466-64865ae0ba82.html"
-    },
-    {
-     "f": "Sky TG24",
-     "u": "https://tg24.sky.it/mondo/2026/12/28/cuba-attacco-usa-diaz-canel"
-    },
-    {
-     "f": "AGI",
-     "u": "https://www.agi.it/estero/news/2026-12-27/crisi-usa-cuba-19-aerei-florida-attacco-40662277/"
-    }
-   ]
-  },
-  {
-   "id": "e738e0f3d53e",
+   "id": "4ef023e6965b",
    "s": "serio",
    "c": "Mondo",
    "f": "Sky TG24",
-   "t": "Attacco a Cuba, convocato Consiglio di Sicurezza Onu",
-   "d": "L'attacco militare condotto dagli Stati Uniti contro siti legati alla produzione di droni a L'Avana ha suscitato un'ondata di condanne internazionali e forti…",
-   "u": "https://tg24.sky.it/mondo/video/2026/12/29/attacco-a-cuba-riunione-consiglio-di-sicurezza-onu-1150223",
-   "p": "2026-12-29T00:25:54+00:00",
+   "t": "Cuba, struttura militare danneggiata dai raid Usa",
+   "d": "Edifici crollati, tetti danneggiati e macerie all'interno di un complesso industriale militare all'Avana, colpito dai raid statunitensi del 28 dicembre…",
+   "u": "https://tg24.sky.it/mondo/video/2026/12/29/cuba-struttura-militare-danneggiata-dai-raid-usa-1150256",
+   "p": "2026-12-29T11:56:25+00:00",
    "img": "",
    "yt": "",
    "ids": [
-    "e738e0f3d53e",
-    "dc2ac8c86fc2",
-    "1ca79b4fe42d",
-    "b251118d9864",
-    "f0534f835855"
+    "4ef023e6965b",
+    "76a3cfbeb149"
    ],
    "fonti": [
     {
      "f": "Sky TG24",
-     "u": "https://tg24.sky.it/mondo/video/2026/12/29/attacco-a-cuba-riunione-consiglio-di-sicurezza-onu-1150223"
-    },
-    {
-     "f": "ANSA",
-     "u": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/riunione-di-emergenza-del-consiglio-sicurezza-onu-su-cuba-domani_6a923425-eab2-403f-8514-6ae846f59bd4.html"
+     "u": "https://tg24.sky.it/mondo/video/2026/12/29/cuba-struttura-militare-danneggiata-dai-raid-usa-1150256"
     }
    ]
   },
   {
-   "id": "0c55231b1a60",
+   "id": "b86a838159cf",
    "s": "serio",
    "c": "Mondo",
    "f": "Sky TG24",
-   "t": "Attacco Usa a Cuba, le reazioni degli esuli a Miami",
-   "d": "Dopo l'annuncio degli attacchi americani a Cuba, centinaia di esuli si sono riversati nelle strade di Little Havana, a Miami, per festeggiare. Le loro voci",
-   "u": "https://tg24.sky.it/mondo/video/2026/12/28/attacco-usa-cuba-razioni-esuli-miami-1150170",
-   "p": "2026-12-28T17:48:39+00:00",
-   "img": "https://images.agi.it/pictures/agi/agi/2026/12/28/115134479-5d3a17a5-85ea-4d61-8e29-219bb9bbde4b.jpg",
+   "t": "Attacco Cuba, presidente Canel: tentativo di genocidio",
+   "d": "Manifestazione a Cuba per volere del presidente Miguel Díaz-Canel, che ha definito l'attacco Usa un tentativo di genocidio. Il presidente ha detto che Cuba non…",
+   "u": "https://tg24.sky.it/mondo/video/2026/12/29/attacco-cuba-presidente-canel-tentativo-di-genocidio-1150255",
+   "p": "2026-12-29T11:42:26+00:00",
+   "img": "",
    "yt": "",
    "ids": [
-    "0c55231b1a60",
-    "e06f94a3f788",
-    "54d51163a3e7",
-    "9a5265fefc2f",
-    "9083d408c5de"
+    "b86a838159cf"
    ],
    "fonti": [
     {
      "f": "Sky TG24",
-     "u": "https://tg24.sky.it/mondo/video/2026/12/28/attacco-usa-cuba-razioni-esuli-miami-1150170"
-    },
-    {
-     "f": "AGI",
-     "u": "https://www.agi.it/estero/news/2026-12-28/cuba-miami-esuli-festa-40695099/"
-    },
-    {
-     "f": "Euronews",
-     "u": "https://it.euronews.com/video/2026/12/28/miami-little-havana-in-festa-per-i-raid-militari-usa-contro-cuba"
+     "u": "https://tg24.sky.it/mondo/video/2026/12/29/attacco-cuba-presidente-canel-tentativo-di-genocidio-1150255"
     }
    ]
   },
   {
-   "id": "a2eebc109dd8",
+   "id": "819b4900559e",
    "s": "serio",
    "c": "Mondo",
    "f": "AGI",
-   "t": "Gaesa, il colosso economico di Cuba nel mirino degli Usa",
-   "d": "È uno dei principali pilastri dell'economia di Cuba, controlla attività strategiche che spaziano dal turismo alla finanza ed è da anni nel mirino delle…",
-   "u": "https://www.agi.it/estero/news/2026-12-28/cuba-gaesa-colosso-mirino-usa-40696592/",
-   "p": "2026-12-28T23:24:00+00:00",
-   "img": "https://images.agi.it/pictures/agi/agi/2026/12/28/131729386-61aaf59b-0505-494b-813b-703da28ec5a3.jpg",
+   "t": "Cuba, solidarietà dall'Ue ma la Slovacchia si smarca",
+   "d": "AGI - L'Alto rappresentante dell'Unione europea per gli Affari esteri, Kaja Kallas , ha espresso preoccupazione in merito all'attacco militare statunitense…",
+   "u": "https://www.agi.it/estero/news/2026-12-29/usa-cuba-ue-slovacchia--40713082/",
+   "p": "2026-12-29T11:21:33+00:00",
+   "img": "https://images.agi.it/pictures/agi/agi/2026/12/29/112012924-f425d834-b975-4844-ac97-48b61d51c6ed.jpg",
    "yt": "",
    "ids": [
-    "a2eebc109dd8",
-    "661e0c74fd3a"
+    "819b4900559e"
    ],
    "fonti": [
     {
      "f": "AGI",
-     "u": "https://www.agi.it/estero/news/2026-12-28/cuba-gaesa-colosso-mirino-usa-40696592/"
-    },
-    {
-     "f": "Euronews",
-     "u": "https://it.euronews.com/2026/12/28/gaesa-il-colosso-economico-controllato-dai-militari-che-gli-usa-vogliono-colpire-a-cuba"
+     "u": "https://www.agi.it/estero/news/2026-12-29/usa-cuba-ue-slovacchia--40713082/"
     }
    ]
   },
   {
-   "id": "9c60dfb18d0f",
+   "id": "033439693bf9",
    "s": "serio",
    "c": "Mondo",
    "f": "AGI",
-   "t": "Trump: \"Abbiamo colpito il corrotto e violento regime cubano\". Dìaz-Canel: \"Non attacchere...",
-   "d": "AGI - Il Consiglio di Sicurezza delle Nazioni Unite terrà oggi una riunione d'urgenza sugli attacchi statunitensi contro Cuba, su richiesta di Russia e Cina…",
-   "u": "https://www.agi.it/estero/news/2026-12-28/trump-cuba-ragioni-attacco-40699223/",
-   "p": "2026-12-28T23:00:07+00:00",
-   "img": "https://images.agi.it/pictures/agi/agi/2026/12/28/145758641-277d901c-a2e0-47e4-9abc-fcab5460dbef.jpg",
+   "t": "Le prime foto di Max, il cucciolo regalato a Papa Leone",
+   "d": "Si chiama Max, è un cucciolo di Chow Chow dal pelo bianco ed è il nuovo arrivato in Vaticano. La Santa Sede ha diffuso le immagini del cane regalato a Papa…",
+   "u": "https://www.agi.it/estero/news/2026-12-29/foto-cucciolo-cane-papa-leone-40713094/",
+   "p": "2026-12-29T11:20:42+00:00",
+   "img": "https://images.agi.it/pictures/agi/agi/2026/12/29/111845812-09076b8d-90a8-435d-8ee9-3276bb6b3c1a.jpg",
    "yt": "",
    "ids": [
-    "9c60dfb18d0f",
-    "ef3173903b76"
+    "033439693bf9"
    ],
    "fonti": [
     {
      "f": "AGI",
-     "u": "https://www.agi.it/estero/news/2026-12-28/trump-cuba-ragioni-attacco-40699223/"
-    },
-    {
-     "f": "Sky TG24",
-     "u": "https://tg24.sky.it/mondo/video/2026/12/28/cuba-trump-attacco-contro-regime-ostile-1150168"
+     "u": "https://www.agi.it/estero/news/2026-12-29/foto-cucciolo-cane-papa-leone-40713094/"
     }
    ]
   },
   {
-   "id": "d1f4c4352192",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "Sky TG24",
-   "t": "Attacco a Cuba, Trump: \"L'Isola base di spionaggio, ha dato rifugio ai nostri nemici\"",
-   "d": "\"Abbiamo un pericolo a poche centinaia di miglia dalle nostre coste. Nessuno ci può minacciare, e parlo per tutti\", ha detto il presidente Usa nella prima…",
-   "u": "https://tg24.sky.it/mondo/2026/12/28/attacco-cuba-donald-trump",
-   "p": "2026-12-28T16:27:43+00:00",
-   "img": "",
-   "yt": "",
-   "ids": [
-    "d1f4c4352192",
-    "05d6253bee09",
-    "8cf969ec0b6a"
-   ],
-   "fonti": [
-    {
-     "f": "Sky TG24",
-     "u": "https://tg24.sky.it/mondo/2026/12/28/attacco-cuba-donald-trump"
-    },
-    {
-     "f": "Euronews",
-     "u": "https://it.euronews.com/2026/12/28/trump-accusa-cuba-lisola-usata-come-base-di-spionaggio-per-anni-lavana-rompe-relazioni-dip"
-    },
-    {
-     "f": "ANSA",
-     "u": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/28/trump-cuba-usata-come-base-di-spionaggio-ha-dato-rifugio-ai-nostri-nemici_75576d00-26de-46ca-9329-b3c780dd8f35.html"
-    }
-   ]
-  },
-  {
-   "id": "f8476ee2adcc",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "Sky TG24",
-   "t": "Serbia, il candidato degli studenti eletto presidente",
-   "d": "Radomir Saicic, professore di chimica di 65 anni sostenuto dal movimento studentesco serbo, ha vinto le elezioni presidenziali del 27 dicembre. La vittoria…",
-   "u": "https://tg24.sky.it/mondo/video/2026/12/28/serbia-il-candidato-degli-studenti-eletto-presidente-1150137",
-   "p": "2026-12-28T15:39:44+00:00",
-   "img": "https://images.agi.it/pictures/agi/agi/2026/12/27/210324973-93bfc52e-0009-44fd-af7b-34bd9e45dbe7.jpg",
-   "yt": "",
-   "ids": [
-    "f8476ee2adcc",
-    "6af98e46902e",
-    "89b93d119280"
-   ],
-   "fonti": [
-    {
-     "f": "Sky TG24",
-     "u": "https://tg24.sky.it/mondo/video/2026/12/28/serbia-il-candidato-degli-studenti-eletto-presidente-1150137"
-    },
-    {
-     "f": "Euronews",
-     "u": "https://it.euronews.com/2026/12/28/serbia-saicic-del-movimento-studentesco-vince-le-presidenziali-saro-presidente-per-tutti"
-    },
-    {
-     "f": "AGI",
-     "u": "https://www.agi.it/estero/news/2026-12-27/elezioni-serbia-saicic-presidente-40677509/"
-    }
-   ]
-  },
-  {
-   "id": "95efc4bb8e83",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "Sky TG24",
-   "t": "Trump attacca anche Macron: \"Perché si occupa di Cuba? Pensi alla rivoluzione in Francia\"",
-   "d": "Il presidente americano replica al post del suo omologo francese che aveva criticato l'intervento degli Usa sull'isola perché \"contrario al diritto…",
-   "u": "https://tg24.sky.it/mondo/2026/12/28/attacco-cuba-scontro-trump-macron",
-   "p": "2026-12-28T19:42:30+00:00",
-   "img": "",
-   "yt": "",
-   "ids": [
-    "95efc4bb8e83",
-    "c459e14cc8eb"
-   ],
-   "fonti": [
-    {
-     "f": "Sky TG24",
-     "u": "https://tg24.sky.it/mondo/2026/12/28/attacco-cuba-scontro-trump-macron"
-    },
-    {
-     "f": "ANSA",
-     "u": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/28/trump-macron-si-occupi-della-rivoluzione-in-corso-in-francia-non-di-cuba_44e4e92d-6ef1-4c6f-b61c-8accec1826d6.html"
-    }
-   ]
-  },
-  {
-   "id": "0ddbb27e6188",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "Sky TG24",
-   "t": "Il bombardamento a Cuba: l'operazione Usa nel dettaglio",
-   "d": "Un'operazione mirata quella americana su Cuba, per distruggere una base in cui venivano - secondo Trump - assemblati e testati velivoli senza pilota…",
-   "u": "https://tg24.sky.it/mondo/video/2026/12/28/attacco-cuba-operazione-usa-1150189",
-   "p": "2026-12-28T19:39:20+00:00",
-   "img": "",
-   "yt": "",
-   "ids": [
-    "0ddbb27e6188",
-    "9fb29c4cde6b"
-   ],
-   "fonti": [
-    {
-     "f": "Sky TG24",
-     "u": "https://tg24.sky.it/mondo/video/2026/12/28/attacco-cuba-operazione-usa-1150189"
-    },
-    {
-     "f": "Euronews",
-     "u": "https://it.euronews.com/2026/12/28/cuba-attacco-degli-stati-uniti-colpita-una-base-militare"
-    }
-   ]
-  },
-  {
-   "id": "2616987991c7",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "Sky TG24",
-   "t": "Attacco a Cuba, ministro degli Esteri: \"Patria o morte\"",
-   "d": "",
-   "u": "https://tg24.sky.it/mondo/video/2026/12/28/attacco-cuba-ministro-degli-esteri-1150194",
-   "p": "2026-12-28T19:39:20+00:00",
-   "img": "",
-   "yt": "",
-   "ids": [
-    "2616987991c7",
-    "afb23bf5f58a",
-    "3e7922c40593",
-    "6a5e59cefb84"
-   ],
-   "fonti": [
-    {
-     "f": "Sky TG24",
-     "u": "https://tg24.sky.it/mondo/video/2026/12/28/attacco-cuba-ministro-degli-esteri-1150194"
-    },
-    {
-     "f": "ANSA",
-     "u": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/ministro-cubano-nessun-colloquio-con-washington-prima-o-dopo-il-raid_2fdd8967-0420-491c-85a7-227427f25c67.html"
-    }
-   ]
-  },
-  {
-   "id": "4973f45b4644",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "Euronews",
-   "t": "Proteste a Roma e Berlino contro gli attacchi aerei USA su Cuba",
-   "d": "Manifestanti si sono radunati lunedì 28 dicembre 2026 davanti alle ambasciate statunitensi a Roma e Berlino per protestare contro gli attacchi aerei americani…",
-   "u": "https://it.euronews.com/video/2026/12/28/proteste-a-roma-e-berlino-contro-gli-attacchi-aerei-usa-su-cuba",
-   "p": "2026-12-28T19:11:39+00:00",
-   "img": "",
-   "yt": "",
-   "ids": [
-    "4973f45b4644",
-    "537cedba8f65"
-   ],
-   "fonti": [
-    {
-     "f": "Euronews",
-     "u": "https://it.euronews.com/video/2026/12/28/proteste-a-roma-e-berlino-contro-gli-attacchi-aerei-usa-su-cuba"
-    },
-    {
-     "f": "ANSA",
-     "u": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/cuba-il-partito-comunista-convoca-una-protesta-davanti-allambasciata-usa_06945345-56e7-4b73-91aa-858dd02dbf9b.html"
-    }
-   ]
-  },
-  {
-   "id": "b9f4e9b55153",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "ANSA",
-   "t": "L'ex premier prova a tornare in Bangladesh ma è respinta alla frontiera",
-   "d": "Sfida la condanna a morte dopo aver perso il potere. Proteste e violenze nel Paese",
-   "u": "https://www.ansa.it/sito/notizie/mondo/asia/2026/12/28/hasina-non-mi-hanno-lasciata-entrare-in-bangladesh_c0d3a949-bdea-4668-9964-23243e98be80.html",
-   "p": "2026-12-28T18:54:13+00:00",
-   "img": "",
-   "yt": "",
-   "ids": [
-    "b9f4e9b55153",
-    "dfe4bc1be4cd"
-   ],
-   "fonti": [
-    {
-     "f": "ANSA",
-     "u": "https://www.ansa.it/sito/notizie/mondo/asia/2026/12/28/hasina-non-mi-hanno-lasciata-entrare-in-bangladesh_c0d3a949-bdea-4668-9964-23243e98be80.html"
-    },
-    {
-     "f": "Sky TG24",
-     "u": "https://tg24.sky.it/mondo/2026/12/28/bangladesh-ex-premier-hasina"
-    }
-   ]
-  },
-  {
-   "id": "5e649f091216",
+   "id": "fa5a75b5eca2",
    "s": "serio",
    "c": "Mondo",
    "f": "AGI",
-   "t": "Guterres lascia l'Onu dopo dieci anni tra guerre e crisi globale",
-   "d": "Dopo dieci anni alla guida delle Nazioni Unite, António Guterres lascerà giovedì l'incarico di segretario generale con un bilancio contrastante e…",
-   "u": "https://www.agi.it/estero/news/2026-12-29/guterres-onu-guerre-crisi-mandato-40698121/",
-   "p": "2026-12-29T00:19:00+00:00",
-   "img": "https://images.agi.it/pictures/agi/agi/2026/12/28/142453555-529e562d-6564-4e3b-94b9-93a4f0930501.jpg",
+   "t": "Londra non sostiene l'attacco Usa a Cuba: \"Nessuna prova lo giustifica\"",
+   "d": "AGI - Il Regno Unito non può sostenere l' azione militare di Donald Trump a Cuba e non ha riscontrato alcuna prova che la giustifichi dal punto di vista…",
+   "u": "https://www.agi.it/estero/news/2026-12-29/cuba-attacco-gran-bretagna-40713038/",
+   "p": "2026-12-29T11:17:27+00:00",
+   "img": "https://images.agi.it/pictures/agi/agi/2026/12/29/111704979-8b509dd0-fdf9-48e0-80d2-a280117b0e2f.jpg",
    "yt": "",
    "ids": [
-    "5e649f091216"
+    "fa5a75b5eca2"
    ],
    "fonti": [
     {
      "f": "AGI",
-     "u": "https://www.agi.it/estero/news/2026-12-29/guterres-onu-guerre-crisi-mandato-40698121/"
+     "u": "https://www.agi.it/estero/news/2026-12-29/cuba-attacco-gran-bretagna-40713038/"
     }
    ]
   },
@@ -404,7 +509,7 @@
    "t": "Ue, dalla difesa ai migranti: le priorità della presidenza lituana",
    "d": "Resilienza, gestione delle crisi e preparazione. Sono le parole chiave del programma della presidenza lituana del Consiglio dell'Unione europea , che prenderà…",
    "u": "https://www.agi.it/estero/news/2026-12-29/ue-semestre-lituania-difesa-migranti-40700699/",
-   "p": "2026-12-29T00:18:00+00:00",
+   "p": "2026-12-29T11:11:02+00:00",
    "img": "https://images.agi.it/pictures/agi/agi/2026/12/28/163122843-3f55e3d7-430a-493b-842c-29ad1084ccc8.jpg",
    "yt": "",
    "ids": [
@@ -418,575 +523,472 @@
    ]
   },
   {
-   "id": "af7c81c95475",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "ANSA",
-   "t": "Cuba, il presidente brasiliano Lula condanna il raid 'inaccettabile' degli Stati Uniti",
-   "d": "'La vera minaccia alla pace è l'unilateralismo'",
-   "u": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/29/cuba-il-presidente-brasiliano-lula-condanna-il-raid-inaccettabile-degli-stati-uniti_120ff85e-9dfe-4e3e-9281-65f7ce0f324e.html",
-   "p": "2026-12-29T00:12:47+00:00",
-   "img": "",
-   "yt": "",
-   "ids": [
-    "af7c81c95475",
-    "11c16e486185"
-   ],
-   "fonti": [
-    {
-     "f": "ANSA",
-     "u": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/29/cuba-il-presidente-brasiliano-lula-condanna-il-raid-inaccettabile-degli-stati-uniti_120ff85e-9dfe-4e3e-9281-65f7ce0f324e.html"
-    }
-   ]
-  },
-  {
-   "id": "9e5c74b3dab1",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "Sky TG24",
-   "t": "Attacco a Cuba, Trump: \"I missili potevano raggiungere USA\"",
-   "d": "L'attacco a Cuba da parte degli Stati Uniti. Ad annunciare l'operazione è stato il presidente Donald Trump su Truth social. Un \"attacco di precisione\" su…",
-   "u": "https://tg24.sky.it/mondo/video/2026/12/29/attacco-cuba-trump-1150221",
-   "p": "2026-12-29T00:05:43+00:00",
-   "img": "",
-   "yt": "",
-   "ids": [
-    "9e5c74b3dab1"
-   ],
-   "fonti": [
-    {
-     "f": "Sky TG24",
-     "u": "https://tg24.sky.it/mondo/video/2026/12/29/attacco-cuba-trump-1150221"
-    }
-   ]
-  },
-  {
-   "id": "3bb4bc882ea0",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "Sky TG24",
-   "t": "Guerra Iran, Teheran: \"Attacco Usa a Cuba è violazione del diritto internazionale\"",
-   "d": "\"Condanniamo l'aggressione militare degli Stati Uniti contro Cuba\", ha affermato il portavoce del ministero degli Esteri dell'Iran Esmaeil Baghaei. Intanto…",
-   "u": "https://tg24.sky.it/mondo/2026/12/28/guerra-iran-usa-trump-news-diretta",
-   "p": "2026-12-28T23:59:00+00:00",
-   "img": "",
-   "yt": "",
-   "ids": [
-    "3bb4bc882ea0",
-    "3a14e35574d3",
-    "c145c2e388df"
-   ],
-   "fonti": [
-    {
-     "f": "Sky TG24",
-     "u": "https://tg24.sky.it/mondo/2026/12/28/guerra-iran-usa-trump-news-diretta"
-    }
-   ]
-  },
-  {
-   "id": "59061b25f884",
+   "id": "1a5f7960c793",
    "s": "serio",
    "c": "Mondo",
    "f": "Euronews",
-   "t": "Cuba, l'Ue chiede a Trump massima moderazione e rispetto del diritto internazionale dopo il raid su L'Avana",
-   "d": "I leader europei Ursula von der Leyen e Antonio Costa hanno invitato alla moderazione dopo gli attacchi statunitensi contro Cuba, con il presidente del…",
-   "u": "https://it.euronews.com/2026/12/28/cuba-lue-chiede-a-trump-massima-moderazione-e-rispetto-del-diritto-internazionale-dopo-il-",
-   "p": "2026-12-28T17:31:26+00:00",
+   "t": "Il cambiamento climatico porta palme e cactus nei parchi reali di Londra",
+   "d": "Allora, dove mi trovo? A Londra o a Barcellona? Non è lontano il momento in cui ci porremo domande del genere, per i cambiamenti radicali del clima europeo. La…",
+   "u": "https://it.euronews.com/2026/12/29/il-cambiamento-climatico-porta-palme-e-cactus-nei-parchi-reali-di-londra",
+   "p": "2026-12-29T11:08:59+00:00",
    "img": "",
    "yt": "",
    "ids": [
-    "59061b25f884",
-    "a446c28d1c6e"
+    "1a5f7960c793"
    ],
    "fonti": [
     {
      "f": "Euronews",
-     "u": "https://it.euronews.com/2026/12/28/cuba-lue-chiede-a-trump-massima-moderazione-e-rispetto-del-diritto-internazionale-dopo-il-"
-    },
-    {
-     "f": "ANSA",
-     "u": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/von-der-leyen-monitoriamo-dopo-attacchi-usa-a-cuba-moderazione_cec761b3-1ec3-47f2-b645-8708c125021f.html"
+     "u": "https://it.euronews.com/2026/12/29/il-cambiamento-climatico-porta-palme-e-cactus-nei-parchi-reali-di-londra"
     }
    ]
   },
   {
-   "id": "43e7ecb64847",
+   "id": "574250c4a84c",
    "s": "serio",
    "c": "Mondo",
    "f": "Sky TG24",
-   "t": "Rubio: Cuba era minaccia costante per Stati Uniti",
+   "t": "Nigeria, attacco armato in un villaggio: almeno 18 morti",
+   "d": "Almeno 18 persone sono state uccise in un attacco armato contro il villaggio di Tungar Sakke, nello Stato di Zamfara, nel nord-ovest della Nigeria, secondo…",
+   "u": "https://tg24.sky.it/mondo/video/2026/12/29/nigeria-attacco-armato-in-un-villaggio-almeno-18-morti-1150252",
+   "p": "2026-12-29T10:56:12+00:00",
+   "img": "",
+   "yt": "",
+   "ids": [
+    "574250c4a84c"
+   ],
+   "fonti": [
+    {
+     "f": "Sky TG24",
+     "u": "https://tg24.sky.it/mondo/video/2026/12/29/nigeria-attacco-armato-in-un-villaggio-almeno-18-morti-1150252"
+    }
+   ]
+  },
+  {
+   "id": "0af120842f13",
+   "s": "serio",
+   "c": "Mondo",
+   "f": "Sky TG24",
+   "t": "Artemis III, il razzo lunare sulla rampa per i test",
+   "d": "Il razzo Space Launch System (SLS) della Nasa, destinato alla missione lunare Artemis III, è stato trasferito sulla piattaforma di lancio 39B del Kennedy Space…",
+   "u": "https://tg24.sky.it/mondo/video/2026/12/29/artemis-iii-razzo-lunare-sulla-rampa-per-i-test-1150251",
+   "p": "2026-12-29T10:53:56+00:00",
+   "img": "",
+   "yt": "",
+   "ids": [
+    "0af120842f13"
+   ],
+   "fonti": [
+    {
+     "f": "Sky TG24",
+     "u": "https://tg24.sky.it/mondo/video/2026/12/29/artemis-iii-razzo-lunare-sulla-rampa-per-i-test-1150251"
+    }
+   ]
+  },
+  {
+   "id": "03ab60862617",
+   "s": "serio",
+   "c": "Mondo",
+   "f": "AGI",
+   "t": "Trump avverte Cuba dopo i raid Usa: \"Non abbiamo ancora finito\". Proteste in tutto il mondo",
+   "d": "\"La nostra pazienza non è illimitata\" e \"non abbiamo ancora finito\". Donald Trump non esclude nuove operazioni militari contro Cuba dopo i bombardamenti…",
+   "u": "https://www.agi.it/estero/news/2026-12-29/trump-cuba-nuovo-attacco-proteste-40710290/",
+   "p": "2026-12-29T10:50:11+00:00",
+   "img": "https://images.agi.it/pictures/agi/agi/2026/12/29/061854786-1110661d-b4a9-4926-8822-6935f5d82b9c.jpg",
+   "yt": "",
+   "ids": [
+    "03ab60862617",
+    "c9d56d172b2d"
+   ],
+   "fonti": [
+    {
+     "f": "AGI",
+     "u": "https://www.agi.it/estero/news/2026-12-29/trump-cuba-nuovo-attacco-proteste-40710290/"
+    }
+   ]
+  },
+  {
+   "id": "30000d819b64",
+   "s": "serio",
+   "c": "Mondo",
+   "f": "AGI",
+   "t": "Netanyahu non lascia la residenza del premier a Gerusalemme: Eisenkot costretto ad aspettare",
+   "d": "AGI - Benjamin Netanyahu si rifiuta di lasciare la residenza che lo Stato mette a disposizione al premier a Gerusalemme, ritardando così l'ingresso del primo…",
+   "u": "https://www.agi.it/estero/news/2026-12-29/netanyahu-residenza-premier-gerusalemme-40712213/",
+   "p": "2026-12-29T10:43:43+00:00",
+   "img": "https://images.agi.it/pictures/agi/agi/2026/12/29/104022081-5008efdf-2e5c-4c20-816f-af0d6dd28463.jpg",
+   "yt": "",
+   "ids": [
+    "30000d819b64"
+   ],
+   "fonti": [
+    {
+     "f": "AGI",
+     "u": "https://www.agi.it/estero/news/2026-12-29/netanyahu-residenza-premier-gerusalemme-40712213/"
+    }
+   ]
+  },
+  {
+   "id": "94cb15a3f98a",
+   "s": "serio",
+   "c": "Mondo",
+   "f": "ANSA",
+   "t": "L'opposizione a Cuba, 'almeno 4 attivisti arrestati nelle ultime ore'",
+   "d": "Segnalato il pattugliamento della polizia davanti alle case dei dissidenti",
+   "u": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/29/lopposizione-a-cuba-almeno-4-attivisti-arrestati-nelle-ultime-ore_8a7a222f-ce71-43c3-ae3d-d5639cf2b265.html",
+   "p": "2026-12-29T10:35:26+00:00",
+   "img": "",
+   "yt": "",
+   "ids": [
+    "94cb15a3f98a"
+   ],
+   "fonti": [
+    {
+     "f": "ANSA",
+     "u": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/29/lopposizione-a-cuba-almeno-4-attivisti-arrestati-nelle-ultime-ore_8a7a222f-ce71-43c3-ae3d-d5639cf2b265.html"
+    }
+   ]
+  },
+  {
+   "id": "8059e1030f17",
+   "s": "serio",
+   "c": "Mondo",
+   "f": "Sky TG24",
+   "t": "Francia, morta la persona più anziana del Paese: Madeleine Dellamonica aveva 114 anni",
+   "d": "Grande esperta di Antico Egitto, la donna si è spenta a Le Vèsinet, cittadina alla periferia di Parigi. \"La sua passione per l'Egittologia e i suoi 114 anni di…",
+   "u": "https://tg24.sky.it/mondo/2026/12/29/francia-donna-piu-anziana-morta",
+   "p": "2026-12-29T10:25:57+00:00",
+   "img": "",
+   "yt": "",
+   "ids": [
+    "8059e1030f17"
+   ],
+   "fonti": [
+    {
+     "f": "Sky TG24",
+     "u": "https://tg24.sky.it/mondo/2026/12/29/francia-donna-piu-anziana-morta"
+    }
+   ]
+  },
+  {
+   "id": "7bafdaa48568",
+   "s": "serio",
+   "c": "Mondo",
+   "f": "Euronews",
+   "t": "Santiago, scontri tra manifestanti e polizia contro Anglo American, accusata di inquinare il Mapocho",
+   "d": "Migliaia di persone manifestano a Santiago contro la compagnia Anglo American, accusando le sue miniere di rame di inquinare il fiume Mapocho e chiedendone…",
+   "u": "https://it.euronews.com/video/2026/12/29/santiago-scontri-tra-manifestanti-e-polizia-contro-anglo-american-accusata-di-inquinare-il",
+   "p": "2026-12-29T10:21:45+00:00",
+   "img": "",
+   "yt": "",
+   "ids": [
+    "7bafdaa48568"
+   ],
+   "fonti": [
+    {
+     "f": "Euronews",
+     "u": "https://it.euronews.com/video/2026/12/29/santiago-scontri-tra-manifestanti-e-polizia-contro-anglo-american-accusata-di-inquinare-il"
+    }
+   ]
+  },
+  {
+   "id": "c37ac12c2644",
+   "s": "serio",
+   "c": "Mondo",
+   "f": "Euronews",
+   "t": "Il Carnevale di Calabar trasforma le strade nigeriane nella festa più grande d’Africa",
+   "d": "Ballerini con costumi sgargianti hanno invaso Calabar per il Calabar Carnival della Nigeria, celebrando musica, danza e cultura nella \"più grande festa di…",
+   "u": "https://it.euronews.com/video/2026/12/29/il-carnevale-di-calabar-trasforma-le-strade-nigeriane-nella-festa-piu-grande-dafrica",
+   "p": "2026-12-29T10:18:54+00:00",
+   "img": "",
+   "yt": "",
+   "ids": [
+    "c37ac12c2644"
+   ],
+   "fonti": [
+    {
+     "f": "Euronews",
+     "u": "https://it.euronews.com/video/2026/12/29/il-carnevale-di-calabar-trasforma-le-strade-nigeriane-nella-festa-piu-grande-dafrica"
+    }
+   ]
+  },
+  {
+   "id": "4ccf426b430a",
+   "s": "serio",
+   "c": "Mondo",
+   "f": "ANSA",
+   "t": "La Cina esorta aziende a rafforzare la cybersecurity dopo gli attacchi hacker con l'Ia",
+   "d": "Elencate sette misure volte a 'mitigare i rischi di sistema'",
+   "u": "https://www.ansa.it/sito/notizie/mondo/asia/2026/12/29/la-cina-esorta-aziende-a-rafforzare-la-cybersecurity-dopo-gli-attacchi-hacker-con_7c69c18e-95ec-4e0f-9b33-40ab06eff3fb.html",
+   "p": "2026-12-29T10:07:26+00:00",
+   "img": "",
+   "yt": "",
+   "ids": [
+    "4ccf426b430a"
+   ],
+   "fonti": [
+    {
+     "f": "ANSA",
+     "u": "https://www.ansa.it/sito/notizie/mondo/asia/2026/12/29/la-cina-esorta-aziende-a-rafforzare-la-cybersecurity-dopo-gli-attacchi-hacker-con_7c69c18e-95ec-4e0f-9b33-40ab06eff3fb.html"
+    }
+   ]
+  },
+  {
+   "id": "8b9fdf566def",
+   "s": "serio",
+   "c": "Mondo",
+   "f": "ANSA",
+   "t": "Saddam Haftar promette di lavorare per la riunificazione della Libia",
+   "d": "Dopo il giuramento a Bengasi, appello all'unità nazionale e sostegno all'iniziativa Usa",
+   "u": "https://www.ansa.it/sito/notizie/mondo/africa/2026/12/29/saddam-haftar-promette-di-lavorare-per-la-riunificazione-della-libia_3e7e951c-161c-43fd-aac4-a4f1c618d38f.html",
+   "p": "2026-12-29T10:05:49+00:00",
+   "img": "",
+   "yt": "",
+   "ids": [
+    "8b9fdf566def"
+   ],
+   "fonti": [
+    {
+     "f": "ANSA",
+     "u": "https://www.ansa.it/sito/notizie/mondo/africa/2026/12/29/saddam-haftar-promette-di-lavorare-per-la-riunificazione-della-libia_3e7e951c-161c-43fd-aac4-a4f1c618d38f.html"
+    }
+   ]
+  },
+  {
+   "id": "f67c4f022267",
+   "s": "serio",
+   "c": "Mondo",
+   "f": "Euronews",
+   "t": "Atene, la Notte dei desideri illumina il cielo: migliaia di lanterne per il nuovo anno",
+   "d": "Folle hanno riempito piazza Kotzia ad Atene per la Notte dei Desideri, lanciando lanterne in cielo con messaggi di salute, pace e unità in vista dei…",
+   "u": "https://it.euronews.com/video/2026/12/29/atene-la-notte-dei-desideri-illumina-il-cielo-migliaia-di-lanterne-per-il-nuovo-anno",
+   "p": "2026-12-29T10:03:40+00:00",
+   "img": "",
+   "yt": "",
+   "ids": [
+    "f67c4f022267"
+   ],
+   "fonti": [
+    {
+     "f": "Euronews",
+     "u": "https://it.euronews.com/video/2026/12/29/atene-la-notte-dei-desideri-illumina-il-cielo-migliaia-di-lanterne-per-il-nuovo-anno"
+    }
+   ]
+  },
+  {
+   "id": "a6400924f28d",
+   "s": "serio",
+   "c": "Mondo",
+   "f": "ANSA",
+   "t": "Tajani, a Cuba 1.500 italiani, non si registrano criticità per la loro sicurezza",
+   "d": "Circa 700 si trovano all'Avana",
+   "u": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/29/tajani-a-cuba-1.500-italiani-non-si-registrano-criticita-per-la-loro-sicurezza_a3f9e81d-6b38-466f-b316-5f18efe2decc.html",
+   "p": "2026-12-29T09:37:01+00:00",
+   "img": "",
+   "yt": "",
+   "ids": [
+    "a6400924f28d",
+    "bc014b4fc191",
+    "761cfe3198cb"
+   ],
+   "fonti": [
+    {
+     "f": "ANSA",
+     "u": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/29/tajani-a-cuba-1.500-italiani-non-si-registrano-criticita-per-la-loro-sicurezza_a3f9e81d-6b38-466f-b316-5f18efe2decc.html"
+    }
+   ]
+  },
+  {
+   "id": "1fe34e9571d9",
+   "s": "serio",
+   "c": "Mondo",
+   "f": "ANSA",
+   "t": "Tajani, 'popolo cubano vive repressione, colpito da chi sorvola su colpe del regime'",
    "d": "",
-   "u": "https://tg24.sky.it/mondo/video/2026/12/28/rubio-cuba-era-minaccia-costante-per-stati-uniti-1150163",
-   "p": "2026-12-28T17:13:44+00:00",
+   "u": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/29/tajani-popolo-cubano-vive-repressione-colpito-da-chi-sorvola-su-colpe-del_3a22439b-9db6-4646-bf90-ec8ceae5ea3f.html",
+   "p": "2026-12-29T09:36:55+00:00",
    "img": "",
    "yt": "",
    "ids": [
-    "43e7ecb64847",
-    "308963d24402"
+    "1fe34e9571d9"
    ],
    "fonti": [
-    {
-     "f": "Sky TG24",
-     "u": "https://tg24.sky.it/mondo/video/2026/12/28/rubio-cuba-era-minaccia-costante-per-stati-uniti-1150163"
-    },
     {
      "f": "ANSA",
-     "u": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/trump-rubio-terra-colloqui-con-i-leader-cubani-oggi-e-domani_d5b7a010-344b-4784-b912-80cf9cf3ce8d.html"
+     "u": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/29/tajani-popolo-cubano-vive-repressione-colpito-da-chi-sorvola-su-colpe-del_3a22439b-9db6-4646-bf90-ec8ceae5ea3f.html"
     }
    ]
   },
   {
-   "id": "d7eb04843b5d",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "AGI",
-   "t": "Germania, crolla un palazzo a Leverkusen: almeno due morti",
-   "d": "Almeno due persone sono morte, tre sono rimaste ferite e una decina risulta ancora dispersa dopo il crollo di un edificio residenziale a Leverkusen, nella…",
-   "u": "https://www.agi.it/estero/news/2026-12-28/leverkusen-germania-crolla-edificio-40684969/",
-   "p": "2026-12-28T17:07:48+00:00",
-   "img": "https://images.agi.it/pictures/agi/agi/2026/12/28/072033202-f88331a0-0c90-4566-9fb7-173eb6fac77b.jpg",
-   "yt": "",
-   "ids": [
-    "d7eb04843b5d",
-    "b01ecf1dd124",
-    "885f8f4772d0"
-   ],
-   "fonti": [
-    {
-     "f": "AGI",
-     "u": "https://www.agi.it/estero/news/2026-12-28/leverkusen-germania-crolla-edificio-40684969/"
-    },
-    {
-     "f": "Sky TG24",
-     "u": "https://tg24.sky.it/mondo/video/2026/12/28/germania-crollato-un-palazzo-di-quattro-piani-a-leverkusen-1150130"
-    }
-   ]
-  },
-  {
-   "id": "bfc8211204ca",
+   "id": "4ec8ae36749d",
    "s": "serio",
    "c": "Mondo",
    "f": "ANSA",
-   "t": "Guterres, attacco Usa a Cuba viola il diritto internazionale",
-   "d": "'Le parti si astengano da qualsiasi ulteriore azione militare'",
-   "u": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/guterres-attacco-usa-a-cuba-viola-il-diritto-internazionale_b6ca401d-ca38-4041-9238-4b413d3671e2.html",
-   "p": "2026-12-28T15:16:10+00:00",
+   "t": "Miliband, Gb non può sostenere l'attacco degli Usa a Cuba",
+   "d": "Ministro degli Esteri alza i toni dopo la mancata condanna esplicita di ieri",
+   "u": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/29/miliband-gb-non-puo-sostenere-lattacco-degli-usa-a-cuba_b198079c-3a83-487d-9cf0-207860c05ac0.html",
+   "p": "2026-12-29T09:36:41+00:00",
    "img": "",
    "yt": "",
    "ids": [
-    "bfc8211204ca",
-    "dff90a6354ed",
-    "a594adaccd36",
-    "d5058f67e1ee"
+    "4ec8ae36749d"
    ],
    "fonti": [
     {
      "f": "ANSA",
-     "u": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/guterres-attacco-usa-a-cuba-viola-il-diritto-internazionale_b6ca401d-ca38-4041-9238-4b413d3671e2.html"
-    },
-    {
-     "f": "Sky TG24",
-     "u": "https://tg24.sky.it/mondo/2026/12/28/attacco-usa-cuba-reazioni"
+     "u": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/29/miliband-gb-non-puo-sostenere-lattacco-degli-usa-a-cuba_b198079c-3a83-487d-9cf0-207860c05ac0.html"
     }
    ]
   },
   {
-   "id": "e406ffd216e1",
+   "id": "e8da348a3bb2",
+   "s": "serio",
+   "c": "Mondo",
+   "f": "ANSA",
+   "t": "Residenti cubani, 'costretti a partecipare alla protesta anti-Usa'",
+   "d": "La denuncia sui social: 'Pressing del governo per garantire un'ampia presenza'",
+   "u": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/29/residenti-cubani-costretti-a-partecipare-alla-protesta-anti-usa_f3043a6e-846e-44cc-8b18-9f95c52e7ba4.html",
+   "p": "2026-12-29T09:29:27+00:00",
+   "img": "",
+   "yt": "",
+   "ids": [
+    "e8da348a3bb2"
+   ],
+   "fonti": [
+    {
+     "f": "ANSA",
+     "u": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/29/residenti-cubani-costretti-a-partecipare-alla-protesta-anti-usa_f3043a6e-846e-44cc-8b18-9f95c52e7ba4.html"
+    }
+   ]
+  },
+  {
+   "id": "7391b1d68324",
    "s": "serio",
    "c": "Mondo",
    "f": "Sky TG24",
-   "t": "Cuba, il raid di Trump e l'insofferenza MAGA",
-   "d": "Da quasi settant'anni gli Stati Uniti sperano di rovesciare il regime dell'Avana. Con Trump, però, il dossier Cuba assume anche altri significati, in linea con…",
-   "u": "https://tg24.sky.it/mondo/video/2026/12/28/cuba-raid-trump-maga-1150201",
-   "p": "2026-12-28T20:38:44+00:00",
+   "t": "Attacco a Cuba, Alina Castro: \"Isola si liberi dalla leggenda di mio padre\"",
+   "d": "\"Sono dovuta fuggire dal mio paese a causa delle sue azioni. Non so se andrò sulla sua tomba, lo capirò solo quando sarò a Cuba, libera\", racconta in…",
+   "u": "https://tg24.sky.it/mondo/2026/12/29/attacco-usa-cuba-alina-castro-intervista",
+   "p": "2026-12-29T08:20:05+00:00",
    "img": "",
    "yt": "",
    "ids": [
-    "e406ffd216e1"
+    "7391b1d68324"
    ],
    "fonti": [
     {
      "f": "Sky TG24",
-     "u": "https://tg24.sky.it/mondo/video/2026/12/28/cuba-raid-trump-maga-1150201"
+     "u": "https://tg24.sky.it/mondo/2026/12/29/attacco-usa-cuba-alina-castro-intervista"
     }
    ]
   },
   {
-   "id": "a126882b9c6e",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "Sky TG24",
-   "t": "Cuba, arsenale rudimentale ma temibile per guerra ibrida",
-   "d": "Il presidente Trump ha citato il crescente arsenale militare cubano come ragione principale dell'attacco. Ma dalle informazioni a disposizione, siamo ben…",
-   "u": "https://tg24.sky.it/mondo/video/2026/12/28/cuba-arsenale-1150202",
-   "p": "2026-12-28T20:38:43+00:00",
-   "img": "",
-   "yt": "",
-   "ids": [
-    "a126882b9c6e"
-   ],
-   "fonti": [
-    {
-     "f": "Sky TG24",
-     "u": "https://tg24.sky.it/mondo/video/2026/12/28/cuba-arsenale-1150202"
-    }
-   ]
-  },
-  {
-   "id": "017198f37210",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "Euronews",
-   "t": "Mosca, il premier slovacco Fico incontra Putin e invoca lo stop alle sanzioni: \"L'Ue ha bisogno della Russia\"",
-   "d": "È il quinto incontro tra il premier slovacco e il leader russo dall'inizio dell'invasione dell'Ucraina nel 2022. Fico è tra i principali interlocutori…",
-   "u": "https://it.euronews.com/2026/12/28/mosca-il-premier-slovacco-fico-incontra-putin-e-invoca-lo-stop-alle-sanzioni-lue-ha-bisogn",
-   "p": "2026-12-28T14:23:20+00:00",
-   "img": "",
-   "yt": "",
-   "ids": [
-    "017198f37210",
-    "00b4e80ff607"
-   ],
-   "fonti": [
-    {
-     "f": "Euronews",
-     "u": "https://it.euronews.com/2026/12/28/mosca-il-premier-slovacco-fico-incontra-putin-e-invoca-lo-stop-alle-sanzioni-lue-ha-bisogn"
-    },
-    {
-     "f": "ANSA",
-     "u": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/28/il-premier-slovacco-fico-ricevuto-da-putin-al-cremlino_2851efd7-6138-4be6-927f-586aa3b1918d.html"
-    }
-   ]
-  },
-  {
-   "id": "8f4d0af94887",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "Euronews",
-   "t": "Kashmir, la nevicata più intensa del decennio blocca viaggi e servizi",
-   "d": "Le abbondanti nevicate a Srinagar, nel Kashmir amministrato dall'India, hanno danneggiato veicoli e una houseboat, interrotto l'elettricità e bloccato turisti…",
-   "u": "https://it.euronews.com/video/2026/12/28/kashmir-la-nevicata-piu-intensa-del-decennio-blocca-viaggi-e-servizi",
-   "p": "2026-12-28T20:08:49+00:00",
-   "img": "",
-   "yt": "",
-   "ids": [
-    "8f4d0af94887"
-   ],
-   "fonti": [
-    {
-     "f": "Euronews",
-     "u": "https://it.euronews.com/video/2026/12/28/kashmir-la-nevicata-piu-intensa-del-decennio-blocca-viaggi-e-servizi"
-    }
-   ]
-  },
-  {
-   "id": "76a3cfbeb149",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "Sky TG24",
-   "t": "Cuba dopo l'attacco Usa, le macerie degli edifici colpiti a L'Avana. FOTO",
-   "d": "Gli Stati Uniti hanno preso di mira obiettivi \"di precisione\", come ha spiegato il presidente Trump, tra cui il complesso industriale-militare (EMI), noto come…",
-   "u": "https://tg24.sky.it/mondo/2026/12/28/cuba-attacco-trump-stati-uniti-foto",
-   "p": "2026-12-28T19:55:00+00:00",
-   "img": "",
-   "yt": "",
-   "ids": [
-    "76a3cfbeb149"
-   ],
-   "fonti": [
-    {
-     "f": "Sky TG24",
-     "u": "https://tg24.sky.it/mondo/2026/12/28/cuba-attacco-trump-stati-uniti-foto"
-    }
-   ]
-  },
-  {
-   "id": "e07820ee74e9",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "Euronews",
-   "t": "Istanbul, demolizione controllata fallisce: palazzo crolla sull'autostrada E-5",
-   "d": "Un edificio di 11 piani è crollato verso la trafficata autostrada E-5 di Istanbul durante lavori di demolizione lunedì 28 dicembre 2026. Diversi veicoli sono…",
-   "u": "https://it.euronews.com/video/2026/12/28/istanbul-demolizione-controllata-fallisce-palazzo-crolla-sullautostrada-e-5",
-   "p": "2026-12-28T19:45:45+00:00",
-   "img": "",
-   "yt": "",
-   "ids": [
-    "e07820ee74e9"
-   ],
-   "fonti": [
-    {
-     "f": "Euronews",
-     "u": "https://it.euronews.com/video/2026/12/28/istanbul-demolizione-controllata-fallisce-palazzo-crolla-sullautostrada-e-5"
-    }
-   ]
-  },
-  {
-   "id": "cf7318c871e2",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "Euronews",
-   "t": "Cuba, l'esperto sulla strategia Usa per piegare L’Avana: pressione militare, negoziati e calcolo geopolitico",
-   "d": "Perché gli Stati Un attaccano Cuba ora? L'analista Rogelio Núñez spiega la strategia di Trump per aggirare il Congresso, fare pressione sulla leadership cubana…",
-   "u": "https://it.euronews.com/2026/12/28/cuba-lesperto-sulla-strategia-usa-per-piegare-lavana-pressione-militare-negoziati-e-calcol",
-   "p": "2026-12-28T19:22:06+00:00",
-   "img": "",
-   "yt": "",
-   "ids": [
-    "cf7318c871e2"
-   ],
-   "fonti": [
-    {
-     "f": "Euronews",
-     "u": "https://it.euronews.com/2026/12/28/cuba-lesperto-sulla-strategia-usa-per-piegare-lavana-pressione-militare-negoziati-e-calcol"
-    }
-   ]
-  },
-  {
-   "id": "d4b8672a5d1f",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "Euronews",
-   "t": "Camerun, calca prima del concerto del rapper Tiakola: i morti salgono a 21",
-   "d": "Scarpe abbandonate e effetti personali giacevano sparse fuori dallo Stadio Militare di Yaoundé domenica 27 dicembre 2026, il giorno dopo una calca mortale…",
-   "u": "https://it.euronews.com/video/2026/12/28/camerun-calca-prima-del-concerto-del-rapper-tiakola-i-morti-salgono-a-21",
-   "p": "2026-12-28T18:59:52+00:00",
-   "img": "",
-   "yt": "",
-   "ids": [
-    "d4b8672a5d1f"
-   ],
-   "fonti": [
-    {
-     "f": "Euronews",
-     "u": "https://it.euronews.com/video/2026/12/28/camerun-calca-prima-del-concerto-del-rapper-tiakola-i-morti-salgono-a-21"
-    }
-   ]
-  },
-  {
-   "id": "4993dfea1821",
+   "id": "ab84b0acab14",
    "s": "serio",
    "c": "Mondo",
    "f": "ANSA",
-   "t": "Livello del fiume Paraguay supera record del 1983, sono 50 mila le famiglie evacuate",
-   "d": "Il corso che dà il nome al Paese sudamericano supera quota 9,23 metri ad Asunción",
-   "u": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/livello-del-fiume-paraguay-supera-record-del-1983-sono-50-mila_de39612f-d200-4dfe-8e21-af966e69c9c3.html",
-   "p": "2026-12-28T18:51:59+00:00",
+   "t": "Cina, 'l'attacco a Cuba mette a rischio pace nei Caraibi e in tutta America Latina'",
+   "d": "Pechino chiede 'stop immediato ostilità e fine coercizioni e pressioni'",
+   "u": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/29/cina-lattacco-a-cuba-mette-a-rischio-pace-nei-caraibi-e-in-tutta-america_a3ec2e39-eeed-475b-a802-7ebaa8b65018.html",
+   "p": "2026-12-29T08:07:39+00:00",
    "img": "",
    "yt": "",
    "ids": [
-    "4993dfea1821"
+    "ab84b0acab14"
    ],
    "fonti": [
     {
      "f": "ANSA",
-     "u": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/livello-del-fiume-paraguay-supera-record-del-1983-sono-50-mila_de39612f-d200-4dfe-8e21-af966e69c9c3.html"
-    }
-   ]
-  },
-  {
-   "id": "91707e676eaf",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "ANSA",
-   "t": "Pechino, 'ferma condanna per l'attacco americano su Cuba'",
-   "d": "Ripudio della Cina del raid: 'Ancora una volta uso della forza contro uno Stato sovrano'",
-   "u": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/pechino-ferma-condanna-per-lattacco-americano-su-cuba_cdd8b725-d49e-4cfd-bb8a-109363629d32.html",
-   "p": "2026-12-28T11:41:00+00:00",
-   "img": "https://images.agi.it/pictures/agi/agi/2026/12/28/113735663-aa0e8daf-28c0-40f0-b064-cfff0b9b5616.jpg",
-   "yt": "",
-   "ids": [
-    "91707e676eaf",
-    "52fb75c3b3a3",
-    "d42c8a637939"
-   ],
-   "fonti": [
-    {
-     "f": "ANSA",
-     "u": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/pechino-ferma-condanna-per-lattacco-americano-su-cuba_cdd8b725-d49e-4cfd-bb8a-109363629d32.html"
-    },
-    {
-     "f": "AGI",
-     "u": "https://www.agi.it/estero/news/2026-12-28/cuba-rubio-iran-russia-cina-pace-40686041/"
-    }
-   ]
-  },
-  {
-   "id": "79d0da6cae65",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "ANSA",
-   "t": "Vescovi Cuba, 'la priorità è il benessere del popolo'",
-   "d": "\"Chiediamo di evitare gesti e parole che aumentino la bellicosità tra due nazioni sorelle\"",
-   "u": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/vescovi-cuba-la-priorita-e-il-benessere-del-popolo_0eef30a7-a7d2-4414-ad58-17eaaa68c85d.html",
-   "p": "2026-12-28T17:40:50+00:00",
-   "img": "",
-   "yt": "",
-   "ids": [
-    "79d0da6cae65",
-    "29493aaf090f"
-   ],
-   "fonti": [
-    {
-     "f": "ANSA",
-     "u": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/vescovi-cuba-la-priorita-e-il-benessere-del-popolo_0eef30a7-a7d2-4414-ad58-17eaaa68c85d.html"
-    }
-   ]
-  },
-  {
-   "id": "d788037f04da",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "ANSA",
-   "t": "Putin smentisce drone russo in Polonia, 'Stubb lo comunichi a Varsavia'",
-   "d": "Per il presidente russo, il drone mirava a un obiettivo nella regione ucraina di Rivne",
-   "u": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/28/putin-smentisce-drone-russo-in-polonia-stubb-lo-comunichi-a-varsavia_f102a34f-88f8-4edd-ae0a-4228d943ef91.html",
-   "p": "2026-12-28T17:26:39+00:00",
-   "img": "",
-   "yt": "",
-   "ids": [
-    "d788037f04da"
-   ],
-   "fonti": [
-    {
-     "f": "ANSA",
-     "u": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/28/putin-smentisce-drone-russo-in-polonia-stubb-lo-comunichi-a-varsavia_f102a34f-88f8-4edd-ae0a-4228d943ef91.html"
-    }
-   ]
-  },
-  {
-   "id": "55f751722308",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "Sky TG24",
-   "t": "Sky Cube 28/12 - Attacco a Cuba, cosa può succedere adesso?",
-   "d": "Gli Stati Uniti hanno lanciato un \"attacco di precisione\" contro Cuba, con missili su strutture militari nel porto dell'Avana. Quali sono gli obiettivi…",
-   "u": "https://tg24.sky.it/mondo/video/2026/12/28/skycube-attacco-a-cuba-cosa-puo-succedere-adesso-1150161",
-   "p": "2026-12-28T17:03:12+00:00",
-   "img": "",
-   "yt": "",
-   "ids": [
-    "55f751722308",
-    "2a29656f8f6c"
-   ],
-   "fonti": [
-    {
-     "f": "Sky TG24",
-     "u": "https://tg24.sky.it/mondo/video/2026/12/28/skycube-attacco-a-cuba-cosa-puo-succedere-adesso-1150161"
-    }
-   ]
-  },
-  {
-   "id": "272b6162c354",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "Euronews",
-   "t": "Le notizie del giorno | 28 dicembre 2026 - Serale",
-   "d": "Segui l'attualità dall'Europa e dal mondo del 28 dicembre 2026. Ricevi le ultime notizie su economia, spettacolo, politica, cultura, viaggi.",
-   "u": "https://it.euronews.com/video/2026/12/28/le-notizie-del-giorno-28-dicembre-2026-serale",
-   "p": "2026-12-28T17:00:21+00:00",
-   "img": "",
-   "yt": "",
-   "ids": [
-    "272b6162c354",
-    "e727e5793442",
-    "bf394932d7ff",
-    "5aa1d6eafd00"
-   ],
-   "fonti": [
-    {
-     "f": "Euronews",
-     "u": "https://it.euronews.com/video/2026/12/28/le-notizie-del-giorno-28-dicembre-2026-serale"
-    }
-   ]
-  },
-  {
-   "id": "a7269cfe919b",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "ANSA",
-   "t": "Domani alle 9 informativa del ministro Tajani al Senato su Cuba",
-   "d": "Lo riferiscono le opposizioni al termine di una riunione informale dei capigruppo",
-   "u": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/domani-alle-9-informativa-del-ministro-tajani-al-senato-su-cuba_754de9a7-c6a6-4fec-b07a-103fb60d2304.html",
-   "p": "2026-12-28T16:57:16+00:00",
-   "img": "",
-   "yt": "",
-   "ids": [
-    "a7269cfe919b"
-   ],
-   "fonti": [
-    {
-     "f": "ANSA",
-     "u": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/domani-alle-9-informativa-del-ministro-tajani-al-senato-su-cuba_754de9a7-c6a6-4fec-b07a-103fb60d2304.html"
-    }
-   ]
-  },
-  {
-   "id": "d75999ae6487",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "AGI",
-   "t": "I raid ordinati da Trump nei due mandati da presidente",
-   "d": "AGI - Le forze armate statunitensi hanno condotto operazioni sul territorio di almeno nove Paesi durante i due mandati di Donald Trump : Somalia, Iraq, Yemen…",
-   "u": "https://www.agi.it/estero/news/2026-12-28/raid-trump-operazioni-militari-40700570/",
-   "p": "2026-12-28T16:18:51+00:00",
-   "img": "https://images.agi.it/pictures/agi/agi/2026/12/28/161649739-94e28215-127c-4c49-a227-c486ea2751ec.jpg",
-   "yt": "",
-   "ids": [
-    "d75999ae6487",
-    "22b2695bd898"
-   ],
-   "fonti": [
-    {
-     "f": "AGI",
-     "u": "https://www.agi.it/estero/news/2026-12-28/raid-trump-operazioni-militari-40700570/"
-    }
-   ]
-  },
-  {
-   "id": "5a0b2d761bc0",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "ANSA",
-   "t": "Crisi climatica in Perù, dichiarata l'emergenza del sistema elettrico nazionale",
-   "d": "Previste temperature eccezionali per il 'Super Niño', misura in vigore fino a maggio 2027",
-   "u": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/crisi-climatica-in-peru-dichiarata-lemergenza-del-sistema-elettrico-nazionale_a94f87c4-0916-495f-ac26-e27d403e5648.html",
-   "p": "2026-12-28T15:55:17+00:00",
-   "img": "",
-   "yt": "",
-   "ids": [
-    "5a0b2d761bc0"
-   ],
-   "fonti": [
-    {
-     "f": "ANSA",
-     "u": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/crisi-climatica-in-peru-dichiarata-lemergenza-del-sistema-elettrico-nazionale_a94f87c4-0916-495f-ac26-e27d403e5648.html"
-    }
-   ]
-  },
-  {
-   "id": "c5bb06385a43",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "ANSA",
-   "t": "Trump, 'Cuba campo di prigionia, a violare le legge internazionale è la tortura'",
-   "d": "In risposta alle accuse mosse all'attacco americano",
-   "u": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/28/trump-cuba-campo-di-prigionia-a-violare-le-legge-internazionale-e-la-tortura_b705868e-9098-4ad1-84aa-544b65ec5233.html",
-   "p": "2026-12-28T15:33:58+00:00",
-   "img": "",
-   "yt": "",
-   "ids": [
-    "c5bb06385a43"
-   ],
-   "fonti": [
-    {
-     "f": "ANSA",
-     "u": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/28/trump-cuba-campo-di-prigionia-a-violare-le-legge-internazionale-e-la-tortura_b705868e-9098-4ad1-84aa-544b65ec5233.html"
+     "u": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/29/cina-lattacco-a-cuba-mette-a-rischio-pace-nei-caraibi-e-in-tutta-america_a3ec2e39-eeed-475b-a802-7ebaa8b65018.html"
     }
    ]
   }
  ],
  "faceto": [
+  {
+   "id": "1913084530d1",
+   "s": "faceto",
+   "c": "Gossip e TV",
+   "f": "Biccy",
+   "t": "Giancarlo Danto replica all’outing fatto da Federico Fashion Style: “Era fake etero. Lui è gay dovrebbe difendermi”",
+   "d": "Mentre era ancora nella Casa del Grande Fratello, Giancarlo Danto è finito nel mirino di Federico Fashion Style, i due a quanto pare non hanno mai chiarito…",
+   "u": "https://www.biccy.it/giancarlo-danto-replica-allouting-fatto-da-federico-fashion-style-era-fake-etero-lui-e-gay-dovrebbe-difendermi/",
+   "p": "2026-12-29T12:35:27+00:00",
+   "img": "",
+   "yt": ""
+  },
+  {
+   "id": "16522c95d555",
+   "s": "faceto",
+   "c": "Gossip e TV",
+   "f": "Davide Maggio",
+   "t": "Verità Nascoste approda su Canale 5 con l’intervista al giudice Vitelli che nel 2009 assolse Stasi",
+   "d": "Verità Nascoste sbarca su Canale 5 martedì 29 dicembre 2026, in prima serata, con l'intervista al giudice Stefano Vitelli per Garlasco The post Verità Nascoste…",
+   "u": "https://www.davidemaggio.it/verita-nascoste/verita-nascoste-approda-su-canale-5-con-lintervista-al-giudice-vitelli-che-nel-2009-assolse-stasi",
+   "p": "2026-12-29T12:22:11+00:00",
+   "img": "",
+   "yt": ""
+  },
+  {
+   "id": "a89836f1d370",
+   "s": "faceto",
+   "c": "Gossip e TV",
+   "f": "Biccy",
+   "t": "Torino, uccide la moglie: “Non accettava la relazione di nostra figlia con una ragazza”",
+   "d": "A Torino un uomo, Davide Pompa, avrebbe ucciso la moglie Graziella Carena a causa di una serie di tensioni legate alla relazione sentimentale della figlia con…",
+   "u": "https://www.biccy.it/torino-moglie-figlia-ragazza/",
+   "p": "2026-12-29T12:01:24+00:00",
+   "img": "",
+   "yt": ""
+  },
+  {
+   "id": "9f984458b1d9",
+   "s": "faceto",
+   "c": "Comici italiani",
+   "f": "Comedy Central Italia",
+   "t": "Basta Salisbury steak - South Park - Comedy Central",
+   "d": "",
+   "u": "https://www.youtube.com/shorts/g20QOsfNcG0",
+   "p": "2026-12-29T12:00:34+00:00",
+   "img": "https://i.ytimg.com/vi/g20QOsfNcG0/hqdefault.jpg",
+   "yt": "g20QOsfNcG0"
+  },
+  {
+   "id": "46dd544d9dc0",
+   "s": "faceto",
+   "c": "Gossip e TV",
+   "f": "Biccy",
+   "t": "Cecilia Rodriguez si apre sulla gelosia per Ignazio Moser e le polemiche: “Ci dicono che siamo una coppia finta”",
+   "d": "Negli ultimi due anni Cecilia Rodriguez e Ignazio Moser sono stati a più riprese al centro del gossip, prima per i rumor sulla rottura con Belen e le liti…",
+   "u": "https://www.biccy.it/cecilia-rodriguez-gelosia-ignazio-moser/",
+   "p": "2026-12-29T11:16:28+00:00",
+   "img": "",
+   "yt": ""
+  },
+  {
+   "id": "60123b709792",
+   "s": "faceto",
+   "c": "Gossip e TV",
+   "f": "Davide Maggio",
+   "t": "Ascolti TV | Lunedì 28 Dicembre 2026. Il Club dell’1% regge al 18.2% (2.544), Rai1 tiene con Vicky e il suo cucciolo al 16.7% (2.779)",
+   "d": "I dati auditel di lunedì 28 dicembre 2026. Gli ascolti di Vicky e il suo cucciolo, Il Club dell'1%, Affari Tuoi, La Ruota e tutti i programmi The post Ascolti…",
+   "u": "https://www.davidemaggio.it/ascolti-tv/ascolti-tv-lunedi-28-dicembre-2026",
+   "p": "2026-12-29T08:45:04+00:00",
+   "img": "",
+   "yt": ""
+  },
+  {
+   "id": "fbe6ab6e6762",
+   "s": "faceto",
+   "c": "Gossip e TV",
+   "f": "Davide Maggio",
+   "t": "Ascolti TV Total Audience | Lunedì 28 Dicembre 2026. Le soap davanti a tutti, in testa Forbidden Fruit (+34K)",
+   "d": "I dati auditel di lunedì 28 dicembre 2026 in total audience. Classifica dei programmi che guadagnano di più con lo streaming su small screen The post Ascolti…",
+   "u": "https://www.davidemaggio.it/ascolti-tv/ascolti-tv-total-audience-lunedi-28-dicembre-2026",
+   "p": "2026-12-29T08:40:00+00:00",
+   "img": "",
+   "yt": ""
+  },
   {
    "id": "eb59cf979ab2",
    "s": "faceto",
@@ -1304,7 +1306,7 @@
    "s": "faceto",
    "c": "Comici dal mondo",
    "f": "Dry Bar Comedy",
-   "t": "LIE To Your Doctor | Danny Johnson | Dry Bar Comedy Stand-up",
+   "t": "Why Do They Weigh You First?| Danny Johnson | Dry Bar Comedy Stand-up",
    "d": "",
    "u": "https://www.youtube.com/watch?v=h4n4ShpDNQc",
    "p": "2026-12-27T20:00:08+00:00",
@@ -1720,7 +1722,19 @@
    "yt": "bp6iiDGlxpo"
   }
  ],
- "avvisi": [],
+ "avvisi": [
+  {
+   "ids": [
+    "4a654e0559a0",
+    "3fd794ff9482",
+    "e3902ccfcde6"
+   ],
+   "t": "Guerra Ucraina, possibile nuovo scambio progionieri",
+   "u": "https://tg24.sky.it/mondo/video/2026/12/29/guerra-ucraina-possibile-nuovo-scambio-progionieri-1150259",
+   "giorno": "2026-12-29",
+   "quando": "2026-12-29T13:36:22+00:00"
+  }
+ ],
  "fonti": [
   {
    "nome": "ANSA",
