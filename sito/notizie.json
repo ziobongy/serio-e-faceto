@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-28T23:50:22+00:00",
+ "aggiornato": "2026-12-29T00:50:40+00:00",
  "serio": [
   {
    "id": "5029cea02bd4",
@@ -9,7 +9,7 @@
    "t": "Guerra Ucraina, Stubb: Putin ha riconosciuto violazione missile per malfunzionamento",
    "d": "Il presidente finlandese ha avuto un colloquio telefonico con Putin in merito alla violazione dello spazio aereo finlandese del 23 dicembre. Secondo Helsinki…",
    "u": "https://tg24.sky.it/mondo/2026/12/28/guerra-ucraina-russia-ultime-notizie-diretta",
-   "p": "2026-12-28T23:50:22+00:00",
+   "p": "2026-12-28T23:59:00+00:00",
    "img": "https://images.agi.it/pictures/agi/agi/2026/12/28/164028286-7601b96f-140c-4203-93d4-7da21a7483a7.jpg",
    "yt": "",
    "ids": [
@@ -68,28 +68,31 @@
    ]
   },
   {
-   "id": "dc2ac8c86fc2",
+   "id": "e738e0f3d53e",
    "s": "serio",
    "c": "Mondo",
    "f": "Sky TG24",
-   "t": "Attacco Usa a Cuba: \"Avevano armi sofisticate\". Oggi riunione Consiglio Onu",
-   "d": "Il presidente americano ha annunciato su Truth che è stato sferrato \"un attacco di precisione contro Cuba per eliminare il suo programma di droni e missili…",
-   "u": "https://tg24.sky.it/mondo/2026/12/28/usa-cuba-trump-news-diretta",
-   "p": "2026-12-28T23:50:22+00:00",
+   "t": "Attacco a Cuba, convocato Consiglio di Sicurezza Onu",
+   "d": "L'attacco militare condotto dagli Stati Uniti contro siti legati alla produzione di droni a L'Avana ha suscitato un'ondata di condanne internazionali e forti…",
+   "u": "https://tg24.sky.it/mondo/video/2026/12/29/attacco-a-cuba-riunione-consiglio-di-sicurezza-onu-1150223",
+   "p": "2026-12-29T00:25:54+00:00",
    "img": "",
    "yt": "",
    "ids": [
+    "e738e0f3d53e",
     "dc2ac8c86fc2",
-    "9cf79b4e68bf"
+    "1ca79b4fe42d",
+    "b251118d9864",
+    "f0534f835855"
    ],
    "fonti": [
     {
      "f": "Sky TG24",
-     "u": "https://tg24.sky.it/mondo/2026/12/28/usa-cuba-trump-news-diretta"
+     "u": "https://tg24.sky.it/mondo/video/2026/12/29/attacco-a-cuba-riunione-consiglio-di-sicurezza-onu-1150223"
     },
     {
      "f": "ANSA",
-     "u": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/trump-scopriremo-chi-ha-fornito-a-cuba-armi-sofisticate_e8b61ced-20dd-4d7d-a9c2-1a0b4e766a0c.html"
+     "u": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/riunione-di-emergenza-del-consiglio-sicurezza-onu-su-cuba-domani_6a923425-eab2-403f-8514-6ae846f59bd4.html"
     }
    ]
   },
@@ -123,34 +126,6 @@
     {
      "f": "Euronews",
      "u": "https://it.euronews.com/video/2026/12/28/miami-little-havana-in-festa-per-i-raid-militari-usa-contro-cuba"
-    }
-   ]
-  },
-  {
-   "id": "e738e0f3d53e",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "Sky TG24",
-   "t": "Attacco a Cuba, convocato Consiglio di Sicurezza Onu",
-   "d": "L'attacco militare condotto dagli Stati Uniti contro siti legati alla produzione di droni a L'Avana ha suscitato un'ondata di condanne internazionali e forti…",
-   "u": "https://tg24.sky.it/mondo/video/2026/12/29/attacco-a-cuba-riunione-consiglio-di-sicurezza-onu-1150223",
-   "p": "2026-12-28T23:48:28+00:00",
-   "img": "",
-   "yt": "",
-   "ids": [
-    "e738e0f3d53e",
-    "1ca79b4fe42d",
-    "b251118d9864",
-    "f0534f835855"
-   ],
-   "fonti": [
-    {
-     "f": "Sky TG24",
-     "u": "https://tg24.sky.it/mondo/video/2026/12/29/attacco-a-cuba-riunione-consiglio-di-sicurezza-onu-1150223"
-    },
-    {
-     "f": "ANSA",
-     "u": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/riunione-di-emergenza-del-consiglio-sicurezza-onu-su-cuba-domani_6a923425-eab2-403f-8514-6ae846f59bd4.html"
     }
    ]
   },
@@ -299,7 +274,7 @@
    "s": "serio",
    "c": "Mondo",
    "f": "Sky TG24",
-   "t": "Il bombardamento a Cuba: l'operazione Usa minuto per minuto",
+   "t": "Il bombardamento a Cuba: l'operazione Usa nel dettaglio",
    "d": "Un'operazione mirata quella americana su Cuba, per distruggere una base in cui venivano - secondo Trump - assemblati e testati velivoli senza pilota…",
    "u": "https://tg24.sky.it/mondo/video/2026/12/28/attacco-cuba-operazione-usa-1150189",
    "p": "2026-12-28T19:39:20+00:00",
@@ -401,25 +376,66 @@
    ]
   },
   {
-   "id": "3bb4bc882ea0",
+   "id": "5e649f091216",
    "s": "serio",
    "c": "Mondo",
-   "f": "Sky TG24",
-   "t": "Guerra Iran, Teheran: \"Attacco Usa a Cuba è violazione del diritto internazionale\"",
-   "d": "\"Condanniamo l'aggressione militare degli Stati Uniti contro Cuba\", ha affermato il portavoce del ministero degli Esteri dell'Iran Esmaeil Baghaei. Intanto…",
-   "u": "https://tg24.sky.it/mondo/2026/12/28/guerra-iran-usa-trump-news-diretta",
-   "p": "2026-12-28T23:50:22+00:00",
-   "img": "",
+   "f": "AGI",
+   "t": "Guterres lascia l'Onu dopo dieci anni tra guerre e crisi globale",
+   "d": "Dopo dieci anni alla guida delle Nazioni Unite, António Guterres lascerà giovedì l'incarico di segretario generale con un bilancio contrastante e…",
+   "u": "https://www.agi.it/estero/news/2026-12-29/guterres-onu-guerre-crisi-mandato-40698121/",
+   "p": "2026-12-29T00:19:00+00:00",
+   "img": "https://images.agi.it/pictures/agi/agi/2026/12/28/142453555-529e562d-6564-4e3b-94b9-93a4f0930501.jpg",
    "yt": "",
    "ids": [
-    "3bb4bc882ea0",
-    "3a14e35574d3",
-    "c145c2e388df"
+    "5e649f091216"
    ],
    "fonti": [
     {
-     "f": "Sky TG24",
-     "u": "https://tg24.sky.it/mondo/2026/12/28/guerra-iran-usa-trump-news-diretta"
+     "f": "AGI",
+     "u": "https://www.agi.it/estero/news/2026-12-29/guterres-onu-guerre-crisi-mandato-40698121/"
+    }
+   ]
+  },
+  {
+   "id": "76352ffc791f",
+   "s": "serio",
+   "c": "Mondo",
+   "f": "AGI",
+   "t": "Ue, dalla difesa ai migranti: le priorità della presidenza lituana",
+   "d": "Resilienza, gestione delle crisi e preparazione. Sono le parole chiave del programma della presidenza lituana del Consiglio dell'Unione europea , che prenderà…",
+   "u": "https://www.agi.it/estero/news/2026-12-29/ue-semestre-lituania-difesa-migranti-40700699/",
+   "p": "2026-12-29T00:18:00+00:00",
+   "img": "https://images.agi.it/pictures/agi/agi/2026/12/28/163122843-3f55e3d7-430a-493b-842c-29ad1084ccc8.jpg",
+   "yt": "",
+   "ids": [
+    "76352ffc791f"
+   ],
+   "fonti": [
+    {
+     "f": "AGI",
+     "u": "https://www.agi.it/estero/news/2026-12-29/ue-semestre-lituania-difesa-migranti-40700699/"
+    }
+   ]
+  },
+  {
+   "id": "af7c81c95475",
+   "s": "serio",
+   "c": "Mondo",
+   "f": "ANSA",
+   "t": "Cuba, il presidente brasiliano Lula condanna il raid 'inaccettabile' degli Stati Uniti",
+   "d": "'La vera minaccia alla pace è l'unilateralismo'",
+   "u": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/29/cuba-il-presidente-brasiliano-lula-condanna-il-raid-inaccettabile-degli-stati-uniti_120ff85e-9dfe-4e3e-9281-65f7ce0f324e.html",
+   "p": "2026-12-29T00:12:47+00:00",
+   "img": "",
+   "yt": "",
+   "ids": [
+    "af7c81c95475",
+    "11c16e486185"
+   ],
+   "fonti": [
+    {
+     "f": "ANSA",
+     "u": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/29/cuba-il-presidente-brasiliano-lula-condanna-il-raid-inaccettabile-degli-stati-uniti_120ff85e-9dfe-4e3e-9281-65f7ce0f324e.html"
     }
    ]
   },
@@ -431,7 +447,7 @@
    "t": "Attacco a Cuba, Trump: \"I missili potevano raggiungere USA\"",
    "d": "L'attacco a Cuba da parte degli Stati Uniti. Ad annunciare l'operazione è stato il presidente Donald Trump su Truth social. Un \"attacco di precisione\" su…",
    "u": "https://tg24.sky.it/mondo/video/2026/12/29/attacco-cuba-trump-1150221",
-   "p": "2026-12-28T23:50:22+00:00",
+   "p": "2026-12-29T00:05:43+00:00",
    "img": "",
    "yt": "",
    "ids": [
@@ -441,6 +457,29 @@
     {
      "f": "Sky TG24",
      "u": "https://tg24.sky.it/mondo/video/2026/12/29/attacco-cuba-trump-1150221"
+    }
+   ]
+  },
+  {
+   "id": "3bb4bc882ea0",
+   "s": "serio",
+   "c": "Mondo",
+   "f": "Sky TG24",
+   "t": "Guerra Iran, Teheran: \"Attacco Usa a Cuba è violazione del diritto internazionale\"",
+   "d": "\"Condanniamo l'aggressione militare degli Stati Uniti contro Cuba\", ha affermato il portavoce del ministero degli Esteri dell'Iran Esmaeil Baghaei. Intanto…",
+   "u": "https://tg24.sky.it/mondo/2026/12/28/guerra-iran-usa-trump-news-diretta",
+   "p": "2026-12-28T23:59:00+00:00",
+   "img": "",
+   "yt": "",
+   "ids": [
+    "3bb4bc882ea0",
+    "3a14e35574d3",
+    "c145c2e388df"
+   ],
+   "fonti": [
+    {
+     "f": "Sky TG24",
+     "u": "https://tg24.sky.it/mondo/2026/12/28/guerra-iran-usa-trump-news-diretta"
     }
    ]
   },
@@ -945,56 +984,21 @@
      "u": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/28/trump-cuba-campo-di-prigionia-a-violare-le-legge-internazionale-e-la-tortura_b705868e-9098-4ad1-84aa-544b65ec5233.html"
     }
    ]
-  },
-  {
-   "id": "2a0221b7c8ad",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "ANSA",
-   "t": "Israele, 255 fermati in tre settimane di proteste contro governo Eisenkot",
-   "d": "Oltre la metà minorenni",
-   "u": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/28/israele-255-fermati-in-tre-settimane-di-proteste-contro-governo-eisenkot_f703d39a-d097-4ac5-adb0-7bed6a3a33a2.html",
-   "p": "2026-12-28T09:21:21+00:00",
-   "img": "https://images.agi.it/pictures/agi/agi/2026/12/27/173606384-12188748-3177-4e57-b78d-c8b5326cad5b.jpg",
-   "yt": "",
-   "ids": [
-    "2a0221b7c8ad",
-    "bf504ee01afa"
-   ],
-   "fonti": [
-    {
-     "f": "ANSA",
-     "u": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/28/israele-255-fermati-in-tre-settimane-di-proteste-contro-governo-eisenkot_f703d39a-d097-4ac5-adb0-7bed6a3a33a2.html"
-    },
-    {
-     "f": "AGI",
-     "u": "https://www.agi.it/estero/news/2026-12-28/israele-eisenkot-hagari-portavoce-40673782/"
-    }
-   ]
-  },
-  {
-   "id": "0dd408107ae2",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "ANSA",
-   "t": "Sheinbaum, 'rispetto incondizionato per la sovranità di Cuba'",
-   "d": "La presidente messicana interviene su X",
-   "u": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/sheinbaum-rispetto-incondizionato-per-la-sovranita-di-cuba_96756741-07a9-4fa6-baaa-24b9d22add53.html",
-   "p": "2026-12-28T14:58:39+00:00",
-   "img": "",
-   "yt": "",
-   "ids": [
-    "0dd408107ae2"
-   ],
-   "fonti": [
-    {
-     "f": "ANSA",
-     "u": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/sheinbaum-rispetto-incondizionato-per-la-sovranita-di-cuba_96756741-07a9-4fa6-baaa-24b9d22add53.html"
-    }
-   ]
   }
  ],
  "faceto": [
+  {
+   "id": "eb59cf979ab2",
+   "s": "faceto",
+   "c": "Gossip e TV",
+   "f": "Biccy",
+   "t": "Pino Strabioli contro Alessandro Cattelan: “Si sente il più grande conduttore tv della terra”",
+   "d": "Chi gestisce Alessandro Cattelan ha provato in tutti i modi a farlo apprezzare dal pubblico generalista, ma la sua conduzione continua a piacere soprattutto…",
+   "u": "https://www.biccy.it/pino-strabioli-alessandro-cattelan/",
+   "p": "2026-12-29T00:27:52+00:00",
+   "img": "",
+   "yt": ""
+  },
   {
    "id": "1ea4627da067",
    "s": "faceto",
