@@ -15,8 +15,13 @@
     {"nome": "Euronews", "sezione": "serio", "categoria": "Mondo", "url": "https://it.euronews.com/rss?level=theme&name=news", "escludi": "^Le notizie del giorno"},
     {"nome": "Biccy", "sezione": "faceto", "categoria": "Gossip e TV", "url": "https://www.biccy.it/feed/"},
     {"nome": "Davide Maggio", "sezione": "faceto", "categoria": "Gossip e TV", "url": "https://www.davidemaggio.it/feed"},
-    {"nome": "Lercio (satira)", "sezione": "faceto", "categoria": "Satira", "url": "https://www.lercio.it/feed/"}
+    {"nome": "Lercio (satira)", "sezione": "faceto", "categoria": "Satira", "url": "https://www.lercio.it/feed/"},
+    {"nome": "Hacker News", "sezione": "tech", "categoria": "Tendenze", "url": "https://hnrss.org/frontpage?points=150", "hacker_news": true},
+    {"nome": "TechCrunch", "sezione": "tech", "categoria": "AI", "url": "https://techcrunch.com/category/artificial-intelligence/feed/"},
+    {"nome": "Punto Informatico", "sezione": "tech", "categoria": "Informatica", "url": "https://www.punto-informatico.it/feed/", "etichette": {"AI": "AI"}, "escludi_etichette": ["Offerte"]},
+    {"nome": "InfoQ", "sezione": "tech", "categoria": "Sviluppo", "url": "https://feed.infoq.com/"}
   ],
+  "github": {"nome": "GitHub", "categoria": "GitHub", "giorni": 7, "quanti": 25},
   "youtube": [
     {"nome": "Comedy Central Italia", "categoria": "Comici italiani", "handle": "@ComedyCentralItalia"},
     {"nome": "Comedy Central Stand-Up", "categoria": "Comici dal mondo", "id": "UCtw7q4SyOeoCwM1i_3x8lDg"},

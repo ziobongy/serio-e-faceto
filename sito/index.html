@@ -11,6 +11,7 @@
 :root{color-scheme:light dark;--bg:light-dark(#fff,#0f1330);--ink:light-dark(#10142b,#f1f3ff);--soft:light-dark(#565c78,#b3b9d9);--line:light-dark(#dcdfec,#2c3260);--acc:light-dark(#1f3bff,#8fa0ff);--on:light-dark(#fff,#0f1330);--out:light-dark(#1f3bff,#090c20)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 .fun{--bg:light-dark(#ffd91a,#2b2100);--ink:light-dark(#1d1600,#ffe98a);--soft:light-dark(#574500,#d9bf5a);--line:light-dark(#d9b400,#5a4700);--acc:light-dark(#c4004f,#ff7fae);--on:light-dark(#fff,#2b2100)}
+.tech{--bg:light-dark(#8fe6f2,#06262d);--ink:light-dark(#05242b,#c4f3fa);--soft:light-dark(#1c4a54,#86bfc9);--line:light-dark(#5cc3d2,#1b4a54);--acc:light-dark(#4a14a8,#c9adff);--on:light-dark(#fff,#06262d)}
 *{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
 html,body{height:100%}body{margin:0;background:var(--out);font:16px/1.5 Rubik,system-ui,sans-serif;overflow:hidden}
 .app{position:relative;height:100%;display:grid;grid-template-rows:minmax(0,1fr) auto;background:var(--bg);color:var(--ink);overflow:hidden;transition:background .25s}
@@ -33,7 +34,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;min-he
 .card{margin-bottom:26px}.card .o{display:block;width:100%;position:relative}.card .b{display:flex;gap:8px;margin-top:10px}.card .b>div{flex:1}
 .len{position:absolute;right:10px;bottom:10px;background:#1d1600;color:#fff;border-radius:12px;padding:2px 10px;font-size:14px}
 .set{display:flex;justify-content:space-between;align-items:center;gap:12px;border-top:1px solid var(--line);padding:12px 0}
-nav{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);padding:4px 4px max(6px,env(safe-area-inset-bottom))}
+nav{display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid var(--line);padding:4px 4px max(6px,env(safe-area-inset-bottom))}
 nav button{display:grid;justify-items:center;gap:2px;padding:7px 0;font-size:13px;color:var(--soft)}nav svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}nav [aria-current=page]{color:var(--acc);font-weight:500}
 </style>
 <div class="app" id="app">
@@ -51,12 +52,12 @@ img.art{aspect-ratio:16/9;object-fit:cover;background:var(--line)}h2,h3{overflow
 const $=i=>document.getElementById(i);
 const E=s=>String(s??'').replace(/[&<>"']/g,c=>`&#${c.charCodeAt(0)};`);
 const safe=u=>/^https?:\/\//.test(u||'')?E(u):'#';
-const ic={n:'<path d="M4 5h13v14H6a2 2 0 0 1-2-2zM17 9h3v8a2 2 0 0 1-2 2M7 9h7M7 13h7"/>',f:'<circle cx="12" cy="12" r="9"/><path d="M8 14q4 5 8 0zM8 9h1M15 9h1"/>',s:'<path d="M6 4h12v16l-6-4-6 4z"/>',p:'<path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4zM10 21h4"/>'};
-const tabs=[['n','Serio'],['f','Faceto'],['s','Salvati'],['p','Avvisi']];
+const ic={t:'<path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/>',n:'<path d="M4 5h13v14H6a2 2 0 0 1-2-2zM17 9h3v8a2 2 0 0 1-2 2M7 9h7M7 13h7"/>',f:'<circle cx="12" cy="12" r="9"/><path d="M8 14q4 5 8 0zM8 9h1M15 9h1"/>',s:'<path d="M6 4h12v16l-6-4-6 4z"/>',p:'<path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4zM10 21h4"/>'};
+const tabs=[['n','Serio'],['t','Tech'],['f','Faceto'],['s','Salvati'],['p','Avvisi']];
 const load=(k,b)=>{try{return JSON.parse(localStorage.getItem(k))??b}catch(e){return b}};
 const store=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
-let D=load('sf-dati',null),saved=load('sf-salvati',[]),tab='n',cat='Tutto',open=null,last=null,err='',at=0;
-const all=()=>[...(D?.serio||[]),...(D?.faceto||[]),...saved];
+let D=load('sf-dati',null),saved=load('sf-salvati',[]),tab='n',cat='Tutto',tcat='Tutto',open=null,last=null,err='',at=0;
+const all=()=>[...(D?.serio||[]),...(D?.faceto||[]),...(D?.tech||[]),...saved];
 const by=i=>all().find(v=>v.id===i);
 const isS=i=>saved.some(v=>v.id===i);
 const ago=p=>{const m=Math.max(0,Math.round((Date.now()-new Date(p))/6e4));if(m<60)return m<2?'adesso':m+' minuti fa';const h=Math.round(m/60);if(h<24)return h===1?'1 ora fa':h+' ore fa';const g=Math.round(h/24);return g===1?'ieri':g+' giorni fa'};
@@ -68,15 +69,19 @@ const card=v=>`<article class="card">${v.img?`<button class="o" data-open="${E(v
 const today=()=>new Date().toLocaleDateString('it-IT',{weekday:'long',day:'numeric',month:'long'});
 const upd=()=>`<p class="m" style="margin-top:18px">${err?E(err)+' ':''}${D?`Aggiornato ${ago(D.aggiornato)}. `:''}<button id="re" class="lk">Ricarica</button></p>`;
 const none=t=>`<p style="margin-top:20px">${t}</p>`;
+const TC={Tendenze:'Di cosa si parla',GitHub:'Nuovi repository in ascesa',AI:'Intelligenza artificiale',Informatica:'Informatica',Sviluppo:'Sviluppo software'};
+const num=n=>Number(n).toLocaleString('it-IT');
+const trow=v=>`<div class="row"><button class="t" data-open="${E(v.id)}"><h3>${E(v.t)}</h3>${v.c==='GitHub'&&v.d?`<p>${E(v.d)}</p>`:''}<p class="m">${v.c==='GitHub'?`${num(v.n)} stelle${v.lang?', '+E(v.lang):''}`:`${E(v.f)}, ${v.n?num(v.n)+' punti':ago(v.p)}`}</p></button>${sv(v)}</div>`;
 const V={
+t(){const l=D?.tech||[],cs=Object.keys(TC).filter(c=>l.some(v=>v.c===c));if(tcat!=='Tutto'&&!cs.includes(tcat))tcat='Tutto';const of=c=>l.filter(v=>v.c===c);return`<h1>Tech</h1><p class="m">Tendenze, codice e AI</p>${l.length?`<div class="chips">${['Tutto',...cs].map(c=>`<button data-cat="${E(c)}" aria-pressed="${c===tcat}">${E(c)}</button>`).join('')}</div>${tcat==='Tutto'?cs.map(c=>`<h2 style="margin:26px 0 12px">${TC[c]}</h2>${of(c).slice(0,4).map(trow).join('')}${of(c).length>4?`<button class="lk" data-cat="${E(c)}">Vedi tutti (${of(c).length})</button>`:''}`).join(''):`<h2 style="margin:20px 0 12px">${TC[tcat]}</h2>${tcat==='GitHub'?'<p class="m" style="margin-bottom:12px">Creati negli ultimi 7 giorni, ordinati per stelle</p>':''}${of(tcat).map(trow).join('')}`}`:none(err||'Le notizie arrivano dopo il primo aggiornamento.')}${upd()}`},
 n(){const l=D?.serio||[];if(!l.length)return`<h1>Serio</h1>${none(err||'Le notizie arrivano dopo il primo aggiornamento.')}${upd()}`;const[a,...r]=l;return`<h1>Serio</h1><p class="m">Le notizie di ${today()}</p><button class="lead" data-open="${E(a.id)}">${pic(a)}<h2>${E(a.t)}</h2><p>${E(a.d)}</p><p class="m">${E(src(a))}, ${ago(a.p)}</p></button><div style="margin-top:18px">${r.map(row).join('')}</div>${upd()}`},
 f(){const l=D?.faceto||[],cs=['Tutto',...new Set(l.map(v=>v.c))];if(!cs.includes(cat))cat='Tutto';const w=l.filter(v=>cat==='Tutto'||v.c===cat);return`<h1>Faceto</h1><p class="m">Il peggio del meglio di oggi</p><div class="chips">${cs.map(c=>`<button data-cat="${E(c)}" aria-pressed="${c===cat}">${E(c)}</button>`).join('')}</div>${w.length?`<button class="pill" id="rnd" style="width:100%;margin-bottom:22px">Fammi ridere a caso</button>${w.map(card).join('')}`:none('Ancora niente da ridere.')}${upd()}`},
 s(){return`<h1>Salvati</h1><p class="m" style="margin-bottom:16px">${saved.length?'Restano su questo telefono':'Ancora niente qui. Tocca il segnalibro accanto a una notizia o a un video.'}</p>${saved.map(row).join('')}`},
 p(){const a=D?.avvisi||[];return`<h1>Avvisi</h1><p class="m" style="margin-bottom:16px">Inviati su Telegram negli ultimi due giorni</p>${a.map(x=>`<div class="row"><a class="t" href="${safe(x.u)}" target="_blank" rel="noopener"><h3>${E(x.t)}</h3><p class="m">${ago(x.quando)}</p></a></div>`).join('')||'<p>Nessun avviso. Arrivano quando più testate riportano lo stesso fatto.</p>'}<h2 style="margin:26px 0 12px">Fonti</h2>${(D?.fonti||[]).map(f=>`<div class="set"><b>${E(f.nome)}</b><span class="m">${f.ok?'funziona':'non risponde'}</span></div>`).join('')}${upd()}`}};
-function draw(top){$('app').classList.toggle('fun',open?open.s==='faceto':tab==='f');const m=$('main'),x=m.querySelector('.chips')?.scrollLeft||0;m.innerHTML=V[tab]();const k=m.querySelector('.chips');if(k)k.scrollLeft=x;$('nav').innerHTML=tabs.map(([k,l])=>`<button data-tab="${k}" ${k===tab?'aria-current="page"':''}><svg viewBox="0 0 24 24" aria-hidden="true">${ic[k]}</svg>${l}</button>`).join('');if(top)m.scrollTop=0}
+function draw(top){const z=open?open.s:{f:'faceto',t:'tech'}[tab];$('app').classList.toggle('fun',z==='faceto');$('app').classList.toggle('tech',z==='tech');const m=$('main'),x=m.querySelector('.chips')?.scrollLeft||0;m.innerHTML=V[tab]();const k=m.querySelector('.chips');if(k)k.scrollLeft=x;$('nav').innerHTML=tabs.map(([k,l])=>`<button data-tab="${k}" ${k===tab?'aria-current="page"':''}><svg viewBox="0 0 24 24" aria-hidden="true">${ic[k]}</svg>${l}</button>`).join('');if(top)m.scrollTop=0}
 function sheet(){const e=$('sheet'),v=open;e.hidden=!v;$('main').inert=$('nav').inert=!!v;if(!v){e.innerHTML='';return}
 const f=v.fonti?.length?v.fonti:[{f:v.f,u:v.u}];
-e.innerHTML=`<div class="top"><button id="back"><b>← Indietro</b></button>${sv(v)}</div>${/^[\w-]{11}$/.test(v.yt)?`<iframe class="yt" src="https://www.youtube-nocookie.com/embed/${v.yt}?playsinline=1" title="${E(v.t)}" allow="autoplay; encrypted-media; fullscreen; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>`:pic(v)}<h2>${E(v.t)}</h2><p class="m">${E(v.c)}, ${ago(v.p)}</p>${v.d?`<p class="x">${E(v.d)}</p>`:''}<div class="go">${f.map(x=>`<a class="pill" href="${safe(x.u)}" target="_blank" rel="noopener">${v.yt?'Apri su YouTube':'Leggi su '+E(x.f)}</a>`).join('')}</div>`;e.scrollTop=0;$('back').focus({preventScroll:true})}
+e.innerHTML=`<div class="top"><button id="back"><b>← Indietro</b></button>${sv(v)}</div>${/^[\w-]{11}$/.test(v.yt)?`<iframe class="yt" src="https://www.youtube-nocookie.com/embed/${v.yt}?playsinline=1" title="${E(v.t)}" allow="autoplay; encrypted-media; fullscreen; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>`:pic(v)}<h2>${E(v.t)}</h2><p class="m">${E(v.c)}, ${ago(v.p)}${v.lang?', '+E(v.lang):''}${v.c==='GitHub'?', '+num(v.n)+' stelle':''}</p>${v.d?`<p class="x">${E(v.d)}</p>`:''}<div class="go">${f.map(x=>`<a class="pill" href="${safe(x.u)}" target="_blank" rel="noopener">${v.yt?'Apri su YouTube':x.l?E(x.l):'Leggi su '+E(x.f)}</a>`).join('')}</div>`;e.scrollTop=0;$('back').focus({preventScroll:true})}
 function show(i){const v=by(i);if(!v)return;last=i;open=v;history.pushState({v:1},'');draw();sheet()}
 function shut(){open=null;draw();sheet();[...$('main').querySelectorAll('button.t,.lead')].find(b=>b.dataset.open===last)?.focus({preventScroll:true})}
 async function get(){at=Date.now();try{const r=await fetch('notizie.json',{cache:'no-store'});if(!r.ok)throw 0;D=await r.json();err='';store('sf-dati',D)}catch(e){err=D?'Non riesco ad aggiornare: vedi le ultime notizie scaricate.':'Non riesco a scaricare le notizie.'}if(!open)draw()}
@@ -84,7 +89,7 @@ $('app').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)r
 if(d.tab){tab=d.tab;draw(1)}
 else if(d.open)show(d.open);
 else if(d.save){const v=open?.id===d.save?open:by(d.save);saved=isS(d.save)?saved.filter(x=>x.id!==d.save):[v,...saved];store('sf-salvati',saved);if(open)b.setAttribute('aria-pressed',isS(d.save));draw();if(!open)[...$('main').querySelectorAll('.sv')].find(x=>x.dataset.save===d.save)?.focus({preventScroll:true})}
-else if(d.cat){cat=d.cat;draw()}
+else if(d.cat){if(tab==='t'){tcat=d.cat;draw(1)}else{cat=d.cat;draw()}}
 else if(b.id==='back')history.back();
 else if(b.id==='re')get();
 else if(b.id==='rnd'){const l=D.faceto.filter(v=>(cat==='Tutto'||v.c===cat)&&v.id!==last);if(l.length)show(l[Math.random()*l.length|0].id)}});

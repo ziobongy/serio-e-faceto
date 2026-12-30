@@ -24,7 +24,7 @@ from zoneinfo import ZoneInfo
 BASE = Path(__file__).resolve().parent
 ROMA = ZoneInfo("Europe/Rome")
 AGENTE = "Mozilla/5.0 (compatible; SerioEFaceto/1.0; lettore RSS personale)"
-ORE_MAX = {"serio": 36, "faceto": 72, "video": 24 * 14}
+ORE_MAX = {"serio": 36, "faceto": 72, "tech": 72, "github": 24 * 8, "video": 24 * 14}
 MAX_PER_FONTE = 40
 VUOTE = set("""alla alle allo agli anche ancora ansa come con contro cosa dagli dal dalla dalle
 dallo degli dei del della delle dello dopo dove ecco era fra gli hanno nel nella nelle nello negli
@@ -37,6 +37,8 @@ def scarica(url, tentativi=3):
     for n in range(tentativi):
         try:
             req = urllib.request.Request(url, headers={"User-Agent": AGENTE, "Accept-Language": "it"})
+            if url.startswith("https://api.github.com/") and os.getenv("GITHUB_TOKEN"):
+                req.add_unredirected_header("Authorization", "Bearer " + os.environ["GITHUB_TOKEN"])
             with urllib.request.urlopen(req, timeout=20) as r:
                 return r.read(5_000_000)
         except (urllib.error.URLError, TimeoutError, ConnectionError):
@@ -96,12 +98,14 @@ def quando(s):
     return (d if d.tzinfo else d.replace(tzinfo=timezone.utc)).astimezone(timezone.utc)
 
 
-def leggi_feed(dati, fonte, sezione, categoria, adesso, escludi=None):
+def leggi_feed(dati, fonte, sezione, categoria, adesso, regole=None):
+    regole = regole or {}
+    escludi = regole.get("escludi")
     voci = []
     for it in ET.fromstring(dati).iter():
         if nome(it) not in ("item", "entry"):
             continue
-        c, img, link, yt = {}, "", "", ""
+        c, img, link, yt, etichette = {}, "", "", "", set()
         for el in it.iter():
             n = nome(el)
             if n == "link" and el.get("href"):
@@ -111,6 +115,8 @@ def leggi_feed(dati, fonte, sezione, categoria, adesso, escludi=None):
                 tipo = el.get("type", "") + el.get("medium", "")
                 if n == "thumbnail" or "image" in tipo:
                     img = img or el.get("url")
+            elif n == "category" and el.text:
+                etichette.add(el.text.strip().lower())
             elif n == "videoid":
                 yt = (el.text or "").strip()
             elif n not in c and el.text:
@@ -120,20 +126,52 @@ def leggi_feed(dati, fonte, sezione, categoria, adesso, escludi=None):
         data = quando(c.get("pubdate") or c.get("published") or c.get("updated") or c.get("date"))
         if not (link and titolo and data) or (escludi and re.search(escludi, titolo, re.I)):
             continue
+        if etichette & {e.lower() for e in regole.get("escludi_etichette", [])}:
+            continue
+        # "etichette": {"AI": "AI"} sposta in un'altra categoria le voci con quell'etichetta
+        cat = next((x for e, x in regole.get("etichette", {}).items() if e.lower() in etichette), categoria)
         if not re.fullmatch(r"[\w-]{11}", yt):
             yt = ""
         if yt:
             img = f"https://i.ytimg.com/vi/{yt}/hqdefault.jpg"
         voci.append({
-            "id": hashlib.sha1(link.encode()).hexdigest()[:12], "s": sezione, "c": categoria,
+            "id": hashlib.sha1(link.encode()).hexdigest()[:12], "s": sezione, "c": cat,
             "f": fonte, "t": titolo, "d": "" if yt else testo(c.get("description") or c.get("summary"), 160),
             "u": link, "p": min(data, adesso).isoformat(timespec="seconds"),
             "img": url_ok(img).replace("http://", "https://"), "yt": yt})
+        punti = re.search(r"Points: (\d+)", c.get("description", ""))
+        if regole.get("hacker_news") and punti:
+            commenti = re.search(r"# Comments: (\d+)", c["description"])
+            voci[-1].update(n=int(punti[1]), d=f'{punti[1]} punti, {commenti[1] if commenti else 0} commenti',
+                            fonti=[{"f": fonte, "u": link, "l": "Leggi l’articolo"}])
+            if url_ok(c.get("comments")):
+                voci[-1]["fonti"].append({"f": fonte, "u": url_ok(c["comments"]), "l": "Commenti su Hacker News"})
     voci.sort(key=lambda v: v["p"], reverse=True)
     uniche = {}
     for v in voci:  # certi feed ripetono la stessa notizia con link diversi
         uniche.setdefault(v["t"], v)
     return list(uniche.values())[:MAX_PER_FONTE]
+
+
+def leggi_github(dati, fonte, categoria, adesso):
+    """Risposta dell'API di ricerca GitHub: repository recenti ordinati per stelle."""
+    voci = []
+    for r in json.loads(dati)["items"]:
+        link, data = url_ok(r.get("html_url")), quando(r.get("created_at"))
+        if link and data:
+            voci.append({
+                "id": hashlib.sha1(link.encode()).hexdigest()[:12], "s": "tech", "c": categoria, "f": fonte,
+                "t": testo(r["full_name"]), "d": testo(r.get("description"), 200), "u": link,
+                "p": min(data, adesso).isoformat(timespec="seconds"), "img": "", "yt": "",
+                "n": int(r["stargazers_count"]), "lang": testo(r.get("language")),
+                "fonti": [{"f": fonte, "u": link, "l": "Apri su GitHub"}]})
+    return voci
+
+
+def url_github(conf, adesso):
+    dal = (adesso - timedelta(days=conf["giorni"])).date().isoformat()
+    return ("https://api.github.com/search/repositories?q=created:%3E%3D" + dal
+            + f"&sort=stars&order=desc&per_page={conf['quanti']}")
 
 
 def id_canale(canale, stato):
@@ -153,15 +191,20 @@ def id_canale(canale, stato):
 
 def raccogli(conf, vecchie, stato, adesso):
     tutte, salute = [], []
-    lavori = [(f["nome"], f["sezione"], f["categoria"], lambda f=f: f["url"], f.get("escludi"))
+    lavori = [(f["nome"], f["sezione"], f["categoria"], lambda f=f: f["url"], f)
               for f in conf["feed"]]
     lavori += [(y["nome"], "faceto", y["categoria"],
                 lambda y=y: "https://www.youtube.com/feeds/videos.xml?channel_id=" + id_canale(y, stato),
-                y.get("escludi")) for y in conf["youtube"]]
-    for fonte, sezione, cat, trova_url, escludi in lavori:
+                y) for y in conf["youtube"]]
+    if conf.get("github"):
+        g = conf["github"]
+        lavori.append((g["nome"], "tech", g["categoria"], lambda: url_github(g, adesso), "github"))
+    for fonte, sezione, cat, trova_url, regole in lavori:
         nuove, errore = [], ""
         try:
-            nuove = leggi_feed(scarica(trova_url()), fonte, sezione, cat, adesso, escludi)
+            dati = scarica(trova_url())
+            nuove = (leggi_github(dati, fonte, cat, adesso) if regole == "github"
+                     else leggi_feed(dati, fonte, sezione, cat, adesso, regole))
             if not nuove:
                 errore = "nessuna voce leggibile"
         except Exception as e:  # una fonte rotta non deve fermare le altre
@@ -169,9 +212,10 @@ def raccogli(conf, vecchie, stato, adesso):
         if errore:
             print(f"::warning::{fonte}: {errore}")
         visti = {v["id"] for v in nuove} | {v["t"] for v in nuove}
-        nuove += [v for v in vecchie if v["f"] == fonte and v["id"] not in visti and v["t"] not in visti]
+        if regole != "github" or errore:  # la classifica GitHub si sostituisce per intero
+            nuove += [v for v in vecchie if v["f"] == fonte and v["id"] not in visti and v["t"] not in visti]
         for v in nuove:
-            limite = ORE_MAX["video" if v["yt"] else sezione]
+            limite = ORE_MAX["video" if v["yt"] else "github" if regole == "github" else sezione]
             if adesso - datetime.fromisoformat(v["p"]) <= timedelta(hours=limite):
                 tutte.append(v)
         salute.append({"nome": fonte, "ok": not errore})
@@ -336,6 +380,7 @@ def main(adesso=None, base=BASE):
         "aggiornato": adesso.isoformat(timespec="seconds"),
         "serio": storie[:40],
         "faceto": sorted((v for v in voci if v["s"] == "faceto"), key=lambda v: v["p"], reverse=True)[:80],
+        "tech": sorted((v for v in voci if v["s"] == "tech"), key=lambda v: (v.get("n", 0), v["p"]), reverse=True),
         "avvisi": stato.get("avvisi", [])[::-1], "fonti": salute})
     print(f"{len(storie)} notizie, {sum(s['ok'] for s in salute)} fonti su {len(salute)} funzionanti.")
 

@@ -29,6 +29,9 @@ def rete(url, **_):
     for k, t in TERREMOTO.items():
         if k in url:
             return rss(t, f"Altra storia solo di {k} numero {len(k)}")
+    if "api.github.com" in url:
+        return json.dumps({"items": [{"full_name": "a/b", "html_url": "https://github.com/a/b", "description": None,
+                                      "language": None, "stargazers_count": 9, "created_at": "2026-12-27T00:00:00Z"}]}).encode()
     if "youtube.com/@" in url:
         return b'<link rel="canonical" href="https://www.youtube.com/channel/UC' + b"a" * 22 + b'">'
     if "videos.xml" in url:
@@ -61,6 +64,7 @@ class Prove(unittest.TestCase):
             self.assertEqual(len(d["serio"][0]["fonti"]), 3)
             self.assertEqual(d["serio"][0]["d"], "Testo breve")
             self.assertTrue(any(v["yt"] for v in d["faceto"]))
+            self.assertEqual([v["t"] for v in d["tech"] if v["c"] == "GitHub"], ["a/b"])
             self.assertEqual([f["nome"] for f in d["fonti"] if not f["ok"]], ["Lercio (satira)"])
             self.assertEqual(len(self.giro(base)["faceto"]), len(d["faceto"]))
 
@@ -77,6 +81,18 @@ class Prove(unittest.TestCase):
         for ids in (["0"], ["9", "0"], ["9"]):
             a.avvisa([{**s, "ids": ids}], stato, IMP, ORA, lambda t: inviati.append(t) or True)
         self.assertEqual(len(inviati), 1)
+
+    def test_etichette_e_hacker_news(self):
+        def voce(extra):
+            return (f"<rss><item><title>T</title><link>https://a.it/1</link><pubDate>{format_datetime(ORA)}</pubDate>"
+                    f"{extra}</item></rss>").encode()
+        r = {"etichette": {"AI": "AI"}, "escludi_etichette": ["Offerte"]}
+        leggi = lambda x, r: a.leggi_feed(voce(x), "f", "tech", "Informatica", ORA, r)
+        self.assertEqual(leggi("<category>news</category><category>AI</category>", r)[0]["c"], "AI")
+        self.assertEqual(leggi("<category>Offerte</category>", r), [])
+        v = leggi("<description>&lt;p&gt;Points: 210&lt;/p&gt;&lt;p&gt;# Comments: 33&lt;/p&gt;</description>"
+                  "<comments>https://news.ycombinator.com/item?id=1</comments>", {"hacker_news": True})[0]
+        self.assertEqual((v["n"], v["d"], len(v["fonti"])), (210, "210 punti, 33 commenti", 2))
 
     def test_data_italiana_e_link_nel_guid(self):
         x = b"<rss><item><title>T</title><guid>https://a.it/1</guid><pubDate>lun, 28 dic 2026 21:45:00 GMT</pubDate></item></rss>"

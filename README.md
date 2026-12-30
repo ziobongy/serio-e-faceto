@@ -42,6 +42,8 @@ Tutto è in `fonti.json`.
 - `testate_minime_per_avviso`: quante testate devono riportare lo stesso fatto. Il valore iniziale è 3 su 4. Con 2 arrivano più avvisi.
 - `avvisi_massimi_al_giorno`, `avvisi_massimi_per_giro`, `avvisi_massimi_per_tema`, orari di silenzio e del riepilogo serale (ora italiana).
 - `feed`: aggiungi un oggetto con nome, sezione (`serio` o `faceto`), categoria e URL. Con `escludi` scarti i titoli che corrispondono a un’espressione regolare.
+- `sezione` può essere anche `tech`. `etichette` sposta le voci in un’altra categoria in base ai tag del feed, `escludi_etichette` le scarta.
+- `github`: nuovi repository con più stelle, con `giorni` di età massima e `quanti` mostrarne.
 - `youtube`: indica `handle` (come `@NomeCanale`) oppure `id` (inizia con `UC`).
 
 Lo script confronta titoli e sommari: le parole rare pesano di più, quelle comuni di meno. La sensibilità si regola con `SOGLIA` in `aggiorna.py`. Ogni tanto unirà o separerà storie per errore.
