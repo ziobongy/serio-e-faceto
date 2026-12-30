@@ -1,37 +1,335 @@
 {
- "aggiornato": "2026-12-30T12:53:31+00:00",
+ "aggiornato": "2026-12-30T20:17:09+00:00",
  "serio": [
   {
-   "id": "579c0341f638",
+   "id": "629745313f30",
+   "s": "serio",
+   "c": "Mondo",
+   "f": "Sky TG24",
+   "t": "Cremlino: Putin ha parlato con Trump di \"possibili soluzioni\" a Cuba. LIVE",
+   "d": "\"Rubio è stato inviato a presentare le nostre condizioni a Cuba\" e i colloqui \"stanno andando bene\", ma gli Usa faranno un altro \"attacco se necessario\": lo…",
+   "u": "https://tg24.sky.it/mondo/2026/12/30/cuba-attacco-usa-news-diretta",
+   "p": "2026-12-30T20:00:00+00:00",
+   "img": "",
+   "yt": "",
+   "ids": [
+    "629745313f30",
+    "81b24144f9b5",
+    "ad9c8d0753be"
+   ],
+   "fonti": [
+    {
+     "f": "Sky TG24",
+     "u": "https://tg24.sky.it/mondo/2026/12/30/cuba-attacco-usa-news-diretta"
+    },
+    {
+     "f": "ANSA",
+     "u": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/30/cremlino-putin-ha-parlato-con-trump-di-possibili-soluzioni-a-cuba_dd6749d0-e1e2-45a9-8470-a7e5aa2d0ad0.html"
+    }
+   ]
+  },
+  {
+   "id": "cbda1264055f",
+   "s": "serio",
+   "c": "Mondo",
+   "f": "Sky TG24",
+   "t": "Ucraina, Cremlino: \"Putin e Trump hanno concordato nuovi negoziati negli Emirati\". LIVE",
+   "d": "Lo ha annunciato il consigliere del presidente russo Yuri Ushakov. Trump: \"Ho parlato con il presidente Putin in merito alla guerra tra Russia e Ucraina, ho la…",
+   "u": "https://tg24.sky.it/mondo/2026/12/30/guerra-ucraina-russia-ultime-notizie-diretta",
+   "p": "2026-12-30T20:00:00+00:00",
+   "img": "",
+   "yt": "",
+   "ids": [
+    "cbda1264055f",
+    "478492e732fb"
+   ],
+   "fonti": [
+    {
+     "f": "Sky TG24",
+     "u": "https://tg24.sky.it/mondo/2026/12/30/guerra-ucraina-russia-ultime-notizie-diretta"
+    },
+    {
+     "f": "ANSA",
+     "u": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/30/cremlino-putin-e-trump-hanno-concordato-nuovi-negoziati-negli-emirati-in-gennaio_4ac0a6af-15d1-452c-b7fc-115dacc06772.html"
+    }
+   ]
+  },
+  {
+   "id": "3c4c610df0e8",
+   "s": "serio",
+   "c": "Mondo",
+   "f": "AGI",
+   "t": "Trump sente Putin: \"Vuole la pace in Ucraina\". Ma gli attacchi di Mosca non si arrestano",
+   "d": "AGI - Il presidente Usa, Donald Trump , ha annunciato di aver avuto un colloquio telefonico con il leader russo, Vladimir Putin , \"in merito alla guerra tra…",
+   "u": "https://www.agi.it/estero/news/2026-12-30/ucraina-attacchi-russia-40728252/",
+   "p": "2026-12-30T18:04:03+00:00",
+   "img": "https://images.agi.it/pictures/agi/agi/2026/12/30/180138287-97581f18-2cf4-419b-aeb8-9c8a210d97fe.jpg",
+   "yt": "",
+   "ids": [
+    "3c4c610df0e8",
+    "67b51fdea853"
+   ],
+   "fonti": [
+    {
+     "f": "AGI",
+     "u": "https://www.agi.it/estero/news/2026-12-30/ucraina-attacchi-russia-40728252/"
+    },
+    {
+     "f": "ANSA",
+     "u": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/30/putin-a-trump-la-russia-non-vuole-un-breve-armistizio-ma-una-pace-solida_c4728fbf-3657-46c0-b88c-3e32dd32b47d.html"
+    }
+   ]
+  },
+  {
+   "id": "67f4c719cd97",
+   "s": "serio",
+   "c": "Mondo",
+   "f": "Sky TG24",
+   "t": "Timeline, Cuba, appelli e minacce",
+   "d": "Trump avverte Cuba: \"Rubio tratta con L'Avana, ma tutte le opzioni restano sul tavolo\". Sulla crisi arrivano l'appello di Papa Leone per il bene del popolo…",
+   "u": "https://tg24.sky.it/mondo/video/2026/12/30/timeline-cuba-appelli-minacce-1150493",
+   "p": "2026-12-30T18:02:06+00:00",
+   "img": "https://images.agi.it/pictures/agi/agi/2026/12/30/102336744-bb24c48d-9110-4a15-921e-93c3022020cb.jpg",
+   "yt": "",
+   "ids": [
+    "67f4c719cd97",
+    "cd227096342f",
+    "264e7ed0d712"
+   ],
+   "fonti": [
+    {
+     "f": "Sky TG24",
+     "u": "https://tg24.sky.it/mondo/video/2026/12/30/timeline-cuba-appelli-minacce-1150493"
+    },
+    {
+     "f": "AGI",
+     "u": "https://www.agi.it/estero/news/2026-12-30/cuba-papa-leone-usa-40731271/"
+    }
+   ]
+  },
+  {
+   "id": "7a95fb4cd28f",
+   "s": "serio",
+   "c": "Mondo",
+   "f": "Sky TG24",
+   "t": "Kiev, esplosione in un palazzo: \"Quattro uomini tratti in salvo\"",
+   "d": "La conferma di quanto accaduto è arrivata dal sindaco della città, Vitaly Klitschko. Stando alle prime ricostruzioni della polizia la deflagrazione sarebbe…",
+   "u": "https://tg24.sky.it/mondo/2026/12/30/ucraina-esplosione-palazzo-kiev",
+   "p": "2026-12-30T17:50:00+00:00",
+   "img": "",
+   "yt": "",
+   "ids": [
+    "7a95fb4cd28f",
+    "918de1925a27",
+    "197174407eda"
+   ],
+   "fonti": [
+    {
+     "f": "Sky TG24",
+     "u": "https://tg24.sky.it/mondo/2026/12/30/ucraina-esplosione-palazzo-kiev"
+    },
+    {
+     "f": "ANSA",
+     "u": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/30/fonti-kiev-lesplosione-nel-palazzo-non-legata-ad-un-attacco-russo_9258b627-e02d-485d-8400-2700e57eaede.html"
+    }
+   ]
+  },
+  {
+   "id": "5db7a9384d8a",
+   "s": "serio",
+   "c": "Mondo",
+   "f": "Sky TG24",
+   "t": "Gli auguri di buon anno di Putin, l'unico italiano è Romano Prodi",
+   "d": "L'ex presidente del Consiglio è l’unico italiano tra i destinatari degli auguri dello zar ai leader mondiali . \"Spero siano un auspicio di pace\", ha commentato…",
+   "u": "https://tg24.sky.it/mondo/2026/12/30/putin-auguri-buon-anno-trump-romano-prodi",
+   "p": "2026-12-30T14:30:26+00:00",
+   "img": "",
+   "yt": "",
+   "ids": [
+    "5db7a9384d8a",
+    "53dee8b5af39"
+   ],
+   "fonti": [
+    {
+     "f": "Sky TG24",
+     "u": "https://tg24.sky.it/mondo/2026/12/30/putin-auguri-buon-anno-trump-romano-prodi"
+    },
+    {
+     "f": "ANSA",
+     "u": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/30/putin-augura-buon-anno-a-trump-xi-castro-il-papa.-e-anche-a-prodi_1ba95df2-7f16-4d7a-ab03-8345ff9d6361.html"
+    }
+   ]
+  },
+  {
+   "id": "9a3697ba985b",
+   "s": "serio",
+   "c": "Mondo",
+   "f": "AGI",
+   "t": "Diaz-Canel sfida Trump: \"Cuba non si piegherà all'impero\"",
+   "d": "Il presidente cubano Miguel Díaz-Canel ha giurato che il suo Paese non si \"inginocchierà\" mai davanti all'\"impero\" statunitense. E lo ha fatto mentre…",
+   "u": "https://www.agi.it/estero/news/2026-12-30/cuba-diaz-canel-trump-40737731/",
+   "p": "2026-12-30T20:14:52+00:00",
+   "img": "https://images.agi.it/pictures/agi/agi/2026/12/30/201232565-f19ff5e6-3a21-4f54-b7f4-8642517cf683.jpg",
+   "yt": "",
+   "ids": [
+    "9a3697ba985b"
+   ],
+   "fonti": [
+    {
+     "f": "AGI",
+     "u": "https://www.agi.it/estero/news/2026-12-30/cuba-diaz-canel-trump-40737731/"
+    }
+   ]
+  },
+  {
+   "id": "32fb0bbe90c5",
+   "s": "serio",
+   "c": "Mondo",
+   "f": "Sky TG24",
+   "t": "Berlino, 32enne italiano ucciso da polizia: girava in stato confusionale con un coltello",
+   "d": "Il giovane originario di Bossico, nella Bergamasca, viveva da due anni nella capitale tedesca. Secondo la ricostruzione della polizia, si sarebbe avvicinato…",
+   "u": "https://tg24.sky.it/mondo/2026/12/30/berlino-italiano-ucciso-polizia",
+   "p": "2026-12-30T20:12:00+00:00",
+   "img": "",
+   "yt": "",
+   "ids": [
+    "32fb0bbe90c5"
+   ],
+   "fonti": [
+    {
+     "f": "Sky TG24",
+     "u": "https://tg24.sky.it/mondo/2026/12/30/berlino-italiano-ucciso-polizia"
+    }
+   ]
+  },
+  {
+   "id": "26ee00863b0b",
    "s": "serio",
    "c": "Mondo",
    "f": "ANSA",
-   "t": "Al via lo scambio di prigionieri Mosca-Kiev, atterrato in Bielorussia volo con ucraini",
-   "d": "",
-   "u": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/30/al-via-lo-scambio-di-prigionieri-mosca-kiev-atterrato-in-bielorussia-volo-con-ucraini_18e214d1-ce15-4757-908f-56f74240a03c.html",
-   "p": "2026-12-30T12:37:02+00:00",
-   "img": "https://images.agi.it/pictures/agi/agi/2026/12/29/065430820-d0718e95-3618-40e8-b701-5b5b8e5e90fe.jpg",
+   "t": "Presidente Ecuador, 'Cuba è una dittatura, i cubani meritano di essere liberi'",
+   "d": "Noboa invoca elezioni libere e una vita dignitosa per la popolazione",
+   "u": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/30/presidente-ecuador-cuba-e-una-dittatura-i-cubani-meritano-di-essere-liberi_aa390f15-9371-4d58-8541-1fcedb27c791.html",
+   "p": "2026-12-30T20:11:32+00:00",
+   "img": "",
    "yt": "",
    "ids": [
-    "579c0341f638",
-    "06de5712a453",
-    "7e2b407c922c",
-    "4a654e0559a0",
-    "3fd794ff9482",
-    "e3902ccfcde6"
+    "26ee00863b0b"
    ],
    "fonti": [
     {
      "f": "ANSA",
-     "u": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/30/al-via-lo-scambio-di-prigionieri-mosca-kiev-atterrato-in-bielorussia-volo-con-ucraini_18e214d1-ce15-4757-908f-56f74240a03c.html"
-    },
+     "u": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/30/presidente-ecuador-cuba-e-una-dittatura-i-cubani-meritano-di-essere-liberi_aa390f15-9371-4d58-8541-1fcedb27c791.html"
+    }
+   ]
+  },
+  {
+   "id": "a4c75aed4ca9",
+   "s": "serio",
+   "c": "Mondo",
+   "f": "Sky TG24",
+   "t": "Israele, Eisenkot: \"Entro 140 giorni nuova dottrina di sicurezza nazionale\". LIVE",
+   "d": "Una nuova dottrina di sicurezza nazionale per affrontare le minacce esterne e le criticità interne di Israele. È quanto il primo ministro, Gadi Eisenkot, si è…",
+   "u": "https://tg24.sky.it/mondo/2026/12/30/guerra-iran-usa-trump-news-diretta",
+   "p": "2026-12-30T20:00:00+00:00",
+   "img": "",
+   "yt": "",
+   "ids": [
+    "a4c75aed4ca9"
+   ],
+   "fonti": [
     {
      "f": "Sky TG24",
-     "u": "https://tg24.sky.it/mondo/video/2026/12/30/ucraina-tra-scambio-di-prigionieri-e-attacchi-russi-1150413"
+     "u": "https://tg24.sky.it/mondo/2026/12/30/guerra-iran-usa-trump-news-diretta"
+    }
+   ]
+  },
+  {
+   "id": "5b26be249530",
+   "s": "serio",
+   "c": "Mondo",
+   "f": "Sky TG24",
+   "t": "Cuba, figlia Castro: \"Sotto dittatura da quasi 70 anni\"",
+   "d": "Guarda con speranza all'intervento americano, ma non crede che i vertici dell'Avana siano pronti a cedere. A parlare è Alina Fernández Revuelta, figlia di…",
+   "u": "https://tg24.sky.it/mondo/video/2026/12/30/cuba-figlia-fidel-castro-1150500",
+   "p": "2026-12-30T19:49:17+00:00",
+   "img": "",
+   "yt": "",
+   "ids": [
+    "5b26be249530"
+   ],
+   "fonti": [
+    {
+     "f": "Sky TG24",
+     "u": "https://tg24.sky.it/mondo/video/2026/12/30/cuba-figlia-fidel-castro-1150500"
+    }
+   ]
+  },
+  {
+   "id": "cd0190f788d3",
+   "s": "serio",
+   "c": "Mondo",
+   "f": "ANSA",
+   "t": "Corte suprema nega a Bolsonaro lo sconto di pena previsto dalla nuova legge",
+   "d": "Moraes conferma condanna a 27 anni e 3 mesi, ma cambiano calcoli per benefici penitenziari",
+   "u": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/30/corte-suprema-nega-a-bolsonaro-lo-sconto-di-pena-previsto-dalla-nuova-legge_52c45a1c-8870-4336-af9a-c7ac8a05b377.html",
+   "p": "2026-12-30T19:23:45+00:00",
+   "img": "",
+   "yt": "",
+   "ids": [
+    "cd0190f788d3"
+   ],
+   "fonti": [
+    {
+     "f": "ANSA",
+     "u": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/30/corte-suprema-nega-a-bolsonaro-lo-sconto-di-pena-previsto-dalla-nuova-legge_52c45a1c-8870-4336-af9a-c7ac8a05b377.html"
+    }
+   ]
+  },
+  {
+   "id": "d2c51b2a77d4",
+   "s": "serio",
+   "c": "Mondo",
+   "f": "ANSA",
+   "t": "Esperti in evacuazioni, migliaia di statunitensi rischiano di rimanere bloccati a Cuba",
+   "d": "Ex marines e veterani della Baia dei Porci offrono assistenza a turisti rimasti sull'isola",
+   "u": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/30/esperti-in-evacuazioni-migliaia-di-statunitensi-rischiano-di-rimanere-bloccati-a-cuba_d509faa1-1c52-48f0-a41d-ea5d1d2af7bb.html",
+   "p": "2026-12-30T19:21:58+00:00",
+   "img": "",
+   "yt": "",
+   "ids": [
+    "d2c51b2a77d4"
+   ],
+   "fonti": [
+    {
+     "f": "ANSA",
+     "u": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/30/esperti-in-evacuazioni-migliaia-di-statunitensi-rischiano-di-rimanere-bloccati-a-cuba_d509faa1-1c52-48f0-a41d-ea5d1d2af7bb.html"
+    }
+   ]
+  },
+  {
+   "id": "a6c23c894337",
+   "s": "serio",
+   "c": "Mondo",
+   "f": "Sky TG24",
+   "t": "Francia: pronti a valutare intercettazione missili russi in Ucraina. Cremlino: provocatori",
+   "d": "Il generale Jerome Bellanger, capo di stato maggiore dell'aeronautica francese, in un'intervista a Le Figaro, ha detto che l'esercito francese non esclude più…",
+   "u": "https://tg24.sky.it/mondo/2026/12/30/ucraina-francia-intercettazione-missili-russi",
+   "p": "2026-12-30T13:09:33+00:00",
+   "img": "",
+   "yt": "",
+   "ids": [
+    "a6c23c894337",
+    "c4f55883ebfc"
+   ],
+   "fonti": [
+    {
+     "f": "Sky TG24",
+     "u": "https://tg24.sky.it/mondo/2026/12/30/ucraina-francia-intercettazione-missili-russi"
     },
     {
-     "f": "AGI",
-     "u": "https://www.agi.it/estero/news/2026-12-29/ucraina-russia-scambio-prigionieri-40710468/"
+     "f": "ANSA",
+     "u": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/30/francia-pronta-a-valutare-lintercettazione-di-missili-russi-in-ucraina_7c0e9b02-e5e4-4ae2-b876-fe3f017fedd5.html"
     }
    ]
   },
@@ -43,7 +341,7 @@
    "t": "Spazio, sei ore fuori dalla Iss per riparare una pompa",
    "d": "Intervento completato sulla Stazione spaziale internazionale per ripristinare il funzionamento di una pompa del sistema di raffreddamento. Gli astronauti Anil…",
    "u": "https://tg24.sky.it/mondo/video/2026/12/30/iss-astronauti-riparazione-pompa-1150445",
-   "p": "2026-12-30T12:53:31+00:00",
+   "p": "2026-12-30T13:05:13+00:00",
    "img": "",
    "yt": "",
    "ids": [
@@ -62,51 +360,73 @@
    ]
   },
   {
-   "id": "629745313f30",
+   "id": "b13a50643f5e",
    "s": "serio",
    "c": "Mondo",
    "f": "Sky TG24",
-   "t": "Attacco Usa a Cuba, Trump: \"Colpiremo se serve\". Avviso ad americani: state al riparo LIVE",
-   "d": "\"Rubio è stato inviato a presentare le nostre condizioni a Cuba\" e i colloqui \"stanno andando bene\", ma gli Usa faranno un altro \"attacco se necessario\": lo…",
-   "u": "https://tg24.sky.it/mondo/2026/12/30/cuba-attacco-usa-news-diretta",
-   "p": "2026-12-30T12:53:31+00:00",
+   "t": "Argentina, nubifragio a Cordoba: strade diventano fiumi",
+   "d": "Un violento temporale con fulmini, grandine e raffiche ha allagato le strade di Cordoba, in Argentina, abbattendo alberi e pali della luce. Le stazioni meteo…",
+   "u": "https://tg24.sky.it/mondo/video/2026/12/30/argentina-nubifragio-cordoba-1150499",
+   "p": "2026-12-30T18:43:24+00:00",
    "img": "",
    "yt": "",
    "ids": [
-    "629745313f30",
-    "c016c163408d"
+    "b13a50643f5e"
    ],
    "fonti": [
     {
      "f": "Sky TG24",
-     "u": "https://tg24.sky.it/mondo/2026/12/30/cuba-attacco-usa-news-diretta"
-    },
-    {
-     "f": "ANSA",
-     "u": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/30/trump-le-discussioni-di-rubio-con-cuba-vanno-bene-ma-pronti-ad-altro-raid_a8832a39-650e-4827-b72c-1d7962fc6273.html"
+     "u": "https://tg24.sky.it/mondo/video/2026/12/30/argentina-nubifragio-cordoba-1150499"
     }
    ]
   },
   {
-   "id": "cbda1264055f",
+   "id": "579c0341f638",
    "s": "serio",
    "c": "Mondo",
-   "f": "Sky TG24",
-   "t": "Ucraina, raid russo su Kiev: un morto. Attacco ucraino in Russia: diversi morti. LIVE",
-   "d": "Un morto e 7 feriti nei raid russi della notte su Kiev e sulla regione circostante, colpite da missili e droni. Lo riportano i media locali, a poche ore…",
-   "u": "https://tg24.sky.it/mondo/2026/12/30/guerra-ucraina-russia-ultime-notizie-diretta",
-   "p": "2026-12-30T12:53:31+00:00",
+   "f": "ANSA",
+   "t": "Al via lo scambio di prigionieri Mosca-Kiev, atterrato in Bielorussia volo con ucraini",
+   "d": "",
+   "u": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/30/al-via-lo-scambio-di-prigionieri-mosca-kiev-atterrato-in-bielorussia-volo-con-ucraini_18e214d1-ce15-4757-908f-56f74240a03c.html",
+   "p": "2026-12-30T12:37:02+00:00",
    "img": "",
    "yt": "",
    "ids": [
-    "cbda1264055f",
+    "579c0341f638",
+    "06de5712a453",
+    "7e2b407c922c",
+    "4a654e0559a0"
+   ],
+   "fonti": [
+    {
+     "f": "ANSA",
+     "u": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/30/al-via-lo-scambio-di-prigionieri-mosca-kiev-atterrato-in-bielorussia-volo-con-ucraini_18e214d1-ce15-4757-908f-56f74240a03c.html"
+    },
+    {
+     "f": "Sky TG24",
+     "u": "https://tg24.sky.it/mondo/video/2026/12/30/ucraina-tra-scambio-di-prigionieri-e-attacchi-russi-1150413"
+    }
+   ]
+  },
+  {
+   "id": "24552629dee3",
+   "s": "serio",
+   "c": "Mondo",
+   "f": "Sky TG24",
+   "t": "Kiev, attacco russo alla vigilia della tregua di Capodanno",
+   "d": "Nuovo attacco russo sulla capitale ucraina Kiev, nelle prime ore di mercoledì 30 dicembre. Secondo il sindaco Vitali Klitschko, almeno quattro persone sono…",
+   "u": "https://tg24.sky.it/mondo/video/2026/12/30/guerra-ucraina-attacco-russo-kiev-1150426",
+   "p": "2026-12-30T12:36:10+00:00",
+   "img": "",
+   "yt": "",
+   "ids": [
     "24552629dee3",
     "72b290ed6cda"
    ],
    "fonti": [
     {
      "f": "Sky TG24",
-     "u": "https://tg24.sky.it/mondo/2026/12/30/guerra-ucraina-russia-ultime-notizie-diretta"
+     "u": "https://tg24.sky.it/mondo/video/2026/12/30/guerra-ucraina-attacco-russo-kiev-1150426"
     },
     {
      "f": "ANSA",
@@ -115,28 +435,23 @@
    ]
   },
   {
-   "id": "a6c23c894337",
+   "id": "0e6f967d45e0",
    "s": "serio",
    "c": "Mondo",
    "f": "Sky TG24",
-   "t": "Francia: pronti a valutare intercettazione missili russi in Ucraina. Cremlino: provocatori",
-   "d": "Il generale Jerome Bellanger, capo di stato maggiore dell'aeronautica francese, in un'intervista a Le Figaro, ha detto che l'esercito francese non esclude più…",
-   "u": "https://tg24.sky.it/mondo/2026/12/30/ucraina-francia-intercettazione-missili-russi",
-   "p": "2026-12-30T12:53:31+00:00",
+   "t": "Timeline, un anno di notizie",
+   "d": "La nuova puntata di Timeline si apre con uno sguardo sull’attualità internazionale e sugli sviluppi legati all’attacco degli Stati Uniti a Cuba. A seguire, il…",
+   "u": "https://tg24.sky.it/mondo/video/2026/12/30/timeline-un-anno-di-notizie-1150491",
+   "p": "2026-12-30T18:02:06+00:00",
    "img": "",
    "yt": "",
    "ids": [
-    "a6c23c894337",
-    "c4f55883ebfc"
+    "0e6f967d45e0"
    ],
    "fonti": [
     {
      "f": "Sky TG24",
-     "u": "https://tg24.sky.it/mondo/2026/12/30/ucraina-francia-intercettazione-missili-russi"
-    },
-    {
-     "f": "ANSA",
-     "u": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/30/francia-pronta-a-valutare-lintercettazione-di-missili-russi-in-ucraina_7c0e9b02-e5e4-4ae2-b876-fe3f017fedd5.html"
+     "u": "https://tg24.sky.it/mondo/video/2026/12/30/timeline-un-anno-di-notizie-1150491"
     }
    ]
   },
@@ -178,28 +493,65 @@
    ]
   },
   {
-   "id": "cd227096342f",
+   "id": "6764af9d4310",
    "s": "serio",
    "c": "Mondo",
-   "f": "AGI",
-   "t": "L'appello di Leone per l'Avana: \"Cuba e gli Usa dialoghino per il bene del popolo\"",
-   "d": "AGI - Il bene del popolo di Cuba , già provato da una grave crisi economica, deve orientare ogni decisione, serve un \"dialogo costruttivo\" tra Washington e…",
-   "u": "https://www.agi.it/estero/news/2026-12-30/cuba-papa-leone-usa-40731271/",
-   "p": "2026-12-30T11:36:34+00:00",
-   "img": "https://images.agi.it/pictures/agi/agi/2026/12/30/102336744-bb24c48d-9110-4a15-921e-93c3022020cb.jpg",
+   "f": "ANSA",
+   "t": "Quasi tutta Kiev e quattro distretti della regione sono senza elettricità",
+   "d": "Per effetto degli attacchi russi",
+   "u": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/30/quasi-tutta-kiev-e-quattro-distretti-della-regione-sono-senza-elettricita_fd55eca9-2fe4-4c3d-bbae-25dead714675.html",
+   "p": "2026-12-30T17:39:15+00:00",
+   "img": "",
    "yt": "",
    "ids": [
-    "cd227096342f",
-    "264e7ed0d712"
+    "6764af9d4310"
    ],
    "fonti": [
     {
-     "f": "AGI",
-     "u": "https://www.agi.it/estero/news/2026-12-30/cuba-papa-leone-usa-40731271/"
-    },
+     "f": "ANSA",
+     "u": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/30/quasi-tutta-kiev-e-quattro-distretti-della-regione-sono-senza-elettricita_fd55eca9-2fe4-4c3d-bbae-25dead714675.html"
+    }
+   ]
+  },
+  {
+   "id": "2f32db335e95",
+   "s": "serio",
+   "c": "Mondo",
+   "f": "Sky TG24",
+   "t": "Hong Kong, 5.000 droni illuminano il cielo per il 2027",
+   "d": "In vista del 2027, una flotta di 5.000 droni ha illuminato mercoledì 30 dicembre il cielo sopra il Victoria Harbour di Hong Kong, stabilendo un record locale…",
+   "u": "https://tg24.sky.it/mondo/video/2026/12/30/hong-kong-droni-capodanno-2027-1150494",
+   "p": "2026-12-30T17:34:44+00:00",
+   "img": "",
+   "yt": "",
+   "ids": [
+    "2f32db335e95"
+   ],
+   "fonti": [
     {
      "f": "Sky TG24",
-     "u": "https://tg24.sky.it/mondo/2026/12/30/papa-leone-xiv-cuba-attacco-usa"
+     "u": "https://tg24.sky.it/mondo/video/2026/12/30/hong-kong-droni-capodanno-2027-1150494"
+    }
+   ]
+  },
+  {
+   "id": "20c255a9df7b",
+   "s": "serio",
+   "c": "Mondo",
+   "f": "Sky TG24",
+   "t": "Madrid, cani vestiti a festa sfilano contro l'abbandono",
+   "d": "Mercoledì 30 dicembre le strade di Madrid si sono riempite di cani e dei loro padroni in occasione della tradizionale Sanperrestre, la camminata nata per…",
+   "u": "https://tg24.sky.it/mondo/video/2026/12/30/madrid-cani-sfilata-contro-abbandono-1150490",
+   "p": "2026-12-30T17:17:58+00:00",
+   "img": "",
+   "yt": "",
+   "ids": [
+    "20c255a9df7b"
+   ],
+   "fonti": [
+    {
+     "f": "Sky TG24",
+     "u": "https://tg24.sky.it/mondo/video/2026/12/30/madrid-cani-sfilata-contro-abbandono-1150490"
     }
    ]
   },
@@ -230,6 +582,27 @@
    ]
   },
   {
+   "id": "5b2a9a168f06",
+   "s": "serio",
+   "c": "Mondo",
+   "f": "ANSA",
+   "t": "Escalation di violenza in Colombia, maxi taglia sul guerrigliero più ricercato",
+   "d": "Il governo offre fino a 2,7 milioni di euro per il leader della guerriglia Iván Márquez",
+   "u": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/30/escalation-di-violenza-in-colombia-maxi-taglia-sul-guerrigliero-piu-ricercato_ebb20718-2518-4c4c-a723-066155230768.html",
+   "p": "2026-12-30T16:37:54+00:00",
+   "img": "",
+   "yt": "",
+   "ids": [
+    "5b2a9a168f06"
+   ],
+   "fonti": [
+    {
+     "f": "ANSA",
+     "u": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/30/escalation-di-violenza-in-colombia-maxi-taglia-sul-guerrigliero-piu-ricercato_ebb20718-2518-4c4c-a723-066155230768.html"
+    }
+   ]
+  },
+  {
    "id": "b40f7647b34e",
    "s": "serio",
    "c": "Mondo",
@@ -242,9 +615,7 @@
    "yt": "",
    "ids": [
     "b40f7647b34e",
-    "d3d347bf7e55",
-    "5fcc6e5196e1",
-    "d44bfde8bff4"
+    "4053aa8883b4"
    ],
    "fonti": [
     {
@@ -252,8 +623,30 @@
      "u": "https://tg24.sky.it/mondo/video/2026/12/30/usa-allarme-bomba-aereo-new-york-1150409"
     },
     {
-     "f": "Euronews",
-     "u": "https://it.euronews.com/video/2026/12/29/proteste-a-new-york-e-washington-contro-gli-attacchi-militari-di-trump-a-cuba"
+     "f": "ANSA",
+     "u": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/29/gli-usa-riaprono-alle-compagnie-americane-lo-spazio-aereo-su-cuba_67f86a10-fb6d-47b1-83dd-ddbd06a6c1c6.html"
+    }
+   ]
+  },
+  {
+   "id": "02be819bb8a0",
+   "s": "serio",
+   "c": "Mondo",
+   "f": "Sky TG24",
+   "t": "Crollo a Leverkusen, otto morti e indagini su un 56enne",
+   "d": "È salito a otto morti il bilancio del crollo del condominio di quattro piani a Leverkusen, in Germania, dopo che nella notte tra martedì e mercoledì i…",
+   "u": "https://tg24.sky.it/mondo/video/2026/12/30/crollo-leverkusen-bilancio-vittime-indagini-1150460",
+   "p": "2026-12-30T15:59:06+00:00",
+   "img": "",
+   "yt": "",
+   "ids": [
+    "02be819bb8a0",
+    "dd29eb9f0363"
+   ],
+   "fonti": [
+    {
+     "f": "Sky TG24",
+     "u": "https://tg24.sky.it/mondo/video/2026/12/30/crollo-leverkusen-bilancio-vittime-indagini-1150460"
     }
    ]
   },
@@ -284,6 +677,27 @@
    ]
   },
   {
+   "id": "016598ee2a68",
+   "s": "serio",
+   "c": "Mondo",
+   "f": "ANSA",
+   "t": "Milei accusa Cuba di aver spiato e cercato di destabilizzare l'Argentina",
+   "d": "'Forniti servizi di spionaggio a varie fazioni del cosiddetto socialismo del XXI secolo'",
+   "u": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/30/milei-accusa-cuba-di-aver-spiato-e-cercato-di-destabilizzare-largentina_0197be35-65a1-4f2b-bc7e-e2f7b245f6b1.html",
+   "p": "2026-12-30T15:45:31+00:00",
+   "img": "",
+   "yt": "",
+   "ids": [
+    "016598ee2a68"
+   ],
+   "fonti": [
+    {
+     "f": "ANSA",
+     "u": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/30/milei-accusa-cuba-di-aver-spiato-e-cercato-di-destabilizzare-largentina_0197be35-65a1-4f2b-bc7e-e2f7b245f6b1.html"
+    }
+   ]
+  },
+  {
    "id": "dcdb8f9b08ca",
    "s": "serio",
    "c": "Mondo",
@@ -306,6 +720,27 @@
     {
      "f": "Sky TG24",
      "u": "https://tg24.sky.it/mondo/video/2026/12/29/ucraina-raid-russi-zaporizhzhia-1150288"
+    }
+   ]
+  },
+  {
+   "id": "bf6f66a073e1",
+   "s": "serio",
+   "c": "Mondo",
+   "f": "Sky TG24",
+   "t": "Usa, trovano pozzo profondo 7 metri sotto il pavimento della camera da letto",
+   "d": "I coniugi Jared e Jesse Massey, residenti a Odessa, nel Missouri, stavano sistemando la propria casa in vista della nascita del loro primo figlio e, mentre…",
+   "u": "https://tg24.sky.it/mondo/2026/12/30/usa-pozzo-sotto-camera-da-letto",
+   "p": "2026-12-30T15:34:19+00:00",
+   "img": "",
+   "yt": "",
+   "ids": [
+    "bf6f66a073e1"
+   ],
+   "fonti": [
+    {
+     "f": "Sky TG24",
+     "u": "https://tg24.sky.it/mondo/2026/12/30/usa-pozzo-sotto-camera-da-letto"
     }
    ]
   },
@@ -336,28 +771,87 @@
    ]
   },
   {
-   "id": "3c4c610df0e8",
+   "id": "ef2a15f9065f",
    "s": "serio",
    "c": "Mondo",
    "f": "AGI",
-   "t": "Attacchi russi alla vigilia della tregua di Capodanno: 223 minatori intrappolati sottoterra",
-   "d": "AGI - Un attacco russo ha lasciato la città ucraina centrale di Kryvyi Rig senza elettricità , bloccando centinaia di minatori nel sottosuolo; lo ha reso noto…",
-   "u": "https://www.agi.it/estero/news/2026-12-30/ucraina-attacchi-russia-40728252/",
-   "p": "2026-12-30T08:54:52+00:00",
-   "img": "https://images.agi.it/pictures/agi/agi/2026/12/30/071236992-9ca500ba-e948-45c7-8e63-b23266bcb1cd.jpg",
+   "t": "Polonia in lutto per Andrzej Pilecki, il “Figlio del Capitano” eroe di Auschwitz",
+   "d": "AGI - In tempo di pace aveva combattuto affinché la memoria di suo padre non scomparisse: \"Durante il comunismo facevo dei necrologi dove raccontavo la sua…",
+   "u": "https://www.agi.it/estero/news/2026-12-30/polonia-andrzej-pilecki-40735577/",
+   "p": "2026-12-30T15:02:21+00:00",
+   "img": "https://images.agi.it/pictures/agi/agi/2026/12/30/145836430-edc63555-9a97-4874-acc0-8b2771865c74.jpg",
    "yt": "",
    "ids": [
-    "3c4c610df0e8",
-    "267b9a83760e"
+    "ef2a15f9065f"
    ],
    "fonti": [
     {
      "f": "AGI",
-     "u": "https://www.agi.it/estero/news/2026-12-30/ucraina-attacchi-russia-40728252/"
-    },
+     "u": "https://www.agi.it/estero/news/2026-12-30/polonia-andrzej-pilecki-40735577/"
+    }
+   ]
+  },
+  {
+   "id": "2a29656f8f6c",
+   "s": "serio",
+   "c": "Mondo",
+   "f": "Sky TG24",
+   "t": "Sky cube, cosa c’è da sapere: live e puntate",
+   "d": "Nuovo format di Sky TG24 che sfrutta la potenza visiva del nuovo studio: ogni giorno i grandi snodi geopolitici e sociali del presente. Alle 15 live sul sito e…",
+   "u": "https://tg24.sky.it/mondo/approfondimenti/sky-cube-live-puntate",
+   "p": "2026-12-30T14:30:00+00:00",
+   "img": "",
+   "yt": "",
+   "ids": [
+    "2a29656f8f6c"
+   ],
+   "fonti": [
     {
      "f": "Sky TG24",
-     "u": "https://tg24.sky.it/mondo/2026/12/30/ucraina-minatori-bloccati"
+     "u": "https://tg24.sky.it/mondo/approfondimenti/sky-cube-live-puntate"
+    }
+   ]
+  },
+  {
+   "id": "da70b5a85389",
+   "s": "serio",
+   "c": "Mondo",
+   "f": "Sky TG24",
+   "t": "Trump, cenone di Capodanno a Mar-a-Lago: può guadagnare 2,7 milioni dagli ospiti",
+   "d": "Il cenone nell'esclusivo club del presidente Usa costa 1.450 dollari per i soci e 2.500 per gli ospiti, escluse tasse e mance. Previsti 700 invitati, smoking e…",
+   "u": "https://tg24.sky.it/mondo/2026/12/30/trump-cenone-capodanno-mar-a-lago",
+   "p": "2026-12-30T14:14:05+00:00",
+   "img": "",
+   "yt": "",
+   "ids": [
+    "da70b5a85389"
+   ],
+   "fonti": [
+    {
+     "f": "Sky TG24",
+     "u": "https://tg24.sky.it/mondo/2026/12/30/trump-cenone-capodanno-mar-a-lago"
+    }
+   ]
+  },
+  {
+   "id": "b3c7d1b07e58",
+   "s": "serio",
+   "c": "Mondo",
+   "f": "Sky TG24",
+   "t": "Abu Omar arrestato e rilasciato in Egitto per prescrizione",
+   "d": "Abu Omar, l'imam estremista che fu sequestrato illegalmente in Italia dalla Cia con il sostegno dei servizi segreti italiani, è stato arrestato e poi…",
+   "u": "https://tg24.sky.it/mondo/video/2026/12/30/abu-omar-arrestato-e-rilasciato-in-egitto-per-prescrizione-1150448",
+   "p": "2026-12-30T13:11:27+00:00",
+   "img": "",
+   "yt": "",
+   "ids": [
+    "b3c7d1b07e58",
+    "5990152139fb"
+   ],
+   "fonti": [
+    {
+     "f": "Sky TG24",
+     "u": "https://tg24.sky.it/mondo/video/2026/12/30/abu-omar-arrestato-e-rilasciato-in-egitto-per-prescrizione-1150448"
     }
    ]
   },
@@ -384,50 +878,6 @@
     {
      "f": "ANSA",
      "u": "https://www.ansa.it/sito/notizie/mondo/africa/2026/12/29/venti-anni-fa-la-condanna-a-morte-di-saddam-hussein_2c815d95-4e6e-4a20-babd-2c5874d96f00.html"
-    }
-   ]
-  },
-  {
-   "id": "a4c75aed4ca9",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "Sky TG24",
-   "t": "Guerra Iran, Teheran: \"Tre petroliere in fiamme dopo aver urtato mine a Hormuz\". LIVE",
-   "d": "Tre petroliere \"sono esplose e hanno preso fuoco\" a est dello Stretto di Hormuz dopo aver urtato mine navali: lo riferisce la Marina militare iraniana…",
-   "u": "https://tg24.sky.it/mondo/2026/12/30/guerra-iran-usa-trump-news-diretta",
-   "p": "2026-12-30T12:53:31+00:00",
-   "img": "",
-   "yt": "",
-   "ids": [
-    "a4c75aed4ca9",
-    "9d50007fb08c"
-   ],
-   "fonti": [
-    {
-     "f": "Sky TG24",
-     "u": "https://tg24.sky.it/mondo/2026/12/30/guerra-iran-usa-trump-news-diretta"
-    }
-   ]
-  },
-  {
-   "id": "b3c7d1b07e58",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "Sky TG24",
-   "t": "Abu Omar arrestato e rilasciato in Egitto per prescrizione",
-   "d": "Abu Omar, l'imam estremista che fu sequestrato illegalmente in Italia dalla Cia con il sostegno dei servizi segreti italiani, è stato arrestato e poi…",
-   "u": "https://tg24.sky.it/mondo/video/2026/12/30/abu-omar-arrestato-e-rilasciato-in-egitto-per-prescrizione-1150448",
-   "p": "2026-12-30T12:53:31+00:00",
-   "img": "",
-   "yt": "",
-   "ids": [
-    "b3c7d1b07e58",
-    "5990152139fb"
-   ],
-   "fonti": [
-    {
-     "f": "Sky TG24",
-     "u": "https://tg24.sky.it/mondo/video/2026/12/30/abu-omar-arrestato-e-rilasciato-in-egitto-per-prescrizione-1150448"
     }
    ]
   },
@@ -493,458 +943,129 @@
      "u": "https://tg24.sky.it/mondo/video/2026/12/30/peru-allivione-evacuazioni-elicotteri-1150419"
     }
    ]
-  },
-  {
-   "id": "01a93cde374f",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "ANSA",
-   "t": "Hawaii, record di eruzioni per il vulcano Kilauea",
-   "d": "Effusione di 1.600 metri al secondo",
-   "u": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/30/hawaii-record-di-eruzioni-per-il-vulcano-kilauea_62521758-e110-4706-b4eb-52843e62f603.html",
-   "p": "2026-12-30T11:56:05+00:00",
-   "img": "",
-   "yt": "",
-   "ids": [
-    "01a93cde374f"
-   ],
-   "fonti": [
-    {
-     "f": "ANSA",
-     "u": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/30/hawaii-record-di-eruzioni-per-il-vulcano-kilauea_62521758-e110-4706-b4eb-52843e62f603.html"
-    }
-   ]
-  },
-  {
-   "id": "07930e7fcc20",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "ANSA",
-   "t": "Dalla Corea del Sud nessuna adozione all'estero nel 2026, prima volta in 70 anni",
-   "d": "",
-   "u": "https://www.ansa.it/sito/notizie/mondo/asia/2026/12/30/dalla-corea-del-sud-nessuna-adozione-allestero-nel-2026-prima_12760ef1-e1a8-4af7-bea0-e22efc9c7607.html",
-   "p": "2026-12-30T11:55:26+00:00",
-   "img": "",
-   "yt": "",
-   "ids": [
-    "07930e7fcc20"
-   ],
-   "fonti": [
-    {
-     "f": "ANSA",
-     "u": "https://www.ansa.it/sito/notizie/mondo/asia/2026/12/30/dalla-corea-del-sud-nessuna-adozione-allestero-nel-2026-prima_12760ef1-e1a8-4af7-bea0-e22efc9c7607.html"
-    }
-   ]
-  },
-  {
-   "id": "f43fa709176b",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "ANSA",
-   "t": "Governatore, salgono a 10 morti nel raid ucraino sulla regione russa Kursk",
-   "d": "Ventisette i feriti, otto civiuli tra le vittime",
-   "u": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/30/governatore-salgono-a-10-morti-nel-raid-ucraino-sulla-regione-russa-kursk_57513dbf-8ef2-4eba-ab9d-5f8ebadfb077.html",
-   "p": "2026-12-30T11:43:03+00:00",
-   "img": "",
-   "yt": "",
-   "ids": [
-    "f43fa709176b"
-   ],
-   "fonti": [
-    {
-     "f": "ANSA",
-     "u": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/30/governatore-salgono-a-10-morti-nel-raid-ucraino-sulla-regione-russa-kursk_57513dbf-8ef2-4eba-ab9d-5f8ebadfb077.html"
-    }
-   ]
-  },
-  {
-   "id": "26d9a6f5862a",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "ANSA",
-   "t": "Cremlino, 'provocatoria la dichiarazione francese su abbattimento missili russi'",
-   "d": "Capo delle forze aerospaziali Bellanger ne ha parlato in un'intervista a Figaro",
-   "u": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/30/cremlino-provocatoria-la-dichiarazione-francese-su-abbattimento-missili-russi_79fd14f3-8c41-4a8c-81b2-8c1cd43f0944.html",
-   "p": "2026-12-30T11:42:30+00:00",
-   "img": "",
-   "yt": "",
-   "ids": [
-    "26d9a6f5862a"
-   ],
-   "fonti": [
-    {
-     "f": "ANSA",
-     "u": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/30/cremlino-provocatoria-la-dichiarazione-francese-su-abbattimento-missili-russi_79fd14f3-8c41-4a8c-81b2-8c1cd43f0944.html"
-    }
-   ]
-  },
-  {
-   "id": "401c634a2752",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "ANSA",
-   "t": "Delegazione del partito di Lula in viaggio a Cuba il 10 gennaio",
-   "d": "A guidarla sarà il presidente del Pt. Previsto un incontro con Díaz-Canel",
-   "u": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/30/delegazione-del-partito-di-lula-in-viaggio-a-cuba-il-10-gennaio_ecfebaad-8c95-4c53-8455-8eef228435cf.html",
-   "p": "2026-12-30T11:33:01+00:00",
-   "img": "",
-   "yt": "",
-   "ids": [
-    "401c634a2752"
-   ],
-   "fonti": [
-    {
-     "f": "ANSA",
-     "u": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/30/delegazione-del-partito-di-lula-in-viaggio-a-cuba-il-10-gennaio_ecfebaad-8c95-4c53-8455-8eef228435cf.html"
-    }
-   ]
-  },
-  {
-   "id": "433590391346",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "Sky TG24",
-   "t": "Buenos Aires, protesta contro gli attacchi Usa a Cuba",
-   "d": "Manifestazione a Buenos Aires contro gli attacchi militari statunitensi a Cuba. Martedì 29 dicembre partiti di sinistra, sindacati e gruppi sociali hanno…",
-   "u": "https://tg24.sky.it/mondo/video/2026/12/30/attacco-usa-cuba-proteste-buenos-aires-1150412",
-   "p": "2026-12-30T11:04:37+00:00",
-   "img": "",
-   "yt": "",
-   "ids": [
-    "433590391346"
-   ],
-   "fonti": [
-    {
-     "f": "Sky TG24",
-     "u": "https://tg24.sky.it/mondo/video/2026/12/30/attacco-usa-cuba-proteste-buenos-aires-1150412"
-    }
-   ]
-  },
-  {
-   "id": "2c4c48fc48ec",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "Euronews",
-   "t": "Capodanno a Times Square: prove di coriandoli e countdown con Jonathan Bennett",
-   "d": "I test dei coriandoli hanno riempito Times Square a New York alla vigilia di Capodanno, con il presentatore Jonathan Bennett a guidare il conto alla rovescia e…",
-   "u": "https://it.euronews.com/video/2026/12/30/capodanno-a-times-square-prove-di-coriandoli-e-countdown-con-jonathan-bennett",
-   "p": "2026-12-30T10:47:45+00:00",
-   "img": "",
-   "yt": "",
-   "ids": [
-    "2c4c48fc48ec"
-   ],
-   "fonti": [
-    {
-     "f": "Euronews",
-     "u": "https://it.euronews.com/video/2026/12/30/capodanno-a-times-square-prove-di-coriandoli-e-countdown-con-jonathan-bennett"
-    }
-   ]
-  },
-  {
-   "id": "53dee8b5af39",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "ANSA",
-   "t": "Putin augura buon anno a Trump, Xi, Castro, il Papa. E anche a Prodi",
-   "d": "L'ex premier è l'unico italiano, Fico e Schroeder sono gli altri europei",
-   "u": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/30/putin-augura-buon-anno-a-trump-xi-castro-il-papa.-e-anche-a-prodi_1ba95df2-7f16-4d7a-ab03-8345ff9d6361.html",
-   "p": "2026-12-30T10:30:02+00:00",
-   "img": "",
-   "yt": "",
-   "ids": [
-    "53dee8b5af39"
-   ],
-   "fonti": [
-    {
-     "f": "ANSA",
-     "u": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/30/putin-augura-buon-anno-a-trump-xi-castro-il-papa.-e-anche-a-prodi_1ba95df2-7f16-4d7a-ab03-8345ff9d6361.html"
-    }
-   ]
-  },
-  {
-   "id": "97ebc17ba96e",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "Sky TG24",
-   "t": "Hawaii, vasto incendio divora oltre 450 acri a Kona",
-   "d": "Un vasto incendio sta interessando la zona di Kona, sull'isola di Hawaii. Il rogo, divampato lunedì 28 dicembre, ha già bruciato oltre 450 acri di terreno e ha…",
-   "u": "https://tg24.sky.it/mondo/video/2026/12/30/incendio-hawaii-1150408",
-   "p": "2026-12-30T10:01:11+00:00",
-   "img": "",
-   "yt": "",
-   "ids": [
-    "97ebc17ba96e"
-   ],
-   "fonti": [
-    {
-     "f": "Sky TG24",
-     "u": "https://tg24.sky.it/mondo/video/2026/12/30/incendio-hawaii-1150408"
-    }
-   ]
-  },
-  {
-   "id": "fa0e2815140f",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "Sky TG24",
-   "t": "Usa, due caccia F-16 si scontrano sulla pista di Tucson",
-   "d": "Due caccia F-16 della Guardia nazionale aerea dell'Arizona si sono scontrati sulla pista di rullaggio dell'aeroporto internazionale di Tucson, negli Stati…",
-   "u": "https://tg24.sky.it/mondo/video/2026/12/30/usa-caccia-f-16-scontro-pista-tucson-1150405",
-   "p": "2026-12-30T10:00:59+00:00",
-   "img": "",
-   "yt": "",
-   "ids": [
-    "fa0e2815140f"
-   ],
-   "fonti": [
-    {
-     "f": "Sky TG24",
-     "u": "https://tg24.sky.it/mondo/video/2026/12/30/usa-caccia-f-16-scontro-pista-tucson-1150405"
-    }
-   ]
-  },
-  {
-   "id": "78ed29263e70",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "Euronews",
-   "t": "Trump parla di \"colloqui estremamente positivi\" con Cuba, ma non esclude nuovi attacchi",
-   "d": "Il segretario di Stato Rubio è in contatto con gli emissari cubani. Washington ha insistito che il suo attacco fosse giustificato e che Cuba rappresentasse una…",
-   "u": "https://it.euronews.com/2026/12/30/trump-parla-di-colloqui-estremamente-positivi-con-cuba-ma-non-esclude-nuovi-attacchi",
-   "p": "2026-12-30T09:52:09+00:00",
-   "img": "",
-   "yt": "",
-   "ids": [
-    "78ed29263e70"
-   ],
-   "fonti": [
-    {
-     "f": "Euronews",
-     "u": "https://it.euronews.com/2026/12/30/trump-parla-di-colloqui-estremamente-positivi-con-cuba-ma-non-esclude-nuovi-attacchi"
-    }
-   ]
-  },
-  {
-   "id": "55740d84c131",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "Sky TG24",
-   "t": "Tempesta in California, inondazioni e frane: auto sommerse dall'acqua",
-   "d": "Una potente ondata di maltempo ha investito la California, con piogge torrenziali, venti fino a 145 km/h e abbondanti nevicate sulla Sierra Nevada. Le autorità…",
-   "u": "https://tg24.sky.it/mondo/2026/12/30/tempesta-california-inondazioni-frane",
-   "p": "2026-12-30T09:51:02+00:00",
-   "img": "",
-   "yt": "",
-   "ids": [
-    "55740d84c131"
-   ],
-   "fonti": [
-    {
-     "f": "Sky TG24",
-     "u": "https://tg24.sky.it/mondo/2026/12/30/tempesta-california-inondazioni-frane"
-    }
-   ]
-  },
-  {
-   "id": "17a0b5ae58e7",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "Sky TG24",
-   "t": "Francia, attacco hacker al sito dell'Assemblea Nazionale",
-   "d": "Aprendo il sito si vede una schermata bianca con la scritta «Le site est actuellement en maintenance» (il sito è in manutenzione), dopo che questa mattina…",
-   "u": "https://tg24.sky.it/mondo/2026/12/30/francia-attacco-hacker-sito-assemblea-nazionale",
-   "p": "2026-12-30T09:25:29+00:00",
-   "img": "",
-   "yt": "",
-   "ids": [
-    "17a0b5ae58e7"
-   ],
-   "fonti": [
-    {
-     "f": "Sky TG24",
-     "u": "https://tg24.sky.it/mondo/2026/12/30/francia-attacco-hacker-sito-assemblea-nazionale"
-    }
-   ]
-  },
-  {
-   "id": "dc7f27ce57f1",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "Sky TG24",
-   "t": "Grecia, social vietati ai minori under 15 dal 1° gennaio 2027",
-   "d": "Il provvedimento riguarda in particolare Facebook, Instagram, TikTok, LinkedIn, Snapchat e YouTube. \"Credo che questa battaglia contro i giganti della…",
-   "u": "https://tg24.sky.it/mondo/2026/12/30/grecia-divieto-social-minori-under-15",
-   "p": "2026-12-30T08:59:56+00:00",
-   "img": "",
-   "yt": "",
-   "ids": [
-    "dc7f27ce57f1"
-   ],
-   "fonti": [
-    {
-     "f": "Sky TG24",
-     "u": "https://tg24.sky.it/mondo/2026/12/30/grecia-divieto-social-minori-under-15"
-    }
-   ]
-  },
-  {
-   "id": "655f94f79315",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "ANSA",
-   "t": "Media, 'Messico disposto a offrire rifugio ai dirigenti cubani'",
-   "d": "'Ma non è ancora giunta alcuna richiesta in tal senso', scrive Reuters",
-   "u": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/30/media-messico-disposto-a-offrire-rifugio-ai-dirigenti-cubani_edc69b05-279b-4a1f-92ba-5a4fe748c059.html",
-   "p": "2026-12-30T08:55:47+00:00",
-   "img": "",
-   "yt": "",
-   "ids": [
-    "655f94f79315"
-   ],
-   "fonti": [
-    {
-     "f": "ANSA",
-     "u": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/30/media-messico-disposto-a-offrire-rifugio-ai-dirigenti-cubani_edc69b05-279b-4a1f-92ba-5a4fe748c059.html"
-    }
-   ]
-  },
-  {
-   "id": "9899a0439cd1",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "Euronews",
-   "t": "Hogmanay a Edimburgo, migliaia di fiaccole accendono la città",
-   "d": "Circa 15.000 tedofori hanno illuminato la Città Vecchia di Edimburgo all'inizio dell'Hogmanay, guidati da Vichinghi, artisti celtici e bande di cornamuse in un…",
-   "u": "https://it.euronews.com/video/2026/12/30/hogmanay-a-edimburgo-migliaia-di-fiaccole-accendono-la-citta",
-   "p": "2026-12-30T08:42:05+00:00",
-   "img": "",
-   "yt": "",
-   "ids": [
-    "9899a0439cd1"
-   ],
-   "fonti": [
-    {
-     "f": "Euronews",
-     "u": "https://it.euronews.com/video/2026/12/30/hogmanay-a-edimburgo-migliaia-di-fiaccole-accendono-la-citta"
-    }
-   ]
-  },
-  {
-   "id": "9d821e64580d",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "AGI",
-   "t": "\"Gli esseri umani ritardati\", il responsabile IA di Meta si scusa dopo le dichiarazioni choc",
-   "d": "AGI - Alexandr Wang , responsabile dell'intelligenza artificiale presso Meta - la società madre di Facebook - si è scusato su X per avere definito gli esseri…",
-   "u": "https://www.agi.it/estero/news/2026-12-30/meta-ai-esseri-umani-ritardati-scuse-40728901/",
-   "p": "2026-12-30T08:17:50+00:00",
-   "img": "https://images.agi.it/pictures/agi/agi/2026/12/30/081131288-0c8a1bec-3f7f-4f4f-93da-aa2f72230494.jpg",
-   "yt": "",
-   "ids": [
-    "9d821e64580d"
-   ],
-   "fonti": [
-    {
-     "f": "AGI",
-     "u": "https://www.agi.it/estero/news/2026-12-30/meta-ai-esseri-umani-ritardati-scuse-40728901/"
-    }
-   ]
-  },
-  {
-   "id": "dd29eb9f0363",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "Sky TG24",
-   "t": "Crollo di una palazzina a Leverkusen, sale a 8 bilancio delle vittime",
-   "d": "La procura e la polizia hanno nel frattempo avviato indagini nei confronti di un residente di 56 anni dello stabile, sospettato di aver provocato l'esplosione",
-   "u": "https://tg24.sky.it/mondo/2026/12/30/crollo-leverkusen-vittime",
-   "p": "2026-12-30T08:12:41+00:00",
-   "img": "",
-   "yt": "",
-   "ids": [
-    "dd29eb9f0363",
-    "3e4f2174b07e",
-    "720246cb50d0"
-   ],
-   "fonti": [
-    {
-     "f": "Sky TG24",
-     "u": "https://tg24.sky.it/mondo/2026/12/30/crollo-leverkusen-vittime"
-    }
-   ]
-  },
-  {
-   "id": "31ce7b4e69f3",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "ANSA",
-   "t": "Lula telefona a Díaz-Canel ed esprime solidarietà a Cuba dopo l'attacco Usa",
-   "d": "Il Brasile critica il Consiglio di sicurezza Onu e denuncia l'uso della forza",
-   "u": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/30/lula-telefona-a-diaz-canel-ed-esprime-solidarieta-a-cuba-dopo-lattacco-usa_59cf65c0-64ae-4fe2-ae5f-17c158469d89.html",
-   "p": "2026-12-30T01:32:02+00:00",
-   "img": "",
-   "yt": "",
-   "ids": [
-    "31ce7b4e69f3",
-    "7d4617f0ba4a",
-    "f9c3623726e7"
-   ],
-   "fonti": [
-    {
-     "f": "ANSA",
-     "u": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/30/lula-telefona-a-diaz-canel-ed-esprime-solidarieta-a-cuba-dopo-lattacco-usa_59cf65c0-64ae-4fe2-ae5f-17c158469d89.html"
-    },
-    {
-     "f": "Euronews",
-     "u": "https://it.euronews.com/2026/12/29/putin-esprime-la-sua-ferma-solidarieta-a-cuba-dopo-lattacco-degli-usa"
-    }
-   ]
-  },
-  {
-   "id": "dfa085873a74",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "Sky TG24",
-   "t": "Cuba, Rubio non risponde sui suoi colloqui: \"Non ne parlo con stampa\"",
-   "d": "\"Non intendo discutere con la stampa su con chi stiamo parlando, di cosa stiamo parlando, in che modo lo stiamo facendo o cosa proponiamo\", ha dichiarato ai…",
-   "u": "https://tg24.sky.it/mondo/2026/12/30/cuba-rubio-colloqui",
-   "p": "2026-12-30T07:27:34+00:00",
-   "img": "",
-   "yt": "",
-   "ids": [
-    "dfa085873a74"
-   ],
-   "fonti": [
-    {
-     "f": "Sky TG24",
-     "u": "https://tg24.sky.it/mondo/2026/12/30/cuba-rubio-colloqui"
-    }
-   ]
-  },
-  {
-   "id": "34286fb48997",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "Sky TG24",
-   "t": "Anniversari e ricorrenze 2027, le date più importanti da ricordare",
-   "d": "Dalla tecnologia alla musica, fino alla letteratura, passando per la storia europea: sono tante le date che, nell'anno alle porte, segnano ricorrenze…",
-   "u": "https://tg24.sky.it/mondo/2026/12/30/anniversari-ricorrenze-2027",
-   "p": "2026-12-30T07:00:00+00:00",
-   "img": "",
-   "yt": "",
-   "ids": [
-    "34286fb48997"
-   ],
-   "fonti": [
-    {
-     "f": "Sky TG24",
-     "u": "https://tg24.sky.it/mondo/2026/12/30/anniversari-ricorrenze-2027"
-    }
-   ]
   }
  ],
  "faceto": [
+  {
+   "id": "f966c4ac598a",
+   "s": "faceto",
+   "c": "Comici italiani",
+   "f": "Comedy Central Italia",
+   "t": "Gita al centro commerciale, parte 2 - Drawn Together - Comedy Central",
+   "d": "",
+   "u": "https://www.youtube.com/shorts/6K-ZE-MCi50",
+   "p": "2026-12-30T20:00:47+00:00",
+   "img": "https://i.ytimg.com/vi/6K-ZE-MCi50/hqdefault.jpg",
+   "yt": "6K-ZE-MCi50"
+  },
+  {
+   "id": "8af8c99ec452",
+   "s": "faceto",
+   "c": "Gossip e TV",
+   "f": "Davide Maggio",
+   "t": "La7 racconta in prima serata il 2026 con un ricco parterre di giornalisti e volti noti",
+   "d": "2026. Racconto di un Anno: mercoledì 30 dicembre 2026, in prima seratata su La7, speciale che ripercorre l'anno che si va a chiudere The post La7 racconta in…",
+   "u": "https://www.davidemaggio.it/notizie-tv/la7-racconta-in-prima-serata-il-2026-con-un-ricco-parterre-di-giornalisti-e-volti-noti",
+   "p": "2026-12-30T17:54:21+00:00",
+   "img": "",
+   "yt": ""
+  },
+  {
+   "id": "857bccf114dc",
+   "s": "faceto",
+   "c": "Comici italiani",
+   "f": "Comedy Central Italia",
+   "t": "Daria - Daria e le lenti a contatto",
+   "d": "",
+   "u": "https://www.youtube.com/shorts/XuV2aFWkKew",
+   "p": "2026-12-30T17:38:24+00:00",
+   "img": "https://i.ytimg.com/vi/XuV2aFWkKew/hqdefault.jpg",
+   "yt": "XuV2aFWkKew"
+  },
+  {
+   "id": "6609d0711c51",
+   "s": "faceto",
+   "c": "Gossip e TV",
+   "f": "Biccy",
+   "t": "Rissa al Collegio, Bono e Janko arrivano alle mani: calci, pugni e spintoni",
+   "d": "Nella decima edizione de Il Collegio non mancano le discussioni (le prime puntate sono state caratterizzate dagli episodi di razzismo di cui è stata vittima…",
+   "u": "https://www.biccy.it/rissa-collegio-bono-janko-video/",
+   "p": "2026-12-30T17:34:06+00:00",
+   "img": "",
+   "yt": ""
+  },
+  {
+   "id": "76fb23f82772",
+   "s": "faceto",
+   "c": "Gossip e TV",
+   "f": "Biccy",
+   "t": "BellaMa’ sospeso per due mesi, la decisione della Rai e la reazione di Pierluigi Diaco",
+   "d": "Dopo oltre un mese e mezzo di verifiche, la Rai ha preso finalmente una decisione sul caso che ha coinvolto Pierluigi Diaco e il suo programma BellaMa’. La…",
+   "u": "https://www.biccy.it/bellama-sospeso-diaco/",
+   "p": "2026-12-30T16:52:33+00:00",
+   "img": "",
+   "yt": ""
+  },
+  {
+   "id": "cfefb43ed021",
+   "s": "faceto",
+   "c": "Gossip e TV",
+   "f": "Davide Maggio",
+   "t": "BellaMa’ sospeso per due mesi",
+   "d": "La Rai ha deciso di sospendere BellaMa' dopo il caso Pierluigi Diaco. Ecco quando torna in onda il programma di Rai 2 The post BellaMa’ sospeso per due mesi…",
+   "u": "https://www.davidemaggio.it/bella-ma/bellama-sospeso-per-due-mesi",
+   "p": "2026-12-30T15:56:12+00:00",
+   "img": "",
+   "yt": ""
+  },
+  {
+   "id": "2a80f2dc3d86",
+   "s": "faceto",
+   "c": "Gossip e TV",
+   "f": "Biccy",
+   "t": "Da Codegoni a Cattelan, le fake news usate per promuovere i podcast",
+   "d": "Negli ultimi tempi sembra essersi diffusa una nuova moda tra i vari podcast su YouTube, che consiste nell’inventarsi una notizia più o meno credibile…",
+   "u": "https://www.biccy.it/sophie-codegoni-alessandro-cattelan-fake-news-podcast/",
+   "p": "2026-12-30T14:07:22+00:00",
+   "img": "",
+   "yt": ""
+  },
+  {
+   "id": "93fac3b5a1bc",
+   "s": "faceto",
+   "c": "Gossip e TV",
+   "f": "Biccy",
+   "t": "Noemi Bocchi replica alle provocazioni di Lucarelli e Mariotto e commenta il podio di Ballando: “Ero scioccata. Guerritore c’è rimasta malissimo”",
+   "d": "A dieci giorni dalla sua vittoria, Noemi Bocchi ha fatto un bilancio della sua esperienza a Ballando con le Stelle, caratterizzata anche da qualche…",
+   "u": "https://www.biccy.it/noemi-bocchi-replica-lucarelli-mariotto/",
+   "p": "2026-12-30T14:03:55+00:00",
+   "img": "",
+   "yt": ""
+  },
+  {
+   "id": "67c31934b181",
+   "s": "faceto",
+   "c": "Gossip e TV",
+   "f": "Biccy",
+   "t": "Pierre Yan è morto a 38 anni, è stato un attore di film per adulti",
+   "d": "Pierre Yan è morto a soli 38 anni in Thailandia in seguito a una caduta dal quarto piano di un ospedale. Il performer gay nato a Hong Kong e conosciuto anche…",
+   "u": "https://www.biccy.it/pierre-yan-morto-attore/",
+   "p": "2026-12-30T13:42:34+00:00",
+   "img": "",
+   "yt": ""
+  },
+  {
+   "id": "e9202d30a909",
+   "s": "faceto",
+   "c": "Gossip e TV",
+   "f": "Davide Maggio",
+   "t": "Fiorello sbarca in diretta su Rai 1 (ma nel giorno sbagliato)",
+   "d": "Fiorello torna in diretta su Rai 1: domenica 10 gennaio 2027, in seconda serata, speciale de La Pennicanza. Ma c'è Inter-Juventus... The post Fiorello sbarca…",
+   "u": "https://www.davidemaggio.it/la-pennicanza/fiorello-sbarca-in-diretta-su-rai-1-ma-nel-giorno-sbagliato",
+   "p": "2026-12-30T13:35:38+00:00",
+   "img": "",
+   "yt": ""
+  },
   {
    "id": "305a12f36911",
    "s": "faceto",
@@ -1522,18 +1643,6 @@
    "yt": "h4n4ShpDNQc"
   },
   {
-   "id": "58f0afbfa8a3",
-   "s": "faceto",
-   "c": "Gossip e TV",
-   "f": "Davide Maggio",
-   "t": "La Promessa, anticipazioni dal 28 dicembre 2026 al 3 gennaio 2027: Angela chiede a Cristobal se è suo padre",
-   "d": "Le trame degli episodi de La Promessa in onda su Rete 4 da lunedì 28 dicembre a domenica 3 gennaio 2027. Ecco cosa succede The post La Promessa, anticipazioni…",
-   "u": "https://www.davidemaggio.it/la-promessa/la-promessa-anticipazioni-dal-28-dicembre-2026-a-domenica-3-gennaio-2027-angela-chiede-a-cristobal-se-e-suo-padre",
-   "p": "2026-12-27T18:40:00+00:00",
-   "img": "",
-   "yt": ""
-  },
-  {
    "id": "00952f330bb9",
    "s": "faceto",
    "c": "Comici italiani",
@@ -1544,18 +1653,6 @@
    "p": "2026-12-27T17:00:41+00:00",
    "img": "https://i.ytimg.com/vi/Ez5rTvjdrac/hqdefault.jpg",
    "yt": "Ez5rTvjdrac"
-  },
-  {
-   "id": "64ea20cb848a",
-   "s": "faceto",
-   "c": "Gossip e TV",
-   "f": "Biccy",
-   "t": "Capodanno 2027, 90 mila euro Tony Effe, 420 mila euro Zucchero: quanto costano i concerti ai Comuni",
-   "d": "Quanto spendono i Comuni italiani per organizzare i concerti gratuiti della notte di Capodanno? Questa domanda se l’è posta Francesco Raiola che su FanPage ha…",
-   "u": "https://www.biccy.it/capodanno-2027-costano-comuni/",
-   "p": "2026-12-27T16:52:29+00:00",
-   "img": "",
-   "yt": ""
   },
   {
    "id": "2f1dfac71e38",
@@ -1808,102 +1905,6 @@
    "p": "2026-12-22T17:32:26+00:00",
    "img": "https://i.ytimg.com/vi/5ijn6EuMKIc/hqdefault.jpg",
    "yt": "5ijn6EuMKIc"
-  },
-  {
-   "id": "ee67a7b02c25",
-   "s": "faceto",
-   "c": "Comici italiani",
-   "f": "Comedy Central Italia",
-   "t": "È una Classe 3 - South Park - Comedy Central",
-   "d": "",
-   "u": "https://www.youtube.com/shorts/nL5vppub1lI",
-   "p": "2026-12-22T12:00:38+00:00",
-   "img": "https://i.ytimg.com/vi/nL5vppub1lI/hqdefault.jpg",
-   "yt": "nL5vppub1lI"
-  },
-  {
-   "id": "38fa59281fe7",
-   "s": "faceto",
-   "c": "Comici italiani",
-   "f": "Comedy Central Italia",
-   "t": "La vertià del cenone di Natale - Fill Pill Mario Raz Gabriele Rota Antonio Ricatti - Stand-Up Comedy",
-   "d": "",
-   "u": "https://www.youtube.com/watch?v=wfVCk6Jv8Z8",
-   "p": "2026-12-21T17:00:53+00:00",
-   "img": "https://i.ytimg.com/vi/wfVCk6Jv8Z8/hqdefault.jpg",
-   "yt": "wfVCk6Jv8Z8"
-  },
-  {
-   "id": "e7716191b290",
-   "s": "faceto",
-   "c": "Comici dal mondo",
-   "f": "Comedy Central Stand-Up",
-   "t": "Joel Kim Booster got the ultimate Christmas present in '94. #standup #joelkimbooster",
-   "d": "",
-   "u": "https://www.youtube.com/shorts/WZBZunKLioQ",
-   "p": "2026-12-21T17:00:52+00:00",
-   "img": "https://i.ytimg.com/vi/WZBZunKLioQ/hqdefault.jpg",
-   "yt": "WZBZunKLioQ"
-  },
-  {
-   "id": "77f825a139e7",
-   "s": "faceto",
-   "c": "Comici italiani",
-   "f": "Comedy Central Italia",
-   "t": "Fuori da casa nostra - Drawn Together - Comedy Central",
-   "d": "",
-   "u": "https://www.youtube.com/shorts/5ibbwXCMYqo",
-   "p": "2026-12-20T17:00:45+00:00",
-   "img": "https://i.ytimg.com/vi/5ibbwXCMYqo/hqdefault.jpg",
-   "yt": "5ibbwXCMYqo"
-  },
-  {
-   "id": "861930c8dadc",
-   "s": "faceto",
-   "c": "Comici dal mondo",
-   "f": "Comedy Central Stand-Up",
-   "t": "Katherine Blanford is trying to improve her flirting.",
-   "d": "",
-   "u": "https://www.youtube.com/shorts/7JM4PrKx6QE",
-   "p": "2026-12-18T17:00:03+00:00",
-   "img": "https://i.ytimg.com/vi/7JM4PrKx6QE/hqdefault.jpg",
-   "yt": "7JM4PrKx6QE"
-  },
-  {
-   "id": "0107d36964b0",
-   "s": "faceto",
-   "c": "Comici dal mondo",
-   "f": "Comedy Central Stand-Up",
-   "t": "\"SantaCon\" needs to stop. #santacon #Christmas #standup",
-   "d": "",
-   "u": "https://www.youtube.com/shorts/CTR3JXbiGqE",
-   "p": "2026-12-17T21:00:37+00:00",
-   "img": "https://i.ytimg.com/vi/CTR3JXbiGqE/hqdefault.jpg",
-   "yt": "CTR3JXbiGqE"
-  },
-  {
-   "id": "a13cca68efc5",
-   "s": "faceto",
-   "c": "Comici dal mondo",
-   "f": "Comedy Central Stand-Up",
-   "t": "Not the metal chair drag… Katherine Blanford recounts her most memorable heckling experience.",
-   "d": "",
-   "u": "https://www.youtube.com/shorts/mKmvgdiOurY",
-   "p": "2026-12-17T17:00:14+00:00",
-   "img": "https://i.ytimg.com/vi/mKmvgdiOurY/hqdefault.jpg",
-   "yt": "mKmvgdiOurY"
-  },
-  {
-   "id": "b8d22f62e52d",
-   "s": "faceto",
-   "c": "Comici dal mondo",
-   "f": "Comedy Central Stand-Up",
-   "t": "Katherine Blanford is honest about her phone dependence.",
-   "d": "",
-   "u": "https://www.youtube.com/shorts/puejFbXV9yA",
-   "p": "2026-12-16T17:00:06+00:00",
-   "img": "https://i.ytimg.com/vi/puejFbXV9yA/hqdefault.jpg",
-   "yt": "puejFbXV9yA"
   }
  ],
  "tech": [
@@ -1918,7 +1919,7 @@
    "p": "2026-12-24T22:29:12+00:00",
    "img": "",
    "yt": "",
-   "n": 12780,
+   "n": 13098,
    "lang": "Rust",
    "fonti": [
     {
@@ -1939,7 +1940,7 @@
    "p": "2026-12-24T12:09:19+00:00",
    "img": "",
    "yt": "",
-   "n": 8202,
+   "n": 8260,
    "lang": "Go",
    "fonti": [
     {
@@ -1960,7 +1961,7 @@
    "p": "2026-12-25T22:13:37+00:00",
    "img": "",
    "yt": "",
-   "n": 7336,
+   "n": 7593,
    "lang": "C",
    "fonti": [
     {
@@ -1981,33 +1982,12 @@
    "p": "2026-12-25T22:36:33+00:00",
    "img": "",
    "yt": "",
-   "n": 5238,
+   "n": 5452,
    "lang": "JavaScript",
    "fonti": [
     {
      "f": "GitHub",
      "u": "https://github.com/context-dot-dev/blood-browser",
-     "l": "Apri su GitHub"
-    }
-   ]
-  },
-  {
-   "id": "6dadebc6b1ed",
-   "s": "tech",
-   "c": "GitHub",
-   "f": "GitHub",
-   "t": "LiteLoaderCC/LiteloaderCC",
-   "d": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯",
-   "u": "https://github.com/LiteLoaderCC/LiteloaderCC",
-   "p": "2026-12-23T04:35:10+00:00",
-   "img": "",
-   "yt": "",
-   "n": 3275,
-   "lang": "JavaScript",
-   "fonti": [
-    {
-     "f": "GitHub",
-     "u": "https://github.com/LiteLoaderCC/LiteloaderCC",
      "l": "Apri su GitHub"
     }
    ]
@@ -2023,12 +2003,33 @@
    "p": "2026-12-28T04:20:34+00:00",
    "img": "",
    "yt": "",
-   "n": 3174,
-   "lang": "C",
+   "n": 3538,
+   "lang": "Rust",
    "fonti": [
     {
      "f": "GitHub",
      "u": "https://github.com/zhinea/tinydroid",
+     "l": "Apri su GitHub"
+    }
+   ]
+  },
+  {
+   "id": "6dadebc6b1ed",
+   "s": "tech",
+   "c": "GitHub",
+   "f": "GitHub",
+   "t": "LiteLoaderCC/LiteloaderCC",
+   "d": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯",
+   "u": "https://github.com/LiteLoaderCC/LiteloaderCC",
+   "p": "2026-12-23T04:35:10+00:00",
+   "img": "",
+   "yt": "",
+   "n": 3342,
+   "lang": "JavaScript",
+   "fonti": [
+    {
+     "f": "GitHub",
+     "u": "https://github.com/LiteLoaderCC/LiteloaderCC",
      "l": "Apri su GitHub"
     }
    ]
@@ -2044,7 +2045,7 @@
    "p": "2026-12-26T01:02:34+00:00",
    "img": "",
    "yt": "",
-   "n": 2946,
+   "n": 3255,
    "lang": "C++",
    "fonti": [
     {
@@ -2065,54 +2066,12 @@
    "p": "2026-12-28T08:05:24+00:00",
    "img": "",
    "yt": "",
-   "n": 2266,
+   "n": 2612,
    "lang": "Kotlin",
    "fonti": [
     {
      "f": "GitHub",
      "u": "https://github.com/NarYuki/Droidmony",
-     "l": "Apri su GitHub"
-    }
-   ]
-  },
-  {
-   "id": "ce10367e45a9",
-   "s": "tech",
-   "c": "GitHub",
-   "f": "GitHub",
-   "t": "andrew-babo/gflow4ai",
-   "d": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
-   "u": "https://github.com/andrew-babo/gflow4ai",
-   "p": "2026-12-29T09:47:29+00:00",
-   "img": "",
-   "yt": "",
-   "n": 2132,
-   "lang": "TypeScript",
-   "fonti": [
-    {
-     "f": "GitHub",
-     "u": "https://github.com/andrew-babo/gflow4ai",
-     "l": "Apri su GitHub"
-    }
-   ]
-  },
-  {
-   "id": "439431158980",
-   "s": "tech",
-   "c": "GitHub",
-   "f": "GitHub",
-   "t": "rysana-os/ftlc",
-   "d": "FTLC is a C and C++ compiler",
-   "u": "https://github.com/rysana-os/ftlc",
-   "p": "2026-12-25T16:00:50+00:00",
-   "img": "",
-   "yt": "",
-   "n": 2113,
-   "lang": "C++",
-   "fonti": [
-    {
-     "f": "GitHub",
-     "u": "https://github.com/rysana-os/ftlc",
      "l": "Apri su GitHub"
     }
    ]
@@ -2128,12 +2087,54 @@
    "p": "2026-12-29T06:10:22+00:00",
    "img": "",
    "yt": "",
-   "n": 2027,
+   "n": 2360,
    "lang": "Lean",
    "fonti": [
     {
      "f": "GitHub",
      "u": "https://github.com/constantterm/gln",
+     "l": "Apri su GitHub"
+    }
+   ]
+  },
+  {
+   "id": "439431158980",
+   "s": "tech",
+   "c": "GitHub",
+   "f": "GitHub",
+   "t": "rysana-os/ftlc",
+   "d": "FTLC is a C and C++ compiler",
+   "u": "https://github.com/rysana-os/ftlc",
+   "p": "2026-12-25T16:00:50+00:00",
+   "img": "",
+   "yt": "",
+   "n": 2132,
+   "lang": "C++",
+   "fonti": [
+    {
+     "f": "GitHub",
+     "u": "https://github.com/rysana-os/ftlc",
+     "l": "Apri su GitHub"
+    }
+   ]
+  },
+  {
+   "id": "ce10367e45a9",
+   "s": "tech",
+   "c": "GitHub",
+   "f": "GitHub",
+   "t": "andrew-babo/gflow4ai",
+   "d": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
+   "u": "https://github.com/andrew-babo/gflow4ai",
+   "p": "2026-12-29T09:47:29+00:00",
+   "img": "",
+   "yt": "",
+   "n": 2130,
+   "lang": "TypeScript",
+   "fonti": [
+    {
+     "f": "GitHub",
+     "u": "https://github.com/andrew-babo/gflow4ai",
      "l": "Apri su GitHub"
     }
    ]
@@ -2170,12 +2171,33 @@
    "p": "2026-12-25T02:53:11+00:00",
    "img": "",
    "yt": "",
-   "n": 1714,
+   "n": 1735,
    "lang": "Swift",
    "fonti": [
     {
      "f": "GitHub",
      "u": "https://github.com/brocketdesign/cat-cursor",
+     "l": "Apri su GitHub"
+    }
+   ]
+  },
+  {
+   "id": "ff74e5c1ea96",
+   "s": "tech",
+   "c": "GitHub",
+   "f": "GitHub",
+   "t": "cihataykas/talktofit-3d-exercises",
+   "d": "680 exercises in 3D on a male and a female body, with players for the web, iPhone and Android.",
+   "u": "https://github.com/cihataykas/talktofit-3d-exercises",
+   "p": "2026-12-23T12:08:43+00:00",
+   "img": "",
+   "yt": "",
+   "n": 1705,
+   "lang": "Python",
+   "fonti": [
+    {
+     "f": "GitHub",
+     "u": "https://github.com/cihataykas/talktofit-3d-exercises",
      "l": "Apri su GitHub"
     }
    ]
@@ -2206,43 +2228,22 @@
    ]
   },
   {
-   "id": "ff74e5c1ea96",
+   "id": "073bf38c5572",
    "s": "tech",
    "c": "GitHub",
    "f": "GitHub",
-   "t": "cihataykas/talktofit-3d-exercises",
-   "d": "680 exercises in 3D on a male and a female body, with players for the web, iPhone and Android.",
-   "u": "https://github.com/cihataykas/talktofit-3d-exercises",
-   "p": "2026-12-23T12:08:43+00:00",
+   "t": "DeadInternetStudios/wet-pixels",
+   "d": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
+   "u": "https://github.com/DeadInternetStudios/wet-pixels",
+   "p": "2026-12-30T17:21:59+00:00",
    "img": "",
    "yt": "",
-   "n": 1668,
+   "n": 1409,
    "lang": "Python",
    "fonti": [
     {
      "f": "GitHub",
-     "u": "https://github.com/cihataykas/talktofit-3d-exercises",
-     "l": "Apri su GitHub"
-    }
-   ]
-  },
-  {
-   "id": "4c45160fcf9d",
-   "s": "tech",
-   "c": "GitHub",
-   "f": "GitHub",
-   "t": "adaptyteam/paywall-expert",
-   "d": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
-   "u": "https://github.com/adaptyteam/paywall-expert",
-   "p": "2026-12-24T01:17:11+00:00",
-   "img": "",
-   "yt": "",
-   "n": 1273,
-   "lang": "Python",
-   "fonti": [
-    {
-     "f": "GitHub",
-     "u": "https://github.com/adaptyteam/paywall-expert",
+     "u": "https://github.com/DeadInternetStudios/wet-pixels",
      "l": "Apri su GitHub"
     }
    ]
@@ -2258,7 +2259,7 @@
    "p": "2026-12-24T15:28:49+00:00",
    "img": "",
    "yt": "",
-   "n": 1270,
+   "n": 1322,
    "lang": "JavaScript",
    "fonti": [
     {
@@ -2269,22 +2270,68 @@
    ]
   },
   {
-   "id": "14de58f4c475",
+   "id": "5d15ba3af120",
+   "s": "tech",
+   "c": "Tendenze",
+   "f": "Hacker News",
+   "t": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+   "d": "1295 punti, 546 commenti",
+   "u": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+   "p": "2026-12-30T04:39:27+00:00",
+   "img": "",
+   "yt": "",
+   "n": 1295,
+   "fonti": [
+    {
+     "f": "Hacker News",
+     "u": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+     "l": "Leggi l’articolo"
+    },
+    {
+     "f": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=51114459",
+     "l": "Commenti su Hacker News"
+    }
+   ]
+  },
+  {
+   "id": "4c45160fcf9d",
    "s": "tech",
    "c": "GitHub",
    "f": "GitHub",
-   "t": "imetn/homelab-os",
-   "d": "OpenWrt 家用网关控制台 / A self-hosted console for OpenWrt home gateways",
-   "u": "https://github.com/imetn/homelab-os",
-   "p": "2026-12-23T07:48:23+00:00",
+   "t": "adaptyteam/paywall-expert",
+   "d": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
+   "u": "https://github.com/adaptyteam/paywall-expert",
+   "p": "2026-12-24T01:17:11+00:00",
    "img": "",
    "yt": "",
-   "n": 1221,
-   "lang": "Go",
+   "n": 1279,
+   "lang": "Python",
    "fonti": [
     {
      "f": "GitHub",
-     "u": "https://github.com/imetn/homelab-os",
+     "u": "https://github.com/adaptyteam/paywall-expert",
+     "l": "Apri su GitHub"
+    }
+   ]
+  },
+  {
+   "id": "ed9446347bd7",
+   "s": "tech",
+   "c": "GitHub",
+   "f": "GitHub",
+   "t": "AliSharjeell/BUADive",
+   "d": "Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task",
+   "u": "https://github.com/AliSharjeell/BUADive",
+   "p": "2026-12-25T15:26:17+00:00",
+   "img": "",
+   "yt": "",
+   "n": 1274,
+   "lang": "Rust",
+   "fonti": [
+    {
+     "f": "GitHub",
+     "u": "https://github.com/AliSharjeell/BUADive",
      "l": "Apri su GitHub"
     }
    ]
@@ -2300,12 +2347,33 @@
    "p": "2026-12-26T03:51:49+00:00",
    "img": "",
    "yt": "",
-   "n": 1205,
+   "n": 1241,
    "lang": "TypeScript",
    "fonti": [
     {
      "f": "GitHub",
      "u": "https://github.com/andrewtdiz/anime-pilot",
+     "l": "Apri su GitHub"
+    }
+   ]
+  },
+  {
+   "id": "14de58f4c475",
+   "s": "tech",
+   "c": "GitHub",
+   "f": "GitHub",
+   "t": "imetn/homelab-os",
+   "d": "OpenWrt 家用网关控制台 / A self-hosted console for OpenWrt home gateways",
+   "u": "https://github.com/imetn/homelab-os",
+   "p": "2026-12-23T07:48:23+00:00",
+   "img": "",
+   "yt": "",
+   "n": 1226,
+   "lang": "Go",
+   "fonti": [
+    {
+     "f": "GitHub",
+     "u": "https://github.com/imetn/homelab-os",
      "l": "Apri su GitHub"
     }
    ]
@@ -2336,48 +2404,6 @@
    ]
   },
   {
-   "id": "ed9446347bd7",
-   "s": "tech",
-   "c": "GitHub",
-   "f": "GitHub",
-   "t": "AliSharjeell/BUADive",
-   "d": "Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task",
-   "u": "https://github.com/AliSharjeell/BUADive",
-   "p": "2026-12-25T15:26:17+00:00",
-   "img": "",
-   "yt": "",
-   "n": 1173,
-   "lang": "Rust",
-   "fonti": [
-    {
-     "f": "GitHub",
-     "u": "https://github.com/AliSharjeell/BUADive",
-     "l": "Apri su GitHub"
-    }
-   ]
-  },
-  {
-   "id": "32e01479245f",
-   "s": "tech",
-   "c": "GitHub",
-   "f": "GitHub",
-   "t": "Shadowolattract/Lossless-Scaling-Desktop",
-   "d": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
-   "u": "https://github.com/Shadowolattract/Lossless-Scaling-Desktop",
-   "p": "2026-12-30T10:58:23+00:00",
-   "img": "",
-   "yt": "",
-   "n": 1153,
-   "lang": "HTML",
-   "fonti": [
-    {
-     "f": "GitHub",
-     "u": "https://github.com/Shadowolattract/Lossless-Scaling-Desktop",
-     "l": "Apri su GitHub"
-    }
-   ]
-  },
-  {
    "id": "427dee385911",
    "s": "tech",
    "c": "GitHub",
@@ -2388,12 +2414,33 @@
    "p": "2026-12-25T23:54:20+00:00",
    "img": "",
    "yt": "",
-   "n": 1151,
+   "n": 1172,
    "lang": "Objective-C",
    "fonti": [
     {
      "f": "GitHub",
      "u": "https://github.com/Revealer-team/Terminus",
+     "l": "Apri su GitHub"
+    }
+   ]
+  },
+  {
+   "id": "dd51ae59ebff",
+   "s": "tech",
+   "c": "GitHub",
+   "f": "GitHub",
+   "t": "Spynovastaple/Lossless-Scaling-Desktop",
+   "d": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+   "u": "https://github.com/Spynovastaple/Lossless-Scaling-Desktop",
+   "p": "2026-12-30T18:40:25+00:00",
+   "img": "",
+   "yt": "",
+   "n": 1154,
+   "lang": "HTML",
+   "fonti": [
+    {
+     "f": "GitHub",
+     "u": "https://github.com/Spynovastaple/Lossless-Scaling-Desktop",
      "l": "Apri su GitHub"
     }
    ]
@@ -2409,7 +2456,7 @@
    "p": "2026-12-25T01:54:16+00:00",
    "img": "",
    "yt": "",
-   "n": 1139,
+   "n": 1147,
    "lang": "Python",
    "fonti": [
     {
@@ -2430,7 +2477,7 @@
    "p": "2026-12-27T20:51:38+00:00",
    "img": "",
    "yt": "",
-   "n": 1072,
+   "n": 1120,
    "lang": "TypeScript",
    "fonti": [
     {
@@ -2451,7 +2498,7 @@
    "p": "2026-12-23T17:13:21+00:00",
    "img": "",
    "yt": "",
-   "n": 1067,
+   "n": 1080,
    "lang": "JavaScript",
    "fonti": [
     {
@@ -2462,23 +2509,27 @@
    ]
   },
   {
-   "id": "cfe26a2cffd3",
+   "id": "5128115ea759",
    "s": "tech",
-   "c": "GitHub",
-   "f": "GitHub",
-   "t": "perfree/deskglaze",
-   "d": "DeskGlaze 琉璃桌面 · 为 Windows 10/11 添加可定制的 Dock 和顶栏，支持灵动岛、桌面小组件、主题和插件，可保留系统任务栏。 | A customizable Dock and top bar for Windows 10/11, built with Rust and Win32.",
-   "u": "https://github.com/perfree/deskglaze",
-   "p": "2026-12-24T02:22:39+00:00",
+   "c": "Tendenze",
+   "f": "Hacker News",
+   "t": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
+   "d": "982 punti, 677 commenti",
+   "u": "https://news.ycombinator.com/item?id=51090202",
+   "p": "2026-12-28T16:44:20+00:00",
    "img": "",
    "yt": "",
-   "n": 984,
-   "lang": "Rust",
+   "n": 982,
    "fonti": [
     {
-     "f": "GitHub",
-     "u": "https://github.com/perfree/deskglaze",
-     "l": "Apri su GitHub"
+     "f": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=51090202",
+     "l": "Leggi l’articolo"
+    },
+    {
+     "f": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=51090202",
+     "l": "Commenti su Hacker News"
     }
    ]
   },
@@ -2503,31 +2554,6 @@
     {
      "f": "Hacker News",
      "u": "https://news.ycombinator.com/item?id=51106419",
-     "l": "Commenti su Hacker News"
-    }
-   ]
-  },
-  {
-   "id": "5d15ba3af120",
-   "s": "tech",
-   "c": "Tendenze",
-   "f": "Hacker News",
-   "t": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
-   "d": "693 punti, 280 commenti",
-   "u": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
-   "p": "2026-12-30T04:39:27+00:00",
-   "img": "",
-   "yt": "",
-   "n": 693,
-   "fonti": [
-    {
-     "f": "Hacker News",
-     "u": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
-     "l": "Leggi l’articolo"
-    },
-    {
-     "f": "Hacker News",
-     "u": "https://news.ycombinator.com/item?id=51114459",
      "l": "Commenti su Hacker News"
     }
    ]
@@ -2583,6 +2609,31 @@
    ]
   },
   {
+   "id": "b0b7249c7416",
+   "s": "tech",
+   "c": "Tendenze",
+   "f": "Hacker News",
+   "t": "Ladybird is now available for Windows",
+   "d": "548 punti, 253 commenti",
+   "u": "https://ladybird.org/posts/windows-alpha/",
+   "p": "2026-12-30T16:50:14+00:00",
+   "img": "",
+   "yt": "",
+   "n": 548,
+   "fonti": [
+    {
+     "f": "Hacker News",
+     "u": "https://ladybird.org/posts/windows-alpha/",
+     "l": "Leggi l’articolo"
+    },
+    {
+     "f": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=51120999",
+     "l": "Commenti su Hacker News"
+    }
+   ]
+  },
+  {
    "id": "ba1488b8e819",
    "s": "tech",
    "c": "Tendenze",
@@ -2608,26 +2659,51 @@
    ]
   },
   {
-   "id": "5128115ea759",
+   "id": "99a49bbf7b20",
    "s": "tech",
    "c": "Tendenze",
    "f": "Hacker News",
-   "t": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
-   "d": "435 punti, 294 commenti",
-   "u": "https://news.ycombinator.com/item?id=51090202",
-   "p": "2026-12-28T16:44:20+00:00",
+   "t": "'I'd like to speak to a human.' In California, that will soon be a right",
+   "d": "384 punti, 206 commenti",
+   "u": "https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/",
+   "p": "2026-12-30T14:15:09+00:00",
    "img": "",
    "yt": "",
-   "n": 435,
+   "n": 384,
    "fonti": [
     {
      "f": "Hacker News",
-     "u": "https://news.ycombinator.com/item?id=51090202",
+     "u": "https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/",
      "l": "Leggi l’articolo"
     },
     {
      "f": "Hacker News",
-     "u": "https://news.ycombinator.com/item?id=51090202",
+     "u": "https://news.ycombinator.com/item?id=51119124",
+     "l": "Commenti su Hacker News"
+    }
+   ]
+  },
+  {
+   "id": "067a916093b3",
+   "s": "tech",
+   "c": "Tendenze",
+   "f": "Hacker News",
+   "t": "How LLMs work, an intuitive and visual guide",
+   "d": "373 punti, 63 commenti",
+   "u": "https://www.jonathanlhuang.com/llms/",
+   "p": "2026-12-30T16:38:29+00:00",
+   "img": "",
+   "yt": "",
+   "n": 373,
+   "fonti": [
+    {
+     "f": "Hacker News",
+     "u": "https://www.jonathanlhuang.com/llms/",
+     "l": "Leggi l’articolo"
+    },
+    {
+     "f": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=51120884",
      "l": "Commenti su Hacker News"
     }
    ]
@@ -2653,6 +2729,31 @@
     {
      "f": "Hacker News",
      "u": "https://news.ycombinator.com/item?id=51106581",
+     "l": "Commenti su Hacker News"
+    }
+   ]
+  },
+  {
+   "id": "783824bab575",
+   "s": "tech",
+   "c": "Tendenze",
+   "f": "Hacker News",
+   "t": "A list of websites that are closed for the holidays",
+   "d": "333 punti, 198 commenti",
+   "u": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
+   "p": "2026-12-30T10:37:45+00:00",
+   "img": "",
+   "yt": "",
+   "n": 333,
+   "fonti": [
+    {
+     "f": "Hacker News",
+     "u": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
+     "l": "Leggi l’articolo"
+    },
+    {
+     "f": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=51117176",
      "l": "Commenti su Hacker News"
     }
    ]
@@ -2703,6 +2804,31 @@
     {
      "f": "Hacker News",
      "u": "https://news.ycombinator.com/item?id=51111927",
+     "l": "Commenti su Hacker News"
+    }
+   ]
+  },
+  {
+   "id": "4b5e18e36cc9",
+   "s": "tech",
+   "c": "Tendenze",
+   "f": "Hacker News",
+   "t": "Beating Neural Nets with Code",
+   "d": "287 punti, 90 commenti",
+   "u": "https://trinkle23897.github.io/beating-neural-nets/",
+   "p": "2026-12-30T06:35:19+00:00",
+   "img": "",
+   "yt": "",
+   "n": 287,
+   "fonti": [
+    {
+     "f": "Hacker News",
+     "u": "https://trinkle23897.github.io/beating-neural-nets/",
+     "l": "Leggi l’articolo"
+    },
+    {
+     "f": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=51115249",
      "l": "Commenti su Hacker News"
     }
    ]
@@ -2883,6 +3009,131 @@
    ]
   },
   {
+   "id": "e8489d1ec8db",
+   "s": "tech",
+   "c": "Tendenze",
+   "f": "Hacker News",
+   "t": "SpaceX covertly used Anthropic AI to train Grok",
+   "d": "202 punti, 127 commenti",
+   "u": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+   "p": "2026-12-30T18:09:34+00:00",
+   "img": "",
+   "yt": "",
+   "n": 202,
+   "fonti": [
+    {
+     "f": "Hacker News",
+     "u": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+     "l": "Leggi l’articolo"
+    },
+    {
+     "f": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=51121955",
+     "l": "Commenti su Hacker News"
+    }
+   ]
+  },
+  {
+   "id": "0c281c74326e",
+   "s": "tech",
+   "c": "Tendenze",
+   "f": "Hacker News",
+   "t": "IBM ends U.S. visa sponsorship for most positions in its consulting division",
+   "d": "190 punti, 117 commenti",
+   "u": "https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline",
+   "p": "2026-12-30T17:52:33+00:00",
+   "img": "",
+   "yt": "",
+   "n": 190,
+   "fonti": [
+    {
+     "f": "Hacker News",
+     "u": "https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline",
+     "l": "Leggi l’articolo"
+    },
+    {
+     "f": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=51121758",
+     "l": "Commenti su Hacker News"
+    }
+   ]
+  },
+  {
+   "id": "fbb3bad57950",
+   "s": "tech",
+   "c": "Tendenze",
+   "f": "Hacker News",
+   "t": "Down the USB-C rabbit hole",
+   "d": "189 punti, 97 commenti",
+   "u": "https://chuck.is/usb-c/",
+   "p": "2026-12-30T17:21:28+00:00",
+   "img": "",
+   "yt": "",
+   "n": 189,
+   "fonti": [
+    {
+     "f": "Hacker News",
+     "u": "https://chuck.is/usb-c/",
+     "l": "Leggi l’articolo"
+    },
+    {
+     "f": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=51121362",
+     "l": "Commenti su Hacker News"
+    }
+   ]
+  },
+  {
+   "id": "7d4fd3519742",
+   "s": "tech",
+   "c": "Tendenze",
+   "f": "Hacker News",
+   "t": "A fast, formally verified, and trustworthy Wasm compiler",
+   "d": "189 punti, 62 commenti",
+   "u": "https://arxiv.org/abs/2612.42643",
+   "p": "2026-12-30T07:55:12+00:00",
+   "img": "",
+   "yt": "",
+   "n": 189,
+   "fonti": [
+    {
+     "f": "Hacker News",
+     "u": "https://arxiv.org/abs/2612.42643",
+     "l": "Leggi l’articolo"
+    },
+    {
+     "f": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=51115843",
+     "l": "Commenti su Hacker News"
+    }
+   ]
+  },
+  {
+   "id": "6396aec831b3",
+   "s": "tech",
+   "c": "Tendenze",
+   "f": "Hacker News",
+   "t": "Shrooms.md – recreational drugs for your agent",
+   "d": "184 punti, 56 commenti",
+   "u": "https://github.com/xraymemory/shrooms.md",
+   "p": "2026-12-30T16:34:35+00:00",
+   "img": "",
+   "yt": "",
+   "n": 184,
+   "fonti": [
+    {
+     "f": "Hacker News",
+     "u": "https://github.com/xraymemory/shrooms.md",
+     "l": "Leggi l’articolo"
+    },
+    {
+     "f": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=51120843",
+     "l": "Commenti su Hacker News"
+    }
+   ]
+  },
+  {
    "id": "597136a6f81a",
    "s": "tech",
    "c": "Tendenze",
@@ -2958,29 +3209,197 @@
    ]
   },
   {
-   "id": "4b5e18e36cc9",
+   "id": "cb2b84efff2d",
    "s": "tech",
    "c": "Tendenze",
    "f": "Hacker News",
-   "t": "Beating Neural Nets with Code",
-   "d": "150 punti, 61 commenti",
-   "u": "https://trinkle23897.github.io/beating-neural-nets/",
-   "p": "2026-12-30T06:35:19+00:00",
+   "t": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
+   "d": "150 punti, 40 commenti",
+   "u": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
+   "p": "2026-12-30T13:37:33+00:00",
    "img": "",
    "yt": "",
    "n": 150,
    "fonti": [
     {
      "f": "Hacker News",
-     "u": "https://trinkle23897.github.io/beating-neural-nets/",
+     "u": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
      "l": "Leggi l’articolo"
     },
     {
      "f": "Hacker News",
-     "u": "https://news.ycombinator.com/item?id=51115249",
+     "u": "https://news.ycombinator.com/item?id=51118740",
      "l": "Commenti su Hacker News"
     }
    ]
+  },
+  {
+   "id": "d6094df8ae70",
+   "s": "tech",
+   "c": "Informatica",
+   "f": "Punto Informatico",
+   "t": "Raccolta dati: confermata sanzione di 25 milioni per Meta",
+   "d": "Meta ha rinunciato all'azione legale contro la sanzione di 25 milioni di euro inflitta dal Garante della privacy per la raccolta illecita dei dati. The post…",
+   "u": "https://www.punto-informatico.it/raccolta-dati-confermata-sanzione-25-milioni-meta/",
+   "p": "2026-12-30T18:32:00+00:00",
+   "img": "",
+   "yt": ""
+  },
+  {
+   "id": "85b2e640b076",
+   "s": "tech",
+   "c": "Sviluppo",
+   "f": "InfoQ",
+   "t": "Uber Migrates its Huge Data Lake to the Cloud Without Halting Production",
+   "d": "Uber completed a three-year migration of its 750 petabytes, on-premises Hadoop-based data lake to Google Cloud Platform, maintaining uninterrupted production…",
+   "u": "https://www.infoq.com/news/2026/12/uber-data-lake-migration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "p": "2026-12-30T17:00:00+00:00",
+   "img": "",
+   "yt": ""
+  },
+  {
+   "id": "be284eb44022",
+   "s": "tech",
+   "c": "AI",
+   "f": "Punto Informatico",
+   "t": "Come ottenere risposte razionali da ChatGPT, 3 prompt utili",
+   "d": "I chatbot tendono a essere troppo empatici e accomodanti. Perché succede e come impostare ChatGPT per avere risposte più schiette. The post Come ottenere…",
+   "u": "https://www.punto-informatico.it/come-ottenere-risposte-razionali-chatgpt-3-prompt-utili/",
+   "p": "2026-12-30T16:30:36+00:00",
+   "img": "",
+   "yt": ""
+  },
+  {
+   "id": "1f1333ef48eb",
+   "s": "tech",
+   "c": "Informatica",
+   "f": "Punto Informatico",
+   "t": "WinDroid riporta in vita Windows 10 Mobile su Android",
+   "d": "Così si può installare Windows 10 Mobile su Android, senza emulazione né root: con il progetto WinDroid tornano Start, Live Tiles e Cortana. The post WinDroid…",
+   "u": "https://www.punto-informatico.it/windroid-windows-10-mobile-android/",
+   "p": "2026-12-30T15:35:41+00:00",
+   "img": "",
+   "yt": ""
+  },
+  {
+   "id": "c1e86f3dc07a",
+   "s": "tech",
+   "c": "AI",
+   "f": "Punto Informatico",
+   "t": "L’India ordina alle banche di hackerarsi prima che lo faccia l’AI",
+   "d": "La Reserve Bank of India, la banca centrale indiana, ha ordinato agli istituti di credito di simulare cyberattacchi contro se stessi. La circolare è partita la…",
+   "u": "https://www.punto-informatico.it/india-ordina-banche-hackerarsi-prima-ai/",
+   "p": "2026-12-30T15:30:26+00:00",
+   "img": "",
+   "yt": ""
+  },
+  {
+   "id": "d790ec403df2",
+   "s": "tech",
+   "c": "AI",
+   "f": "TechCrunch",
+   "t": "How to get the AI pop-ups in your Google Docs to go away",
+   "d": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+   "u": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+   "p": "2026-12-30T15:27:00+00:00",
+   "img": "",
+   "yt": ""
+  },
+  {
+   "id": "dbc9a477fba0",
+   "s": "tech",
+   "c": "Informatica",
+   "f": "Punto Informatico",
+   "t": "Linux: deepin 27 in download con il ritorno della Fashion Mode",
+   "d": "deepin 27 è la nuova versione della distro Linux basata su Debian con assistente AI, interfaccia migliorata e diverse ottimizzazioni. The post Linux: deepin 27…",
+   "u": "https://www.punto-informatico.it/linux-deepin-27-download-ritorno-fashion-mode/",
+   "p": "2026-12-30T14:49:32+00:00",
+   "img": "",
+   "yt": ""
+  },
+  {
+   "id": "1fc4239b6df6",
+   "s": "tech",
+   "c": "Sviluppo",
+   "f": "InfoQ",
+   "t": "Agoda Simplifies Complex Filter State Management with RSQL in URLs",
+   "d": "Agoda adopted RSQL-based URL state management in its internal Supply CRM to make complex filtered views shareable and bookmarkable. The approach uses a common…",
+   "u": "https://www.infoq.com/news/2026/12/agoda-rsql-filter-state/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "p": "2026-12-30T14:49:00+00:00",
+   "img": "",
+   "yt": ""
+  },
+  {
+   "id": "7dab61b68755",
+   "s": "tech",
+   "c": "Informatica",
+   "f": "Punto Informatico",
+   "t": "Android e crittografia post-quantistica: cosa cambia da gennaio 2027",
+   "d": "Google porta la crittografia post-quantistica su Android 12 e successivi da gennaio 2027. Ecco cos'è, come funziona e perché serve. The post Android e…",
+   "u": "https://www.punto-informatico.it/android-crittografia-post-quantistica-cosa-cambia-gennaio-2027/",
+   "p": "2026-12-30T14:10:48+00:00",
+   "img": "",
+   "yt": ""
+  },
+  {
+   "id": "8f8964bdf7c5",
+   "s": "tech",
+   "c": "Informatica",
+   "f": "Punto Informatico",
+   "t": "Sam Altman si costruisce un bunker, perché?",
+   "d": "Sam Altman sta ristrutturando la sua villa da 15,7 milioni di dollari come un rifugio autosufficiente. Ecco cosa sappiamo. The post Sam Altman si costruisce un…",
+   "u": "https://www.punto-informatico.it/sam-altman-si-costruisce-un-bunker-perche/",
+   "p": "2026-12-30T13:53:35+00:00",
+   "img": "",
+   "yt": ""
+  },
+  {
+   "id": "a768879fe93c",
+   "s": "tech",
+   "c": "Informatica",
+   "f": "Punto Informatico",
+   "t": "Problemi con Poste il 30 dicembre: tutti gli aggiornamenti (risolto)",
+   "d": "Nel pomeriggio di oggi, mercoledì 30 dicembre 2026, in molti stanno segnalando problemi con i servizi di Poste Italiane e Postepay. The post Problemi con Poste…",
+   "u": "https://www.punto-informatico.it/problemi-poste-postepay-30122026/",
+   "p": "2026-12-30T13:49:36+00:00",
+   "img": "",
+   "yt": ""
+  },
+  {
+   "id": "55b2a675d061",
+   "s": "tech",
+   "c": "AI",
+   "f": "Punto Informatico",
+   "t": "Cosa aspettarsi dall’AI nel 2027: 15 previsioni dai vertici Microsoft",
+   "d": "Mustafa Suleyman formula 15 previsioni sull'AI per il 2027: dagli agenti autonomi ai robot, fino all'impatto su lavoro e sicurezza. The post Cosa aspettarsi…",
+   "u": "https://www.punto-informatico.it/cosa-aspettarsi-ai-2027-15-previsioni-vertici-microsoft/",
+   "p": "2026-12-30T13:45:46+00:00",
+   "img": "",
+   "yt": ""
+  },
+  {
+   "id": "907999c858dc",
+   "s": "tech",
+   "c": "Informatica",
+   "f": "Punto Informatico",
+   "t": "Coinbase: furto di 87,5 milioni con bug in depositi Solana",
+   "d": "Coinbase ha descritto la tecnica usata per rubare circa 87,5 milioni di dollari, sfruttando una vulnerabilità nella verifica delle transazioni Solana. The post…",
+   "u": "https://www.punto-informatico.it/fintech/coinbase-furto-875-milioni-bug-depositi-solana/",
+   "p": "2026-12-30T13:44:22+00:00",
+   "img": "",
+   "yt": ""
+  },
+  {
+   "id": "0f56a3681a08",
+   "s": "tech",
+   "c": "AI",
+   "f": "Punto Informatico",
+   "t": "Una partita a tris per fermare gli attacchi degli agenti AI",
+   "d": "Un approccio sperimentale e ingegnoso fermare gli attacchi eseguiti con agenti AI malevoli: distrarli con giochi e sfide da completare. The post Una partita a…",
+   "u": "https://www.punto-informatico.it/partita-tris-fermare-attacchi-agenti-ai/",
+   "p": "2026-12-30T12:59:42+00:00",
+   "img": "",
+   "yt": ""
   },
   {
    "id": "5ba6721287b0",
@@ -3003,6 +3422,18 @@
    "d": "Springer Nature ha ripristinato l'accesso ad alcuni siti dopo la disattivazione temporanea in seguito all'attacco scoperto alla vigilia di Natale. The post…",
    "u": "https://www.punto-informatico.it/springer-nature-ripristina-i-siti-dopo-attacco-informatico/",
    "p": "2026-12-30T11:43:12+00:00",
+   "img": "",
+   "yt": ""
+  },
+  {
+   "id": "9cb1306dce87",
+   "s": "tech",
+   "c": "Sviluppo",
+   "f": "InfoQ",
+   "t": "Presentation: The Rise of the Streamhouse: Idea, Trade-Offs, and Evolution",
+   "d": "Giannis Polyzos and Anton Borisov explore Apache Fluss, an open-source streaming storage engine designed for the Streamhouse architecture. They explain how…",
+   "u": "https://www.infoq.com/presentations/apache-fluss-streamhouse-streaming-lakehouse/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "p": "2026-12-30T11:00:00+00:00",
    "img": "",
    "yt": ""
   },
@@ -3615,42 +4046,6 @@
    "d": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World…",
    "u": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
    "p": "2026-12-27T22:15:00+00:00",
-   "img": "",
-   "yt": ""
-  },
-  {
-   "id": "8e170930ce66",
-   "s": "tech",
-   "c": "AI",
-   "f": "TechCrunch",
-   "t": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-   "d": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
-   "u": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-   "p": "2026-12-27T19:32:22+00:00",
-   "img": "",
-   "yt": ""
-  },
-  {
-   "id": "5f0c0c4d590e",
-   "s": "tech",
-   "c": "Sviluppo",
-   "f": "InfoQ",
-   "t": "Google Enhances AI-Assisted Android Development with Android CLI and Skills Updates",
-   "d": "Google has expanded the Android CLI and the Android skills repository to enhance AI-assisted Android development across the whole development lifecycle, from…",
-   "u": "https://www.infoq.com/news/2026/12/android-cli-skills-updates/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-   "p": "2026-12-27T19:00:00+00:00",
-   "img": "",
-   "yt": ""
-  },
-  {
-   "id": "27efa4f483e1",
-   "s": "tech",
-   "c": "AI",
-   "f": "TechCrunch",
-   "t": "Asia-Pacific ends 2026 on high cyber alert",
-   "d": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s…",
-   "u": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
-   "p": "2026-12-27T17:00:00+00:00",
    "img": "",
    "yt": ""
   }
