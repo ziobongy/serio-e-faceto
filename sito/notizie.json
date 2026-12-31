@@ -1,6 +1,68 @@
 {
- "aggiornato": "2026-12-31T13:11:15+00:00",
+ "aggiornato": "2026-12-31T20:34:14+00:00",
  "serio": [
+  {
+   "id": "96bc601a1a53",
+   "s": "serio",
+   "c": "Mondo",
+   "f": "Sky TG24",
+   "t": "Cuba, ambasciata Usa ad americani: \"Valutate di lasciare Paese\". Soldati a L'Avana. LIVE",
+   "d": "Il viceministro degli Esteri di Cuba ha dichiarato che L'Avana e Washington non sono attualmente impegnate in negoziati, pur riconoscendo che in passato vi…",
+   "u": "https://tg24.sky.it/mondo/2026/12/31/usa-cuba-trump-news-diretta",
+   "p": "2026-12-31T20:00:00+00:00",
+   "img": "",
+   "yt": "",
+   "ids": [
+    "96bc601a1a53",
+    "f3e29a616334",
+    "016ac7a18f5b"
+   ],
+   "fonti": [
+    {
+     "f": "Sky TG24",
+     "u": "https://tg24.sky.it/mondo/2026/12/31/usa-cuba-trump-news-diretta"
+    },
+    {
+     "f": "ANSA",
+     "u": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/31/lambasciata-usa-ai-connazionali-valutate-di-lasciare-cuba_481e16c5-6110-4209-9ac7-aeed5df98927.html"
+    },
+    {
+     "f": "Euronews",
+     "u": "https://it.euronews.com/2026/12/31/lambasciata-degli-stati-uniti-a-lavana-invita-i-propri-cittadini-a-lasciare-cuba"
+    }
+   ]
+  },
+  {
+   "id": "989fd693e5b3",
+   "s": "serio",
+   "c": "Mondo",
+   "f": "Euronews",
+   "t": "Cuba, Díaz-Canel chiude un anno \"amaro\" mentre L'Avana nega negoziati con Washington",
+   "d": "Il presidente cubano ha invocato l'unità nazionale nel messaggio di Capodanno, dopo l'attacco statunitense contro L'Avana. Il governo nega negoziati con…",
+   "u": "https://it.euronews.com/2026/12/31/cuba-diaz-canel-chiude-un-anno-amaro-mentre-lavana-nega-negoziati-con-washington",
+   "p": "2026-12-31T19:19:20+00:00",
+   "img": "https://images.agi.it/pictures/agi/agi/2026/12/30/201232565-f19ff5e6-3a21-4f54-b7f4-8642517cf683.jpg",
+   "yt": "",
+   "ids": [
+    "989fd693e5b3",
+    "629745313f30",
+    "9a3697ba985b"
+   ],
+   "fonti": [
+    {
+     "f": "Euronews",
+     "u": "https://it.euronews.com/2026/12/31/cuba-diaz-canel-chiude-un-anno-amaro-mentre-lavana-nega-negoziati-con-washington"
+    },
+    {
+     "f": "Sky TG24",
+     "u": "https://tg24.sky.it/mondo/2026/12/30/cuba-attacco-usa-news-diretta"
+    },
+    {
+     "f": "AGI",
+     "u": "https://www.agi.it/estero/news/2026-12-30/cuba-diaz-canel-trump-40737731/"
+    }
+   ]
+  },
   {
    "id": "5540fe961cc6",
    "s": "serio",
@@ -39,17 +101,54 @@
    ]
   },
   {
-   "id": "57867f3cc62d",
+   "id": "9986b2dff8e5",
    "s": "serio",
    "c": "Mondo",
    "f": "Sky TG24",
-   "t": "Kashmir, valanga su un villaggio: si temono almeno 65 morti",
-   "d": "A Sonamarg, nel Kashmir, i militari dell'esercito indiano stanno sfidando forti nevicate per cercare due guardie di sicurezza disperse mentre nel distretto di…",
-   "u": "https://tg24.sky.it/mondo/video/2026/12/31/kashmir-valanga-villaggio-gurez-1150608",
-   "p": "2026-12-31T13:11:15+00:00",
+   "t": "Ucraina e Russia, scambio di 700 prigionieri di guerra",
+   "d": "Nuovo scambio di prigionieri tra Ucraina e Russia: 350 militari per parte sono stati liberati giovedì 31 dicembre. Con l'operazione salgono a 1.400 i…",
+   "u": "https://tg24.sky.it/mondo/video/2026/12/31/ucraina-russia-scambio-prigionieri-1150619",
+   "p": "2026-12-31T15:29:55+00:00",
+   "img": "https://images.agi.it/pictures/agi/agi/2026/12/30/215337078-ce42abc3-d6e8-4b88-ba9b-44168f868272.jpg",
+   "yt": "",
+   "ids": [
+    "9986b2dff8e5",
+    "08051c07cc6c",
+    "debc812c1e25",
+    "cbda1264055f",
+    "ed037799f2be",
+    "579c0341f638",
+    "24552629dee3",
+    "06de5712a453"
+   ],
+   "fonti": [
+    {
+     "f": "Sky TG24",
+     "u": "https://tg24.sky.it/mondo/video/2026/12/31/ucraina-russia-scambio-prigionieri-1150619"
+    },
+    {
+     "f": "AGI",
+     "u": "https://www.agi.it/estero/news/2026-12-30/russi-ucraina-tregua-capodanno-attacchi-40738090/"
+    },
+    {
+     "f": "ANSA",
+     "u": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/30/al-via-lo-scambio-di-prigionieri-mosca-kiev-atterrato-in-bielorussia-volo-con-ucraini_18e214d1-ce15-4757-908f-56f74240a03c.html"
+    }
+   ]
+  },
+  {
+   "id": "8d27a10e8f58",
+   "s": "serio",
+   "c": "Mondo",
+   "f": "Sky TG24",
+   "t": "Kashmir, valanga devastante: almeno 65 morti, molti dispersi",
+   "d": "È salito ad almeno 65 morti il bilancio della devastante valanga che ha travolto un villaggio nella regione del Kashmir, nel nord dell'India. Le operazioni di…",
+   "u": "https://tg24.sky.it/mondo/video/2026/12/31/kashmir-valanga-devastante-almeno-65-morti-molti-dispersi-1150615",
+   "p": "2026-12-31T15:24:10+00:00",
    "img": "",
    "yt": "",
    "ids": [
+    "8d27a10e8f58",
     "57867f3cc62d",
     "d9222559cd05",
     "b44206a100aa",
@@ -58,7 +157,7 @@
    "fonti": [
     {
      "f": "Sky TG24",
-     "u": "https://tg24.sky.it/mondo/video/2026/12/31/kashmir-valanga-villaggio-gurez-1150608"
+     "u": "https://tg24.sky.it/mondo/video/2026/12/31/kashmir-valanga-devastante-almeno-65-morti-molti-dispersi-1150615"
     },
     {
      "f": "Euronews",
@@ -67,6 +166,164 @@
     {
      "f": "ANSA",
      "u": "https://www.ansa.it/sito/notizie/mondo/asia/2026/12/31/india-valanga-su-villaggio-nel-kashmir-60-persone-potrebbero-essere-morte_de176cdb-c05a-4e7a-8b3e-5e9c9d08d330.html"
+    }
+   ]
+  },
+  {
+   "id": "119e086151ae",
+   "s": "serio",
+   "c": "Mondo",
+   "f": "ANSA",
+   "t": "Kiev, tre morti e 11 feriti in violazioni della tregua da parte dei russi",
+   "d": "Le forze armate ucraine riportano di diversi attacchi con droni e artiglieria",
+   "u": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/31/kiev-3-morti-e-11-feriti-in-violazioni-della-tregua-da-parte-dei-russi_d4e0aba8-b397-4c3b-8458-adf5208d585a.html",
+   "p": "2026-12-31T20:30:35+00:00",
+   "img": "",
+   "yt": "",
+   "ids": [
+    "119e086151ae",
+    "dcdb8f9b08ca"
+   ],
+   "fonti": [
+    {
+     "f": "ANSA",
+     "u": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/31/kiev-3-morti-e-11-feriti-in-violazioni-della-tregua-da-parte-dei-russi_d4e0aba8-b397-4c3b-8458-adf5208d585a.html"
+    },
+    {
+     "f": "Euronews",
+     "u": "https://it.euronews.com/video/2026/12/30/zaporizhzhia-raid-russi-tre-morti-feriti-e-blackout-in-citta"
+    }
+   ]
+  },
+  {
+   "id": "412179460b35",
+   "s": "serio",
+   "c": "Mondo",
+   "f": "Euronews",
+   "t": "Hong Kong accoglie il 2027 con il più grande spettacolo di Capodanno di fuochi d'artificio di sempre",
+   "d": "Hong Kong ha salutato il 2027 con oltre 50.000 fuochi d'artificio sopra il Victoria Harbour, in quello che gli organizzatori definiscono il più grande…",
+   "u": "https://it.euronews.com/video/2026/12/31/hong-kong-accoglie-il-2027-con-il-piu-grande-spettacolo-di-capodanno-di-fuochi-dartificio",
+   "p": "2026-12-31T20:00:26+00:00",
+   "img": "",
+   "yt": "",
+   "ids": [
+    "412179460b35",
+    "362b1bc16aac",
+    "2f32db335e95"
+   ],
+   "fonti": [
+    {
+     "f": "Euronews",
+     "u": "https://it.euronews.com/video/2026/12/31/hong-kong-accoglie-il-2027-con-il-piu-grande-spettacolo-di-capodanno-di-fuochi-dartificio"
+    },
+    {
+     "f": "Sky TG24",
+     "u": "https://tg24.sky.it/mondo/video/2026/12/30/hong-kong-droni-capodanno-2027-1150494"
+    }
+   ]
+  },
+  {
+   "id": "d4e1ba5bd81d",
+   "s": "serio",
+   "c": "Mondo",
+   "f": "Sky TG24",
+   "t": "Guerra Ucraina, in vigore tregua. Discorso di Capodanno di Putin: \"Vinceremo noi\". LIVE",
+   "d": "Lo ha affermato il presidente russo, ringraziando i concittadini per il fatto di \"rimanere uniti\". Trump intanto ha sentito lo stesso Putin: nuovi negoziati…",
+   "u": "https://tg24.sky.it/mondo/2026/12/31/guerra-ucraina-russia-ultime-notizie-diretta",
+   "p": "2026-12-31T20:00:00+00:00",
+   "img": "",
+   "yt": "",
+   "ids": [
+    "d4e1ba5bd81d",
+    "94321484aae7",
+    "142efd5f8bc9"
+   ],
+   "fonti": [
+    {
+     "f": "Sky TG24",
+     "u": "https://tg24.sky.it/mondo/2026/12/31/guerra-ucraina-russia-ultime-notizie-diretta"
+    },
+    {
+     "f": "ANSA",
+     "u": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/31/putin-nel-messaggio-di-capodanno-ai-russi-insieme-vinceremo_3688a794-1178-4e50-8bb4-6d66e6337d1e.html"
+    }
+   ]
+  },
+  {
+   "id": "0c54fd2965e1",
+   "s": "serio",
+   "c": "Mondo",
+   "f": "Sky TG24",
+   "t": "Crans-Montana, a un anno dalla strage si dimette il capo dei pompieri David Vocat",
+   "d": "Il comandante dei vigili del fuoco di Crans-Montana e volto simbolo dei soccorsi dopo la tragedia del Constellation di un anno fa, si è dimesso dall’incarico…",
+   "u": "https://tg24.sky.it/mondo/2026/12/31/crans-montana-dimissioni-capo-pompieri",
+   "p": "2026-12-31T19:57:03+00:00",
+   "img": "https://images.agi.it/pictures/agi/agi/2026/12/31/181942920-da2e7f23-2515-4f3c-9caa-9942cd77fe6a.jpg",
+   "yt": "",
+   "ids": [
+    "0c54fd2965e1",
+    "8cb9f7e5338a"
+   ],
+   "fonti": [
+    {
+     "f": "Sky TG24",
+     "u": "https://tg24.sky.it/mondo/2026/12/31/crans-montana-dimissioni-capo-pompieri"
+    },
+    {
+     "f": "AGI",
+     "u": "https://www.agi.it/estero/news/2026-12-31/crans-mntana-memoriale-strage-rabbia-40749742/"
+    }
+   ]
+  },
+  {
+   "id": "2d3b21b1a88a",
+   "s": "serio",
+   "c": "Mondo",
+   "f": "Sky TG24",
+   "t": "L'Avana, soldati e mezzi militari dopo gli attacchi Usa",
+   "d": "Aumenta la presenza militare nelle strade dell'Avana dopo gli attacchi statunitensi del 28 dicembre contro installazioni militari cubane. Soldati armati e…",
+   "u": "https://tg24.sky.it/mondo/video/2026/12/31/l-avana-soldati-mezzi-militari-attacchi-usa-1150653",
+   "p": "2026-12-31T19:34:57+00:00",
+   "img": "",
+   "yt": "",
+   "ids": [
+    "2d3b21b1a88a",
+    "8ced05ff87eb"
+   ],
+   "fonti": [
+    {
+     "f": "Sky TG24",
+     "u": "https://tg24.sky.it/mondo/video/2026/12/31/l-avana-soldati-mezzi-militari-attacchi-usa-1150653"
+    },
+    {
+     "f": "ANSA",
+     "u": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/31/media-veicoli-militari-armati-e-soldati-allavana-dopo-il-raid-usa_e5f379f5-0e79-4646-8768-8e66a09f1df3.html"
+    }
+   ]
+  },
+  {
+   "id": "0164f3b23f1d",
+   "s": "serio",
+   "c": "Mondo",
+   "f": "Sky TG24",
+   "t": "Libano, al via il ritiro di Unifil dopo quasi 50 anni",
+   "d": "Dopo quasi 50 anni, la missione Unifil, la forza di pace dell’Onu incaricata di monitorare il confine tra Israele e Libano e contenere le tensioni, si prepara…",
+   "u": "https://tg24.sky.it/mondo/video/2026/12/31/libano-ritiro-unifil-1150648",
+   "p": "2026-12-31T18:33:40+00:00",
+   "img": "https://images.agi.it/pictures/agi/agi/2026/12/31/152336497-d29574d9-4829-4e9f-929f-ea720749947c.jpg",
+   "yt": "",
+   "ids": [
+    "0164f3b23f1d",
+    "0ce0a763cae6"
+   ],
+   "fonti": [
+    {
+     "f": "Sky TG24",
+     "u": "https://tg24.sky.it/mondo/video/2026/12/31/libano-ritiro-unifil-1150648"
+    },
+    {
+     "f": "AGI",
+     "u": "https://www.agi.it/estero/news/2026-12-31/libano-unifil-onu-40753457/"
     }
    ]
   },
@@ -102,30 +359,106 @@
    ]
   },
   {
-   "id": "d4e1ba5bd81d",
+   "id": "5d2718f001ff",
    "s": "serio",
    "c": "Mondo",
-   "f": "Sky TG24",
-   "t": "Guerra Ucraina, in vigore tregua. Nuovo scambio di 350 prigionieri per parte. LIVE",
-   "d": "Trump sente Putin: nuovi negoziati tra Russia e Ucraina a gennaio negli Emirati, con la mediazione Usa. Scattata ieri sera la tregua di Capodanno tra Kiev e…",
-   "u": "https://tg24.sky.it/mondo/2026/12/31/guerra-ucraina-russia-ultime-notizie-diretta",
-   "p": "2026-12-31T13:11:15+00:00",
+   "f": "Euronews",
+   "t": "Panama, l'ex presidente Ricardo Martinelli condannato a dieci anni",
+   "d": "L'ex presidente, in esilio in Colombia da maggio 2025, è stato condannato per riciclaggio di denaro nell'ambito dello scandalo di corruzione \"Odebrecht\"",
+   "u": "https://it.euronews.com/2026/12/31/panama-lex-presidente-ricardo-martinelli-condannato-a-dieci-anni",
+   "p": "2026-12-31T16:45:45+00:00",
    "img": "",
    "yt": "",
    "ids": [
-    "d4e1ba5bd81d",
-    "debc812c1e25",
-    "579c0341f638",
-    "06de5712a453"
+    "5d2718f001ff",
+    "a7f40d6441c6"
+   ],
+   "fonti": [
+    {
+     "f": "Euronews",
+     "u": "https://it.euronews.com/2026/12/31/panama-lex-presidente-ricardo-martinelli-condannato-a-dieci-anni"
+    },
+    {
+     "f": "ANSA",
+     "u": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/31/panama-lex-presidente-martinelli-condannato-a-10-anni-per-il-caso-odebrecht_5c0f2696-adbc-46d3-95be-4f18479930a6.html"
+    }
+   ]
+  },
+  {
+   "id": "4424f81d60ab",
+   "s": "serio",
+   "c": "Mondo",
+   "f": "Sky TG24",
+   "t": "2027, Australia e Nuova Zelanda salutano il nuovo anno",
+   "d": "Australia e Nuova Zelanda entrano nel 2027 con spettacolari celebrazioni e fuochi d'artificio. Da Auckland a Sydney, migliaia di esplosioni colorate hanno…",
+   "u": "https://tg24.sky.it/mondo/video/2026/12/31/2027-australia-nuova-zelanda-nuovo-anno-1150643",
+   "p": "2026-12-31T16:19:52+00:00",
+   "img": "",
+   "yt": "",
+   "ids": [
+    "4424f81d60ab",
+    "bc57de4a2684"
    ],
    "fonti": [
     {
      "f": "Sky TG24",
-     "u": "https://tg24.sky.it/mondo/2026/12/31/guerra-ucraina-russia-ultime-notizie-diretta"
+     "u": "https://tg24.sky.it/mondo/video/2026/12/31/2027-australia-nuova-zelanda-nuovo-anno-1150643"
+    },
+    {
+     "f": "Euronews",
+     "u": "https://it.euronews.com/video/2026/12/31/nuova-zelanda-entra-nel-2027-fuochi-dartificio-sulla-sky-tower-di-auckland"
+    }
+   ]
+  },
+  {
+   "id": "2400693b28e3",
+   "s": "serio",
+   "c": "Mondo",
+   "f": "Sky TG24",
+   "t": "Strasburgo, fermato dopo aver gridato 'Allah akbar' nella cattedrale",
+   "d": "L'episodio ha reso necessaria l'evacuazione dell'edificio religioso e di diverse vie del centro storico, come constatato da una giornalista dell'Afp",
+   "u": "https://tg24.sky.it/mondo/2026/12/31/strasburgo-allarme-cattedrale",
+   "p": "2026-12-31T15:40:46+00:00",
+   "img": "",
+   "yt": "",
+   "ids": [
+    "2400693b28e3",
+    "07a8859513fa"
+   ],
+   "fonti": [
+    {
+     "f": "Sky TG24",
+     "u": "https://tg24.sky.it/mondo/2026/12/31/strasburgo-allarme-cattedrale"
     },
     {
      "f": "ANSA",
-     "u": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/30/al-via-lo-scambio-di-prigionieri-mosca-kiev-atterrato-in-bielorussia-volo-con-ucraini_18e214d1-ce15-4757-908f-56f74240a03c.html"
+     "u": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/31/uomo-fermato-dopo-aver-gridato-allah-akbar-nella-cattedrale-di-strasburgo_25a2bb38-f218-4385-9273-0e84dea6670a.html"
+    }
+   ]
+  },
+  {
+   "id": "5b71977bc91e",
+   "s": "serio",
+   "c": "Mondo",
+   "f": "Euronews",
+   "t": "Cuba libera l'oppositore Manuel Cuesta Morúa ma lo mantiene ai domiciliari",
+   "d": "L'oppositore cubano resta agli arresti domiciliari dopo aver trascorso 57 ore in una cella di detenzione. Le organizzazioni per i diritti umani hanno…",
+   "u": "https://it.euronews.com/2026/12/31/cuba-libera-loppositore-manuel-cuesta-morua-ma-lo-mantiene-ai-domiciliari",
+   "p": "2026-12-31T14:52:45+00:00",
+   "img": "",
+   "yt": "",
+   "ids": [
+    "5b71977bc91e",
+    "383dc408bd5b"
+   ],
+   "fonti": [
+    {
+     "f": "Euronews",
+     "u": "https://it.euronews.com/2026/12/31/cuba-libera-loppositore-manuel-cuesta-morua-ma-lo-mantiene-ai-domiciliari"
+    },
+    {
+     "f": "ANSA",
+     "u": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/31/liberato-a-cuba-loppositore-manuel-cuesta_e864df6f-4813-4b28-a87f-e1148b4924e6.html"
     }
    ]
   },
@@ -134,50 +467,125 @@
    "s": "serio",
    "c": "Mondo",
    "f": "Sky TG24",
-   "t": "Iran afferma che 13 navi hanno urtato mine vicino a Hormuz nelle ultime due notti. LIVE",
-   "d": "Le imbarcazioni hanno urtato delle mine dopo essere entrate nella zona senza alcun coordinamento con le forze armate iraniane, ha reso noto l'esercito. Trump…",
+   "t": "Fonte Cnn, Iran: \"Se Usa attaccano sarà guerra totale\". Trump: \"Non ho ancora deciso\" LIVE",
+   "d": "L'Iran scatenerà una guerra \"dolorosa\" che si estenderà a tutto il Medio Oriente se gli Stati Uniti lanceranno un nuovo attacco contro il Paese\". Mentre il…",
    "u": "https://tg24.sky.it/mondo/2026/12/31/guerra-iran-usa-trump-news-diretta",
-   "p": "2026-12-31T13:11:15+00:00",
+   "p": "2026-12-31T20:00:00+00:00",
    "img": "",
    "yt": "",
    "ids": [
-    "aa8c0601cbd5",
-    "37dce59a22bf"
+    "aa8c0601cbd5"
    ],
    "fonti": [
     {
      "f": "Sky TG24",
      "u": "https://tg24.sky.it/mondo/2026/12/31/guerra-iran-usa-trump-news-diretta"
-    },
-    {
-     "f": "ANSA",
-     "u": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/31/liran-afferma-che-13-navi-hanno-urtato-mine-vicino-a-hormuz-nelle_b681103d-75d2-4ad5-a9b9-ed8605dea193.html"
     }
    ]
   },
   {
-   "id": "96bc601a1a53",
+   "id": "c09a1a6f9a8c",
    "s": "serio",
    "c": "Mondo",
-   "f": "Sky TG24",
-   "t": "Cuba: \"Al momento nessun negoziato né dialogo con gli Usa\". LIVE",
-   "d": "Il viceministro degli Esteri di Cuba ha dichiarato che L'Avana e Washington non sono attualmente impegnate in negoziati, pur riconoscendo che in passato vi…",
-   "u": "https://tg24.sky.it/mondo/2026/12/31/usa-cuba-trump-news-diretta",
-   "p": "2026-12-31T13:11:15+00:00",
+   "f": "ANSA",
+   "t": "Trump: 'Lavoriamo all'evacuazione degli americani da Cuba'",
+   "d": "Gli 007 Usa non hanno riscontrato la presenza dei missili citati da Trump. Avvistati veicoli militari armati e soldati a L'Avana",
+   "u": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/31/trump-lavoriamo-allevacuazione-degli-americani-da-cuba-_1846689f-4ff6-4796-8c5f-03fd625bd38d.html",
+   "p": "2026-12-31T19:53:04+00:00",
    "img": "",
    "yt": "",
    "ids": [
-    "96bc601a1a53",
-    "3534b897ea4f"
+    "c09a1a6f9a8c",
+    "c0432763a9b7"
+   ],
+   "fonti": [
+    {
+     "f": "ANSA",
+     "u": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/31/trump-lavoriamo-allevacuazione-degli-americani-da-cuba-_1846689f-4ff6-4796-8c5f-03fd625bd38d.html"
+    }
+   ]
+  },
+  {
+   "id": "dbfe3308bbe6",
+   "s": "serio",
+   "c": "Mondo",
+   "f": "Sky TG24",
+   "t": "Ryanair, l'ad O'Leary parte per le vacanze e controlla i bagagli altrui: quattro bloccati",
+   "d": "All’aeroporto di Dublino, prima di partire per Tenerife, il numero uno della compagnia low cost si è cimentato al controllo bagagli poco prima di salire a…",
+   "u": "https://tg24.sky.it/mondo/2026/12/31/ryanair-ad-oleary-vacanze-controllo-bagagli",
+   "p": "2026-12-31T18:34:23+00:00",
+   "img": "",
+   "yt": "",
+   "ids": [
+    "dbfe3308bbe6"
    ],
    "fonti": [
     {
      "f": "Sky TG24",
-     "u": "https://tg24.sky.it/mondo/2026/12/31/usa-cuba-trump-news-diretta"
-    },
+     "u": "https://tg24.sky.it/mondo/2026/12/31/ryanair-ad-oleary-vacanze-controllo-bagagli"
+    }
+   ]
+  },
+  {
+   "id": "901cefbf5ad7",
+   "s": "serio",
+   "c": "Mondo",
+   "f": "Sky TG24",
+   "t": "Papa Leone XIV: \"Investire con slancio sull'educazione\"",
+   "d": "Rilanciare \"l'impegno al servizio dell'educazione dei bambini, dei ragazzi e dei giovani, promuovendo la collaborazione tra le famiglie, le parrocchie, le…",
+   "u": "https://tg24.sky.it/mondo/video/2026/12/31/papa-leone-xiv-vespri-te-deum-1150649",
+   "p": "2026-12-31T18:33:40+00:00",
+   "img": "",
+   "yt": "",
+   "ids": [
+    "901cefbf5ad7"
+   ],
+   "fonti": [
     {
-     "f": "ANSA",
-     "u": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/31/cuba-al-momento-nessun-negoziato-ne-dialogo-con-gli-usa_1846689f-4ff6-4796-8c5f-03fd625bd38d.html"
+     "f": "Sky TG24",
+     "u": "https://tg24.sky.it/mondo/video/2026/12/31/papa-leone-xiv-vespri-te-deum-1150649"
+    }
+   ]
+  },
+  {
+   "id": "b0ce7aaf7d59",
+   "s": "serio",
+   "c": "Mondo",
+   "f": "Euronews",
+   "t": "Roma, la cripta dei Cappuccini trasforma ossa umane in arte sacra",
+   "d": "Realizzata a partire dal 1626, l’arte ossea della cripta dei Cappuccini riflette le credenze francescane su morte e resurrezione, ma umidità e vibrazioni della…",
+   "u": "https://it.euronews.com/video/2026/12/31/roma-la-cripta-dei-cappuccini-trasforma-ossa-umane-in-arte-sacra",
+   "p": "2026-12-31T18:30:59+00:00",
+   "img": "",
+   "yt": "",
+   "ids": [
+    "b0ce7aaf7d59"
+   ],
+   "fonti": [
+    {
+     "f": "Euronews",
+     "u": "https://it.euronews.com/video/2026/12/31/roma-la-cripta-dei-cappuccini-trasforma-ossa-umane-in-arte-sacra"
+    }
+   ]
+  },
+  {
+   "id": "3b84e841f44a",
+   "s": "serio",
+   "c": "Mondo",
+   "f": "Euronews",
+   "t": "Giappone accoglie il 2027 con campane dei templi e antiche tradizioni buddhiste",
+   "d": "A Kyoto i monaci e a Tokyo le folle hanno suonato 108 volte le campane dei templi per il Joya no Kane, cercando purificazione, poi hanno effettuato le visite…",
+   "u": "https://it.euronews.com/video/2026/12/31/giappone-accoglie-il-2027-con-campane-dei-templi-e-antiche-tradizioni-buddhiste",
+   "p": "2026-12-31T18:28:17+00:00",
+   "img": "",
+   "yt": "",
+   "ids": [
+    "3b84e841f44a"
+   ],
+   "fonti": [
+    {
+     "f": "Euronews",
+     "u": "https://it.euronews.com/video/2026/12/31/giappone-accoglie-il-2027-con-campane-dei-templi-e-antiche-tradizioni-buddhiste"
     }
    ]
   },
@@ -186,24 +594,19 @@
    "s": "serio",
    "c": "Mondo",
    "f": "Sky TG24",
-   "t": "Capodanno 2027, in qualche parte del mondo è già l'anno nuovo: i festeggiamenti. FOTO",
-   "d": "La mezzanotte che apre il 2027 è già scattata nelle isole dell'Oceano Pacifico centrale: uno dei primi luoghi a celebrare è Kiritimati (isola di Christmas)…",
+   "t": "Capodanno 2027, da Sydney a Tokyo: i festeggiamenti per l'inizio del nuovo anno. FOTO",
+   "d": "La mezzanotte che apre il 2027 è già scattata nelle isole dell'Oceano Pacifico centrale: uno dei primi luoghi a celebrare è stato Kiritimati (isola di…",
    "u": "https://tg24.sky.it/mondo/2026/12/31/capodanno-2027-festeggiamenti-mondo-foto",
-   "p": "2026-12-31T12:25:00+00:00",
+   "p": "2026-12-31T18:24:00+00:00",
    "img": "",
    "yt": "",
    "ids": [
-    "638dc5a64804",
-    "f0c8632dfb22"
+    "638dc5a64804"
    ],
    "fonti": [
     {
      "f": "Sky TG24",
      "u": "https://tg24.sky.it/mondo/2026/12/31/capodanno-2027-festeggiamenti-mondo-foto"
-    },
-    {
-     "f": "ANSA",
-     "u": "https://www.ansa.it/sito/notizie/mondo/asia/2026/12/31/il-mondo-entra-nel-2027-nellatollo-di-kiritimati-gia-scattata-la-mezzanotte_3e711bbe-d6ed-452d-91a6-2ab9bab62a91.html"
     }
    ]
   },
@@ -261,6 +664,69 @@
    ]
   },
   {
+   "id": "c789664b266e",
+   "s": "serio",
+   "c": "Mondo",
+   "f": "Sky TG24",
+   "t": "Guerra Ucraina, tregua violata: a Kharkiv ucciso un bambino",
+   "d": "Un bambino ucciso a Kharkiv da un drone russo, il padre e il fratello feriti: lo denuncia il sindaco. È il primo giorno della tregua di Capodanno. Mosca accusa…",
+   "u": "https://tg24.sky.it/mondo/video/2026/12/31/guerra-ucraina-tregua-violata-kharkiv-1150647",
+   "p": "2026-12-31T17:40:33+00:00",
+   "img": "",
+   "yt": "",
+   "ids": [
+    "c789664b266e"
+   ],
+   "fonti": [
+    {
+     "f": "Sky TG24",
+     "u": "https://tg24.sky.it/mondo/video/2026/12/31/guerra-ucraina-tregua-violata-kharkiv-1150647"
+    }
+   ]
+  },
+  {
+   "id": "e46762c80434",
+   "s": "serio",
+   "c": "Mondo",
+   "f": "ANSA",
+   "t": "Lula svela i suoi 41 ministri, fuori la paladina ambientale Marina Silva",
+   "d": "Il quarto governo del presidente brasiliano risulta più spostato 'a destra'",
+   "u": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/31/lula-svela-i-suoi-41-ministri-fuori-la-paladina-ambientale-marina-silva_84485fa3-a91c-4c0a-8bef-4c7e5b557a54.html",
+   "p": "2026-12-31T16:49:06+00:00",
+   "img": "",
+   "yt": "",
+   "ids": [
+    "e46762c80434"
+   ],
+   "fonti": [
+    {
+     "f": "ANSA",
+     "u": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/31/lula-svela-i-suoi-41-ministri-fuori-la-paladina-ambientale-marina-silva_84485fa3-a91c-4c0a-8bef-4c7e5b557a54.html"
+    }
+   ]
+  },
+  {
+   "id": "f0c8632dfb22",
+   "s": "serio",
+   "c": "Mondo",
+   "f": "ANSA",
+   "t": "Sydney inaugura il 2027 con uno spettacolo pirotecnico da record a doppia cascata",
+   "d": "Folla accampata da due giorni nonostante il maltempo",
+   "u": "https://www.ansa.it/sito/notizie/mondo/asia/2026/12/31/il-mondo-entra-nel-2027-nellatollo-di-kiritimati-gia-scattata-la-mezzanotte_3e711bbe-d6ed-452d-91a6-2ab9bab62a91.html",
+   "p": "2026-12-31T16:46:41+00:00",
+   "img": "",
+   "yt": "",
+   "ids": [
+    "f0c8632dfb22"
+   ],
+   "fonti": [
+    {
+     "f": "ANSA",
+     "u": "https://www.ansa.it/sito/notizie/mondo/asia/2026/12/31/il-mondo-entra-nel-2027-nellatollo-di-kiritimati-gia-scattata-la-mezzanotte_3e711bbe-d6ed-452d-91a6-2ab9bab62a91.html"
+    }
+   ]
+  },
+  {
    "id": "e7c6ccfef196",
    "s": "serio",
    "c": "Mondo",
@@ -288,6 +754,69 @@
    ]
   },
   {
+   "id": "ad5e4b74e899",
+   "s": "serio",
+   "c": "Mondo",
+   "f": "Sky TG24",
+   "t": "Crans-Montana, sindaco fuori dalla cerimonia: la seguirà in televisione",
+   "d": "Il primo cittadino parteciperà alla proiezione pubblica, a numero chiuso, della diretta streaming della cerimonia, predisposta a partire dalle 10 nel centro…",
+   "u": "https://tg24.sky.it/mondo/2026/12/31/crans-montana-sindaco-cerimonia-commemorazione",
+   "p": "2026-12-31T16:19:21+00:00",
+   "img": "",
+   "yt": "",
+   "ids": [
+    "ad5e4b74e899"
+   ],
+   "fonti": [
+    {
+     "f": "Sky TG24",
+     "u": "https://tg24.sky.it/mondo/2026/12/31/crans-montana-sindaco-cerimonia-commemorazione"
+    }
+   ]
+  },
+  {
+   "id": "1901af7eb731",
+   "s": "serio",
+   "c": "Mondo",
+   "f": "Sky TG24",
+   "t": "Gli auguri per il 2027 dalla base Concordia in Antartide",
+   "d": "Il video di auguri di buon 2027 da parte di ricercatori e tecnici del Programma Nazionale di Ricerche in Antartide (PNRA), finanziato dal MUR e gestito da…",
+   "u": "https://tg24.sky.it/mondo/video/2026/12/31/gli-auguri-per-il-2027-dalla-base-concordia-in-antartide-1150617",
+   "p": "2026-12-31T15:24:10+00:00",
+   "img": "",
+   "yt": "",
+   "ids": [
+    "1901af7eb731"
+   ],
+   "fonti": [
+    {
+     "f": "Sky TG24",
+     "u": "https://tg24.sky.it/mondo/video/2026/12/31/gli-auguri-per-il-2027-dalla-base-concordia-in-antartide-1150617"
+    }
+   ]
+  },
+  {
+   "id": "5e01e4e9e352",
+   "s": "serio",
+   "c": "Mondo",
+   "f": "Sky TG24",
+   "t": "Usa, la Route 66 diventa patrimonio storico nazionale nell'anno del centenario",
+   "d": "Il presidente americano Donald Trump ha firmato una legge che trasforma la celebre strada in un itinerario federale protetto. Lunga 3.900 chilometri da Chicago…",
+   "u": "https://tg24.sky.it/mondo/2026/12/31/route-66-patrimonio-storico-nazionale",
+   "p": "2026-12-31T13:39:24+00:00",
+   "img": "",
+   "yt": "",
+   "ids": [
+    "5e01e4e9e352"
+   ],
+   "fonti": [
+    {
+     "f": "Sky TG24",
+     "u": "https://tg24.sky.it/mondo/2026/12/31/route-66-patrimonio-storico-nazionale"
+    }
+   ]
+  },
+  {
    "id": "c091489be08c",
    "s": "serio",
    "c": "Mondo",
@@ -305,27 +834,6 @@
     {
      "f": "Euronews",
      "u": "https://it.euronews.com/video/2026/12/31/sydney-harbour-grandi-folle-per-i-fuochi-dartificio-di-capodanno"
-    }
-   ]
-  },
-  {
-   "id": "142efd5f8bc9",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "ANSA",
-   "t": "Putin nel messaggio di Capodanno ai russi, 'insieme vinceremo'",
-   "d": "Nell'Estremo Oriente del Paese è scoccata la mezzanotte",
-   "u": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/31/putin-nel-messaggio-di-capodanno-ai-russi-insieme-vinceremo_3688a794-1178-4e50-8bb4-6d66e6337d1e.html",
-   "p": "2026-12-31T12:57:27+00:00",
-   "img": "",
-   "yt": "",
-   "ids": [
-    "142efd5f8bc9"
-   ],
-   "fonti": [
-    {
-     "f": "ANSA",
-     "u": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/31/putin-nel-messaggio-di-capodanno-ai-russi-insieme-vinceremo_3688a794-1178-4e50-8bb4-6d66e6337d1e.html"
     }
    ]
   },
@@ -398,23 +906,23 @@
    ]
   },
   {
-   "id": "8cb9f7e5338a",
+   "id": "3534b897ea4f",
    "s": "serio",
    "c": "Mondo",
-   "f": "AGI",
-   "t": "Crans-Montana, il dolore e la rabbia a un anno dalla strage",
-   "d": "Ancora lacrime, un anno dopo. E ancora rabbia. I sopravvissuti del Constellation si preparano a commemorare il primo anniversario della tragedia di Capodanno a…",
-   "u": "https://www.agi.it/estero/news/2026-12-31/crans-mntana-memoriale-strage-rabbia-40749742/",
-   "p": "2026-12-31T12:10:54+00:00",
-   "img": "https://images.agi.it/pictures/agi/agi/2026/12/31/121029802-2b94ffd0-912c-4b36-b88b-aee4f86d243a.jpg",
+   "f": "ANSA",
+   "t": "Trump parla di 'ottime conversazioni con Cuba' ma L'Avana smentisce: 'Nessun negoziato né dialogo'",
+   "d": "Lo afferma su X il viceministro degli Esteri cubano de Cossío",
+   "u": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/31/cuba-al-momento-nessun-negoziato-ne-dialogo-con-gli-usa_1846689f-4ff6-4796-8c5f-03fd625bd38d.html",
+   "p": "2026-12-31T12:25:52+00:00",
+   "img": "",
    "yt": "",
    "ids": [
-    "8cb9f7e5338a"
+    "3534b897ea4f"
    ],
    "fonti": [
     {
-     "f": "AGI",
-     "u": "https://www.agi.it/estero/news/2026-12-31/crans-mntana-memoriale-strage-rabbia-40749742/"
+     "f": "ANSA",
+     "u": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/31/cuba-al-momento-nessun-negoziato-ne-dialogo-con-gli-usa_1846689f-4ff6-4796-8c5f-03fd625bd38d.html"
     }
    ]
   },
@@ -480,482 +988,57 @@
      "u": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/31/per-la-notte-di-capodanno-93.000-poliziotti-mobilitati-in-tutta-la-francia_735bc6e3-d7ff-4133-a59c-fa249c247aad.html"
     }
    ]
-  },
-  {
-   "id": "85e8fd77a501",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "ANSA",
-   "t": "Araghchi, 'l'Iran è più pronto che mai alla guerra'",
-   "d": "Il ministro degli Esteri ha messo in guardia gli Usa: 'Non ci arrenderemo'",
-   "u": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/31/araghchi-liran-e-piu-pronto-che-mai-alla-guerra_78db977e-a828-4baf-9e96-c48964aae0ad.html",
-   "p": "2026-12-31T10:47:51+00:00",
-   "img": "",
-   "yt": "",
-   "ids": [
-    "85e8fd77a501"
-   ],
-   "fonti": [
-    {
-     "f": "ANSA",
-     "u": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/31/araghchi-liran-e-piu-pronto-che-mai-alla-guerra_78db977e-a828-4baf-9e96-c48964aae0ad.html"
-    }
-   ]
-  },
-  {
-   "id": "b943db8cb788",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "ANSA",
-   "t": "Media, Eisenkot convoca gabinetto sicurezza dopo incontro Alon e Vance su Iran",
-   "d": "'Su tensioni regionali e su temi dei colloqui'",
-   "u": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/31/media-eisenkot-convoca-gabinetto-sicurezza-dopo-incontro-alon-e-vance-su-iran_d7bddec8-8505-4d57-b6ba-0e38a5e11b09.html",
-   "p": "2026-12-31T10:47:05+00:00",
-   "img": "",
-   "yt": "",
-   "ids": [
-    "b943db8cb788",
-    "9adcdfe3e79c"
-   ],
-   "fonti": [
-    {
-     "f": "ANSA",
-     "u": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/31/media-eisenkot-convoca-gabinetto-sicurezza-dopo-incontro-alon-e-vance-su-iran_d7bddec8-8505-4d57-b6ba-0e38a5e11b09.html"
-    }
-   ]
-  },
-  {
-   "id": "5993c070207e",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "ANSA",
-   "t": "Trump impone dazi del 15% sul rame a partire dal 1° gennaio",
-   "d": "La misura, che raddoppierà al 30% entro il 2028, vuole tutelare l'industria nazionale Usa",
-   "u": "https://www.ansa.it/sito/notizie/mondo/2026/12/31/trump-impone-dazi-del-15-sul-rame-a-partire-dal-1-gennaio_e51a9230-60a9-4f8b-8de6-f41233ae1b63.html",
-   "p": "2026-12-31T10:35:22+00:00",
-   "img": "",
-   "yt": "",
-   "ids": [
-    "5993c070207e"
-   ],
-   "fonti": [
-    {
-     "f": "ANSA",
-     "u": "https://www.ansa.it/sito/notizie/mondo/2026/12/31/trump-impone-dazi-del-15-sul-rame-a-partire-dal-1-gennaio_e51a9230-60a9-4f8b-8de6-f41233ae1b63.html"
-    }
-   ]
-  },
-  {
-   "id": "046e18d82548",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "ANSA",
-   "t": "Media, Israele testa con successo la versione potenziata di Iron Dome",
-   "d": "",
-   "u": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/31/media-israele-testa-con-successo-la-versione-potenziata-di-iron-dome_3c097e57-bdcf-4d35-ae26-35434bdc5972.html",
-   "p": "2026-12-31T10:21:31+00:00",
-   "img": "",
-   "yt": "",
-   "ids": [
-    "046e18d82548"
-   ],
-   "fonti": [
-    {
-     "f": "ANSA",
-     "u": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/31/media-israele-testa-con-successo-la-versione-potenziata-di-iron-dome_3c097e57-bdcf-4d35-ae26-35434bdc5972.html"
-    }
-   ]
-  },
-  {
-   "id": "9eb67a01f385",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "Sky TG24",
-   "t": "Russia, crollo in una grotta in Siberia: 11 turisti intrappolati, nessun ferito",
-   "d": "Il cedimento si è verificato all'ingresso della grotta Podarok, nella regione siberiana di Krasnoyarsk. I turisti facevano parte di un gruppo di 15 persone che…",
-   "u": "https://tg24.sky.it/mondo/2026/12/31/russia-crollo-grotta-siberia-turisti-intrappolati",
-   "p": "2026-12-31T10:13:42+00:00",
-   "img": "",
-   "yt": "",
-   "ids": [
-    "9eb67a01f385"
-   ],
-   "fonti": [
-    {
-     "f": "Sky TG24",
-     "u": "https://tg24.sky.it/mondo/2026/12/31/russia-crollo-grotta-siberia-turisti-intrappolati"
-    }
-   ]
-  },
-  {
-   "id": "016ac7a18f5b",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "Euronews",
-   "t": "L'ambasciata degli Stati Uniti a L'Avana invita i propri cittadini a lasciare Cuba",
-   "d": "L'ambasciata ha raccomandato di rimanere al riparo e a considerare di lasciare l'isola. Media Usa rivelano che, secondo la Cia, i droni cubani non potevano…",
-   "u": "https://it.euronews.com/2026/12/31/lambasciata-degli-stati-uniti-a-lavana-invita-i-propri-cittadini-a-lasciare-cuba",
-   "p": "2026-12-31T10:05:50+00:00",
-   "img": "",
-   "yt": "",
-   "ids": [
-    "016ac7a18f5b"
-   ],
-   "fonti": [
-    {
-     "f": "Euronews",
-     "u": "https://it.euronews.com/2026/12/31/lambasciata-degli-stati-uniti-a-lavana-invita-i-propri-cittadini-a-lasciare-cuba"
-    }
-   ]
-  },
-  {
-   "id": "62ad3ca9fe95",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "Sky TG24",
-   "t": "Francia, attacco hacker al sito delle patenti: portale sospeso",
-   "d": "Il ministro dell'Interno Laurent Nunez ha assicurato che non sono stati sottratti dati. Il servizio resterà offline per consentire le verifiche necessarie",
-   "u": "https://tg24.sky.it/mondo/2026/12/31/francia-cyberattacco-patenti",
-   "p": "2026-12-31T09:56:00+00:00",
-   "img": "",
-   "yt": "",
-   "ids": [
-    "62ad3ca9fe95",
-    "17a0b5ae58e7"
-   ],
-   "fonti": [
-    {
-     "f": "Sky TG24",
-     "u": "https://tg24.sky.it/mondo/2026/12/31/francia-cyberattacco-patenti"
-    }
-   ]
-  },
-  {
-   "id": "e2771ef393d2",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "Sky TG24",
-   "t": "Usa, protesta a Mar-a-Lago contro gli attacchi a Cuba",
-   "d": "Manifestanti contro la guerra si sono radunati mercoledì 30 dicembre al George Petty Park di West Palm Beach, in Florida, sull'altra sponda del canale rispetto…",
-   "u": "https://tg24.sky.it/mondo/video/2026/12/31/usa-protesta-mar-a-lago-attacchi-cuba-1150582",
-   "p": "2026-12-31T09:32:01+00:00",
-   "img": "",
-   "yt": "",
-   "ids": [
-    "e2771ef393d2",
-    "433590391346"
-   ],
-   "fonti": [
-    {
-     "f": "Sky TG24",
-     "u": "https://tg24.sky.it/mondo/video/2026/12/31/usa-protesta-mar-a-lago-attacchi-cuba-1150582"
-    }
-   ]
-  },
-  {
-   "id": "8d1ce48b246f",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "Sky TG24",
-   "t": "Presidenza Ue alla Lituania dal 1° gennaio 2027, si chiude il semestre dell’Irlanda",
-   "d": "Bilancio, Ucraina, competitività, allargamento. Sono diversi i dossier sul tavolo nel passaggio di consegne da Dublino a Vilnius che fino al 30 giugno 2027…",
-   "u": "https://tg24.sky.it/mondo/2026/12/31/irlanda-lituania-presidenza-ue",
-   "p": "2026-12-31T06:30:00+00:00",
-   "img": "",
-   "yt": "",
-   "ids": [
-    "8d1ce48b246f"
-   ],
-   "fonti": [
-    {
-     "f": "Sky TG24",
-     "u": "https://tg24.sky.it/mondo/2026/12/31/irlanda-lituania-presidenza-ue"
-    }
-   ]
-  },
-  {
-   "id": "1afedb35c2ed",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "AGI",
-   "t": "Per la Cia i droni di Cuba non potevano raggiungere gli Stati Uniti",
-   "d": "I droni fabbricati a Cuba non erano in grado di raggiungere il territorio continentale degli Stati Uniti. È quanto avrebbe stabilito la Cia in una valutazione…",
-   "u": "https://www.agi.it/estero/news/2026-12-31/cuba-cia-droni-minaccia-usa-trump-40745070/",
-   "p": "2026-12-31T06:28:26+00:00",
-   "img": "https://images.agi.it/pictures/agi/agi/2026/12/31/062012248-3213ebc4-398d-4d62-b180-b1f0f6dda875.jpg",
-   "yt": "",
-   "ids": [
-    "1afedb35c2ed"
-   ],
-   "fonti": [
-    {
-     "f": "AGI",
-     "u": "https://www.agi.it/estero/news/2026-12-31/cuba-cia-droni-minaccia-usa-trump-40745070/"
-    }
-   ]
-  },
-  {
-   "id": "9f014879d668",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "Euronews",
-   "t": "Mongolia, un bambino di 11 anni è il nuovo massimo leader buddhista",
-   "d": "Un bambino di 11 anni è stato intronizzato a Ulaanbaatar come massimo leader buddhista della Mongolia, il Bogd, in un contesto di delicate tensioni con la Cina.",
-   "u": "https://it.euronews.com/video/2026/12/31/mongolia-un-bambino-di-11-anni-e-il-nuovo-massimo-leader-buddhista",
-   "p": "2026-12-31T06:16:29+00:00",
-   "img": "",
-   "yt": "",
-   "ids": [
-    "9f014879d668"
-   ],
-   "fonti": [
-    {
-     "f": "Euronews",
-     "u": "https://it.euronews.com/video/2026/12/31/mongolia-un-bambino-di-11-anni-e-il-nuovo-massimo-leader-buddhista"
-    }
-   ]
-  },
-  {
-   "id": "cbda1264055f",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "Sky TG24",
-   "t": "Guerra Ucraina, scattata tregua di Capodanno tra Mosca e Kiev",
-   "d": "Si tratta della seconda delle tre finestre temporanee di cessate il fuoco mediate dagli Stati Uniti in occasione delle festività natalizie. La prima tregua…",
-   "u": "https://tg24.sky.it/mondo/2026/12/30/guerra-ucraina-russia-ultime-notizie-diretta",
-   "p": "2026-12-30T23:58:00+00:00",
-   "img": "",
-   "yt": "",
-   "ids": [
-    "cbda1264055f",
-    "ed037799f2be",
-    "24552629dee3",
-    "72b290ed6cda"
-   ],
-   "fonti": [
-    {
-     "f": "Sky TG24",
-     "u": "https://tg24.sky.it/mondo/2026/12/30/guerra-ucraina-russia-ultime-notizie-diretta"
-    },
-    {
-     "f": "ANSA",
-     "u": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/30/raid-russi-nella-notte-su-kiev-un-morto-e-quattro-feriti_60f0fe30-2dcc-48e4-8dd9-f26a82b03bf1.html"
-    }
-   ]
-  },
-  {
-   "id": "629745313f30",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "Sky TG24",
-   "t": "Usa Cuba, Diaz-Canel sfida Trump: \"Non ci piegheremo all'impero\"",
-   "d": "Il presidente cubano ha giurato che il suo Paese non si \"inginocchierà\" mai davanti all'\"impero\" statunitense. E lo ha fatto mentre Washington preme perché…",
-   "u": "https://tg24.sky.it/mondo/2026/12/30/cuba-attacco-usa-news-diretta",
-   "p": "2026-12-30T23:58:00+00:00",
-   "img": "https://images.agi.it/pictures/agi/agi/2026/12/30/201232565-f19ff5e6-3a21-4f54-b7f4-8642517cf683.jpg",
-   "yt": "",
-   "ids": [
-    "629745313f30",
-    "9a3697ba985b"
-   ],
-   "fonti": [
-    {
-     "f": "Sky TG24",
-     "u": "https://tg24.sky.it/mondo/2026/12/30/cuba-attacco-usa-news-diretta"
-    },
-    {
-     "f": "AGI",
-     "u": "https://www.agi.it/estero/news/2026-12-30/cuba-diaz-canel-trump-40737731/"
-    }
-   ]
-  },
-  {
-   "id": "a5bfb79e7a0a",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "Euronews",
-   "t": "Otto pirati dirottano peschereccio al largo della Somalia, torna l'allarme nel Corno d'Africa",
-   "d": "Il dirottamento avvenuto al largo della regione del Puntland arriva mentre si registrano segnali di nuova pirateria al largo del Corno d’Africa, con le…",
-   "u": "https://it.euronews.com/2026/12/31/otto-pirati-dirottano-peschereccio-al-largo-della-somalia-torna-lallarme-nel-corno-dafrica",
-   "p": "2026-12-31T05:27:08+00:00",
-   "img": "",
-   "yt": "",
-   "ids": [
-    "a5bfb79e7a0a"
-   ],
-   "fonti": [
-    {
-     "f": "Euronews",
-     "u": "https://it.euronews.com/2026/12/31/otto-pirati-dirottano-peschereccio-al-largo-della-somalia-torna-lallarme-nel-corno-dafrica"
-    }
-   ]
-  },
-  {
-   "id": "4ca625862595",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "Euronews",
-   "t": "Sostenitori di Hezbollah bloccano le strade a Beirut con pneumatici in fiamme",
-   "d": "I sostenitori di Hezbollah bloccano le strade a Beirut e danno fuoco a pneumatici per protestare contro i piani del governo di disarmare il gruppo e perseguire…",
-   "u": "https://it.euronews.com/video/2026/12/31/sostenitori-di-hezbollah-bloccano-le-strade-a-beirut-con-pneumatici-in-fiamme",
-   "p": "2026-12-31T05:15:42+00:00",
-   "img": "",
-   "yt": "",
-   "ids": [
-    "4ca625862595"
-   ],
-   "fonti": [
-    {
-     "f": "Euronews",
-     "u": "https://it.euronews.com/video/2026/12/31/sostenitori-di-hezbollah-bloccano-le-strade-a-beirut-con-pneumatici-in-fiamme"
-    }
-   ]
-  },
-  {
-   "id": "92848984429f",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "Euronews",
-   "t": "Crollo palazzo a Leverkusen: otto morti, soccorritori sgomberano le macerie",
-   "d": "I soccorritori rimuovono le macerie da un palazzo residenziale crollato, dove otto persone sono state uccise a Leverkusen, in Germania, il 30 dicembre 2026.",
-   "u": "https://it.euronews.com/video/2026/12/31/crollo-palazzo-a-leverkusen-otto-morti-soccorritori-sgomberano-le-macerie",
-   "p": "2026-12-30T23:14:59+00:00",
-   "img": "",
-   "yt": "",
-   "ids": [
-    "92848984429f",
-    "02be819bb8a0",
-    "dd29eb9f0363"
-   ],
-   "fonti": [
-    {
-     "f": "Euronews",
-     "u": "https://it.euronews.com/video/2026/12/31/crollo-palazzo-a-leverkusen-otto-morti-soccorritori-sgomberano-le-macerie"
-    },
-    {
-     "f": "Sky TG24",
-     "u": "https://tg24.sky.it/mondo/video/2026/12/30/crollo-leverkusen-bilancio-vittime-indagini-1150460"
-    }
-   ]
-  },
-  {
-   "id": "3c4c610df0e8",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "AGI",
-   "t": "Trump sente Putin: \"Vuole la pace in Ucraina\". Concordati nuovi colloqui a gennaio",
-   "d": "Vladimir Putin e Donald Trump hanno avuto oggi l'ottavo colloquio telefonico dall'inizio del 2026. La telefonata è servita a discutere della situazione in…",
-   "u": "https://www.agi.it/estero/news/2026-12-30/ucraina-attacchi-russia-40728252/",
-   "p": "2026-12-30T22:02:53+00:00",
-   "img": "https://images.agi.it/pictures/agi/agi/2026/12/30/220927969-ba69867f-ce77-43e3-97fc-19d8b285a967.jpg",
-   "yt": "",
-   "ids": [
-    "3c4c610df0e8",
-    "478492e732fb"
-   ],
-   "fonti": [
-    {
-     "f": "AGI",
-     "u": "https://www.agi.it/estero/news/2026-12-30/ucraina-attacchi-russia-40728252/"
-    },
-    {
-     "f": "ANSA",
-     "u": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/30/cremlino-putin-e-trump-hanno-concordato-nuovi-negoziati-negli-emirati-in-gennaio_4ac0a6af-15d1-452c-b7fc-115dacc06772.html"
-    }
-   ]
-  },
-  {
-   "id": "40f30526530d",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "AGI",
-   "t": "Anno di declino per Trump, ma lui non si arrende",
-   "d": "AGI - Donald Trump aveva cominciato il 2026 convinto di poter ridisegnare il mondo a propria immagine. Lo chiude dopo aver scoperto che il potere americano ha…",
-   "u": "https://www.agi.it/estero/news/2026-12-31/addio-2026-declino-trump-40735998/",
-   "p": "2026-12-31T03:26:00+00:00",
-   "img": "https://images.agi.it/pictures/agi/agi/2026/12/30/153844344-388552b2-5caa-44a7-b311-73af0a95a34b.jpg",
-   "yt": "",
-   "ids": [
-    "40f30526530d"
-   ],
-   "fonti": [
-    {
-     "f": "AGI",
-     "u": "https://www.agi.it/estero/news/2026-12-31/addio-2026-declino-trump-40735998/"
-    }
-   ]
-  },
-  {
-   "id": "a7f40d6441c6",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "ANSA",
-   "t": "Panama, l'ex presidente Martinelli condannato a 10 anni per il caso Odebrecht",
-   "d": "Verdetto di primo grado per riciclaggio, colpevoli undici persone e undici assolte",
-   "u": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/31/panama-lex-presidente-martinelli-condannato-a-10-anni-per-il-caso-odebrecht_5c0f2696-adbc-46d3-95be-4f18479930a6.html",
-   "p": "2026-12-31T01:28:49+00:00",
-   "img": "",
-   "yt": "",
-   "ids": [
-    "a7f40d6441c6"
-   ],
-   "fonti": [
-    {
-     "f": "ANSA",
-     "u": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/31/panama-lex-presidente-martinelli-condannato-a-10-anni-per-il-caso-odebrecht_5c0f2696-adbc-46d3-95be-4f18479930a6.html"
-    }
-   ]
-  },
-  {
-   "id": "844b50a078ad",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "ANSA",
-   "t": "Raid Usa a Cuba, per Sheinbaum 'pochissimi Paesi hanno sostenuto l'attacco'",
-   "d": "La presidente messicana boccia l'offensiva di Trump e cita l'appello del Papa",
-   "u": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/31/raid-usa-a-cuba-per-sheinbaum-pochissimi-paesi-hanno-sostenuto-lattacco_cb15272b-c417-404a-888e-0edc44545221.html",
-   "p": "2026-12-31T01:00:56+00:00",
-   "img": "",
-   "yt": "",
-   "ids": [
-    "844b50a078ad"
-   ],
-   "fonti": [
-    {
-     "f": "ANSA",
-     "u": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/31/raid-usa-a-cuba-per-sheinbaum-pochissimi-paesi-hanno-sostenuto-lattacco_cb15272b-c417-404a-888e-0edc44545221.html"
-    }
-   ]
-  },
-  {
-   "id": "67f4c719cd97",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "Sky TG24",
-   "t": "Timeline, Cuba, appelli e minacce",
-   "d": "Trump avverte Cuba: \"Rubio tratta con L'Avana, ma tutte le opzioni restano sul tavolo\". Sulla crisi arrivano l'appello di Papa Leone per il bene del popolo…",
-   "u": "https://tg24.sky.it/mondo/video/2026/12/30/timeline-cuba-appelli-minacce-1150493",
-   "p": "2026-12-30T18:02:06+00:00",
-   "img": "https://images.agi.it/pictures/agi/agi/2026/12/30/102336744-bb24c48d-9110-4a15-921e-93c3022020cb.jpg",
-   "yt": "",
-   "ids": [
-    "67f4c719cd97",
-    "cd227096342f",
-    "264e7ed0d712"
-   ],
-   "fonti": [
-    {
-     "f": "Sky TG24",
-     "u": "https://tg24.sky.it/mondo/video/2026/12/30/timeline-cuba-appelli-minacce-1150493"
-    },
-    {
-     "f": "AGI",
-     "u": "https://www.agi.it/estero/news/2026-12-30/cuba-papa-leone-usa-40731271/"
-    }
-   ]
   }
  ],
  "faceto": [
+  {
+   "id": "2007ba05d4bc",
+   "s": "faceto",
+   "c": "Comici italiani",
+   "f": "Comedy Central Italia",
+   "t": "Sembra Kenny - South Park - Comedy Central",
+   "d": "",
+   "u": "https://www.youtube.com/shorts/XOB1vnAh09g",
+   "p": "2026-12-31T19:00:52+00:00",
+   "img": "https://i.ytimg.com/vi/XOB1vnAh09g/hqdefault.jpg",
+   "yt": "XOB1vnAh09g"
+  },
+  {
+   "id": "79e10c208c1b",
+   "s": "faceto",
+   "c": "Comici dal mondo",
+   "f": "Comedy Central Stand-Up",
+   "t": "Everyone, be shot-conscious tonight. #usamasiddiquee #standup #nye",
+   "d": "",
+   "u": "https://www.youtube.com/shorts/NQhKiv3rL2k",
+   "p": "2026-12-31T17:00:39+00:00",
+   "img": "https://i.ytimg.com/vi/NQhKiv3rL2k/hqdefault.jpg",
+   "yt": "NQhKiv3rL2k"
+  },
+  {
+   "id": "71591c0a4665",
+   "s": "faceto",
+   "c": "Gossip e TV",
+   "f": "Biccy",
+   "t": "Previsioni per il 2027, le 1500 profezie della sensitiva Nikki: tra matrimoni e divorzi vip e cambiamenti politici",
+   "d": "Ormai è una tradizione di Biccy, ogni 31 dicembre salutiamo l’anno con le strampalate profezie della sensitiva Nikki (qui trovate quelle sul 2026). La veggente…",
+   "u": "https://www.biccy.it/previsioni-per-il-2027-le-1500-profezie-della-sensitiva-nikki-tra-matrimoni-e-divorzi-vip-e-cambiamenti-politici/",
+   "p": "2026-12-31T15:37:33+00:00",
+   "img": "",
+   "yt": ""
+  },
+  {
+   "id": "442013a4d60b",
+   "s": "faceto",
+   "c": "Gossip e TV",
+   "f": "Davide Maggio",
+   "t": "Serie TV in uscita a gennaio 2027",
+   "d": "Da Stephen Amell sulle spiagge di Baywatch a Charlie Hunnam nei bassifondi di Criminal: gennaio 2027 porta su Prime Video … The post Serie TV in uscita a…",
+   "u": "https://www.davidemaggio.it/serie-tv/serie-tv-in-uscita-a-gennaio-2027",
+   "p": "2026-12-31T13:13:33+00:00",
+   "img": "",
+   "yt": ""
+  },
   {
    "id": "a04b0be1467e",
    "s": "faceto",
@@ -1485,18 +1568,6 @@
    "yt": "xoACJT3YDbc"
   },
   {
-   "id": "c63c59fa1ad6",
-   "s": "faceto",
-   "c": "Gossip e TV",
-   "f": "Davide Maggio",
-   "t": "Don Matteo scarica Raoul Bova",
-   "d": "Raoul Bova fuori da Don Matteo 16: il clamoroso annuncio arriva direttamente da parte dell'attore romano. Ecco le sue amare parole The post Don Matteo scarica…",
-   "u": "https://www.davidemaggio.it/don-matteo/don-matteo-scarica-raoul-bova",
-   "p": "2026-12-28T20:02:53+00:00",
-   "img": "",
-   "yt": ""
-  },
-  {
    "id": "15718dbffdfd",
    "s": "faceto",
    "c": "Comici italiani",
@@ -1509,18 +1580,6 @@
    "yt": "2D_kurcMYNs"
   },
   {
-   "id": "0999d1e033f9",
-   "s": "faceto",
-   "c": "Gossip e TV",
-   "f": "Davide Maggio",
-   "t": "Classifica FIMI dal 18 al 24 dicembre 2026, gli Wham! con “Last Christmas” superano Mariah Carey",
-   "d": "Gli aggiornamenti della Classifica FIMI relativa alle vendite e agli ascolti streaming dal 18 al 24 dicembre 2026 The post Classifica FIMI dal 18 al 24…",
-   "u": "https://www.davidemaggio.it/musica/classifica-fimi-dal-18-al-24-dicembre-2026-gli-wham-con-last-christmas-superano-mariah-carey",
-   "p": "2026-12-28T17:20:08+00:00",
-   "img": "",
-   "yt": ""
-  },
-  {
    "id": "7fd9a32ab27c",
    "s": "faceto",
    "c": "Comici dal mondo",
@@ -1531,66 +1590,6 @@
    "p": "2026-12-28T17:00:36+00:00",
    "img": "https://i.ytimg.com/vi/0K3rmq4Y3z0/hqdefault.jpg",
    "yt": "0K3rmq4Y3z0"
-  },
-  {
-   "id": "35d4df03815a",
-   "s": "faceto",
-   "c": "Gossip e TV",
-   "f": "Biccy",
-   "t": "Sophie Codegoni corteggiata da Jacob Elordi: “Siamo usciti insieme”",
-   "d": "Nell’agosto del 2025 Sophie Codegoni ha condiviso sui social il video girato al Festival del Cinema di Venezia in cui ha incrociato per qualche secondo Jacob…",
-   "u": "https://www.biccy.it/sophie-codegoni-corteggiata-da-jacob-elordi/",
-   "p": "2026-12-28T16:25:14+00:00",
-   "img": "",
-   "yt": ""
-  },
-  {
-   "id": "ddb7ffc1ced5",
-   "s": "faceto",
-   "c": "Gossip e TV",
-   "f": "Davide Maggio",
-   "t": "Oroscopo della settimana dal 28 dicembre 2026 al 3 gennaio 2027",
-   "d": "Le previsioni astrologiche della settimana dal 28 dicembre 2026 al 3 gennaio 2027 The post Oroscopo della settimana dal 28 dicembre 2026 al 3 gennaio 2027…",
-   "u": "https://www.davidemaggio.it/oroscopo/oroscopo-della-settimana-dal-28-dicembre-2026-al-3-gennaio-2027",
-   "p": "2026-12-28T16:01:08+00:00",
-   "img": "",
-   "yt": ""
-  },
-  {
-   "id": "1d75c17f954e",
-   "s": "faceto",
-   "c": "Gossip e TV",
-   "f": "Biccy",
-   "t": "Lina Galore parla di Drag Race Italia 4 e confessa: “Farei All Winners”",
-   "d": "Le speranze dei fan di Drag Race Italia di vedere una quarta stagione si stanno piano piano affievolendo e chi continua a chiederla a gran voce, purtroppo…",
-   "u": "https://www.biccy.it/lina-galore-drag-race-italia-4/",
-   "p": "2026-12-28T15:45:53+00:00",
-   "img": "",
-   "yt": ""
-  },
-  {
-   "id": "3e05be20c3bc",
-   "s": "faceto",
-   "c": "Gossip e TV",
-   "f": "Davide Maggio",
-   "t": "Tutto per la mia Famiglia traina le ultime puntate di Ok Il Prezzo è Giusto",
-   "d": "Nuovo cambiamento per Tutto per la mia Famiglia: da lunedì 28 dicembre 2026 la soap si sposta alle 17 per trainare Ok, Il Prezzo è Giusto! The post Tutto per…",
-   "u": "https://www.davidemaggio.it/tutto-per-la-mia-famiglia/tutto-per-la-mia-famiglia-traina-le-ultime-puntate-di-ok-il-prezzo-e-giusto",
-   "p": "2026-12-28T15:36:58+00:00",
-   "img": "",
-   "yt": ""
-  },
-  {
-   "id": "684f6e230cea",
-   "s": "faceto",
-   "c": "Gossip e TV",
-   "f": "Biccy",
-   "t": "J.K. Rowling spiega la sua posizione sulle persone trans: “Non le odio, ma i diritti delle donne non si calpestano”",
-   "d": "In questi giorni, con l’uscita della serie di Harry Potter su HBO Max, si è tornati a discutere di quanto sia giusto, per le persone della comunità LGBT+…",
-   "u": "https://www.biccy.it/j-k-rowling-persone-trans-donne/",
-   "p": "2026-12-28T14:51:11+00:00",
-   "img": "",
-   "yt": ""
   },
   {
    "id": "e4f36e47a979",
@@ -1915,6 +1914,42 @@
    "p": "2026-12-22T12:00:38+00:00",
    "img": "https://i.ytimg.com/vi/nL5vppub1lI/hqdefault.jpg",
    "yt": "nL5vppub1lI"
+  },
+  {
+   "id": "38fa59281fe7",
+   "s": "faceto",
+   "c": "Comici italiani",
+   "f": "Comedy Central Italia",
+   "t": "La vertià del cenone di Natale - Fill Pill Mario Raz Gabriele Rota Antonio Ricatti - Stand-Up Comedy",
+   "d": "",
+   "u": "https://www.youtube.com/watch?v=wfVCk6Jv8Z8",
+   "p": "2026-12-21T17:00:53+00:00",
+   "img": "https://i.ytimg.com/vi/wfVCk6Jv8Z8/hqdefault.jpg",
+   "yt": "wfVCk6Jv8Z8"
+  },
+  {
+   "id": "e7716191b290",
+   "s": "faceto",
+   "c": "Comici dal mondo",
+   "f": "Comedy Central Stand-Up",
+   "t": "Joel Kim Booster got the ultimate Christmas present in '94. #standup #joelkimbooster",
+   "d": "",
+   "u": "https://www.youtube.com/shorts/WZBZunKLioQ",
+   "p": "2026-12-21T17:00:52+00:00",
+   "img": "https://i.ytimg.com/vi/WZBZunKLioQ/hqdefault.jpg",
+   "yt": "WZBZunKLioQ"
+  },
+  {
+   "id": "77f825a139e7",
+   "s": "faceto",
+   "c": "Comici italiani",
+   "f": "Comedy Central Italia",
+   "t": "Fuori da casa nostra - Drawn Together - Comedy Central",
+   "d": "",
+   "u": "https://www.youtube.com/shorts/5ibbwXCMYqo",
+   "p": "2026-12-20T17:00:45+00:00",
+   "img": "https://i.ytimg.com/vi/5ibbwXCMYqo/hqdefault.jpg",
+   "yt": "5ibbwXCMYqo"
   }
  ],
  "tech": [
@@ -1929,7 +1964,7 @@
    "p": "2026-12-24T22:29:12+00:00",
    "img": "",
    "yt": "",
-   "n": 13893,
+   "n": 14179,
    "lang": "Rust",
    "fonti": [
     {
@@ -1950,7 +1985,7 @@
    "p": "2026-12-24T12:09:19+00:00",
    "img": "",
    "yt": "",
-   "n": 8414,
+   "n": 8467,
    "lang": "Go",
    "fonti": [
     {
@@ -1971,7 +2006,7 @@
    "p": "2026-12-25T22:13:37+00:00",
    "img": "",
    "yt": "",
-   "n": 8109,
+   "n": 8394,
    "lang": "C",
    "fonti": [
     {
@@ -1992,7 +2027,7 @@
    "p": "2026-12-25T22:36:33+00:00",
    "img": "",
    "yt": "",
-   "n": 5734,
+   "n": 5859,
    "lang": "JavaScript",
    "fonti": [
     {
@@ -2013,7 +2048,7 @@
    "p": "2026-12-28T04:20:34+00:00",
    "img": "",
    "yt": "",
-   "n": 4125,
+   "n": 4316,
    "lang": "Rust",
    "fonti": [
     {
@@ -2034,7 +2069,7 @@
    "p": "2026-12-26T01:02:34+00:00",
    "img": "",
    "yt": "",
-   "n": 3904,
+   "n": 4222,
    "lang": "C++",
    "fonti": [
     {
@@ -2055,7 +2090,7 @@
    "p": "2026-12-30T17:21:59+00:00",
    "img": "",
    "yt": "",
-   "n": 3331,
+   "n": 3695,
    "lang": "Python",
    "fonti": [
     {
@@ -2076,7 +2111,7 @@
    "p": "2026-12-28T08:05:24+00:00",
    "img": "",
    "yt": "",
-   "n": 3085,
+   "n": 3225,
    "lang": "Kotlin",
    "fonti": [
     {
@@ -2097,7 +2132,7 @@
    "p": "2026-12-29T06:10:22+00:00",
    "img": "",
    "yt": "",
-   "n": 2772,
+   "n": 2920,
    "lang": "Lean",
    "fonti": [
     {
@@ -2118,7 +2153,7 @@
    "p": "2026-12-25T16:00:50+00:00",
    "img": "",
    "yt": "",
-   "n": 2220,
+   "n": 2256,
    "lang": "C++",
    "fonti": [
     {
@@ -2139,7 +2174,7 @@
    "p": "2026-12-29T09:47:29+00:00",
    "img": "",
    "yt": "",
-   "n": 2145,
+   "n": 2157,
    "lang": "TypeScript",
    "fonti": [
     {
@@ -2181,7 +2216,7 @@
    "p": "2026-12-25T02:53:11+00:00",
    "img": "",
    "yt": "",
-   "n": 1798,
+   "n": 1827,
    "lang": "Swift",
    "fonti": [
     {
@@ -2227,7 +2262,7 @@
    "p": "2026-12-24T15:28:49+00:00",
    "img": "",
    "yt": "",
-   "n": 1442,
+   "n": 1488,
    "lang": "JavaScript",
    "fonti": [
     {
@@ -2248,7 +2283,7 @@
    "p": "2026-12-25T15:26:17+00:00",
    "img": "",
    "yt": "",
-   "n": 1382,
+   "n": 1432,
    "lang": "Rust",
    "fonti": [
     {
@@ -2269,7 +2304,7 @@
    "p": "2026-12-26T03:51:49+00:00",
    "img": "",
    "yt": "",
-   "n": 1320,
+   "n": 1353,
    "lang": "TypeScript",
    "fonti": [
     {
@@ -2315,54 +2350,12 @@
    "p": "2026-12-24T01:17:11+00:00",
    "img": "",
    "yt": "",
-   "n": 1282,
+   "n": 1285,
    "lang": "Python",
    "fonti": [
     {
      "f": "GitHub",
      "u": "https://github.com/adaptyteam/paywall-expert",
-     "l": "Apri su GitHub"
-    }
-   ]
-  },
-  {
-   "id": "146fab376b0a",
-   "s": "tech",
-   "c": "GitHub",
-   "f": "GitHub",
-   "t": "EddizEge/nobody",
-   "d": "A man who does not exist, drawn live in your browser. Pull his cheek, splash him, make it snow, or drag him from 8 to 90. TypeScript, WebGPU and Web Audio: no image files, no 3D scans.",
-   "u": "https://github.com/EddizEge/nobody",
-   "p": "2026-12-27T20:51:38+00:00",
-   "img": "",
-   "yt": "",
-   "n": 1212,
-   "lang": "TypeScript",
-   "fonti": [
-    {
-     "f": "GitHub",
-     "u": "https://github.com/EddizEge/nobody",
-     "l": "Apri su GitHub"
-    }
-   ]
-  },
-  {
-   "id": "427dee385911",
-   "s": "tech",
-   "c": "GitHub",
-   "f": "GitHub",
-   "t": "Revealer-team/Terminus",
-   "d": "",
-   "u": "https://github.com/Revealer-team/Terminus",
-   "p": "2026-12-25T23:54:20+00:00",
-   "img": "",
-   "yt": "",
-   "n": 1203,
-   "lang": "Objective-C",
-   "fonti": [
-    {
-     "f": "GitHub",
-     "u": "https://github.com/Revealer-team/Terminus",
      "l": "Apri su GitHub"
     }
    ]
@@ -2378,12 +2371,96 @@
    "p": "2026-12-28T08:46:30+00:00",
    "img": "",
    "yt": "",
-   "n": 1201,
+   "n": 1269,
    "lang": "C++",
    "fonti": [
     {
      "f": "GitHub",
      "u": "https://github.com/WindySha/WinDroid",
+     "l": "Apri su GitHub"
+    }
+   ]
+  },
+  {
+   "id": "abf09fdc6044",
+   "s": "tech",
+   "c": "GitHub",
+   "f": "GitHub",
+   "t": "colombo-77/Trapman",
+   "d": "Endless honeypot maze for AI attack agents",
+   "u": "https://github.com/colombo-77/Trapman",
+   "p": "2026-12-28T20:59:58+00:00",
+   "img": "",
+   "yt": "",
+   "n": 1247,
+   "lang": "JavaScript",
+   "fonti": [
+    {
+     "f": "GitHub",
+     "u": "https://github.com/colombo-77/Trapman",
+     "l": "Apri su GitHub"
+    }
+   ]
+  },
+  {
+   "id": "146fab376b0a",
+   "s": "tech",
+   "c": "GitHub",
+   "f": "GitHub",
+   "t": "EddizEge/nobody",
+   "d": "A man who does not exist, drawn live in your browser. Pull his cheek, splash him, make it snow, or drag him from 8 to 90. TypeScript, WebGPU and Web Audio: no image files, no 3D scans.",
+   "u": "https://github.com/EddizEge/nobody",
+   "p": "2026-12-27T20:51:38+00:00",
+   "img": "",
+   "yt": "",
+   "n": 1243,
+   "lang": "TypeScript",
+   "fonti": [
+    {
+     "f": "GitHub",
+     "u": "https://github.com/EddizEge/nobody",
+     "l": "Apri su GitHub"
+    }
+   ]
+  },
+  {
+   "id": "d52411f70d1c",
+   "s": "tech",
+   "c": "GitHub",
+   "f": "GitHub",
+   "t": "mino-minomushi/NatuPy",
+   "d": "自然な乳揺れを、科学する。Natural Breast Motion Physics in Python",
+   "u": "https://github.com/mino-minomushi/NatuPy",
+   "p": "2026-12-29T07:20:14+00:00",
+   "img": "",
+   "yt": "",
+   "n": 1219,
+   "lang": "Python",
+   "fonti": [
+    {
+     "f": "GitHub",
+     "u": "https://github.com/mino-minomushi/NatuPy",
+     "l": "Apri su GitHub"
+    }
+   ]
+  },
+  {
+   "id": "427dee385911",
+   "s": "tech",
+   "c": "GitHub",
+   "f": "GitHub",
+   "t": "Revealer-team/Terminus",
+   "d": "",
+   "u": "https://github.com/Revealer-team/Terminus",
+   "p": "2026-12-25T23:54:20+00:00",
+   "img": "",
+   "yt": "",
+   "n": 1210,
+   "lang": "Objective-C",
+   "fonti": [
+    {
+     "f": "GitHub",
+     "u": "https://github.com/Revealer-team/Terminus",
      "l": "Apri su GitHub"
     }
    ]
@@ -2439,6 +2516,27 @@
    ]
   },
   {
+   "id": "cbd75600f6db",
+   "s": "tech",
+   "c": "GitHub",
+   "f": "GitHub",
+   "t": "farrashaykar/not-just-x",
+   "d": "Anti-slop and humanizer skill for every medium: English and Indonesian, with beta Mandarin, Japanese, Korean and French. Detects machine-made habits, keeps facts and voice. No frontier model required.",
+   "u": "https://github.com/farrashaykar/not-just-x",
+   "p": "2026-12-28T07:09:24+00:00",
+   "img": "",
+   "yt": "",
+   "n": 1167,
+   "lang": "JavaScript",
+   "fonti": [
+    {
+     "f": "GitHub",
+     "u": "https://github.com/farrashaykar/not-just-x",
+     "l": "Apri su GitHub"
+    }
+   ]
+  },
+  {
    "id": "dd51ae59ebff",
    "s": "tech",
    "c": "GitHub",
@@ -2449,7 +2547,7 @@
    "p": "2026-12-30T18:40:25+00:00",
    "img": "",
    "yt": "",
-   "n": 1155,
+   "n": 1156,
    "lang": "HTML",
    "fonti": [
     {
@@ -2481,90 +2579,27 @@
    ]
   },
   {
-   "id": "5128115ea759",
+   "id": "4ec137916908",
    "s": "tech",
    "c": "Tendenze",
    "f": "Hacker News",
-   "t": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
-   "d": "1150 punti, 762 commenti",
-   "u": "https://news.ycombinator.com/item?id=51090202",
-   "p": "2026-12-28T16:44:20+00:00",
+   "t": "ChatGPT Desktop uploads local code with training and analytics off",
+   "d": "1095 punti, 390 commenti",
+   "u": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+   "p": "2026-12-31T15:01:25+00:00",
    "img": "",
    "yt": "",
-   "n": 1150,
+   "n": 1095,
    "fonti": [
     {
      "f": "Hacker News",
-     "u": "https://news.ycombinator.com/item?id=51090202",
+     "u": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
      "l": "Leggi l’articolo"
     },
     {
      "f": "Hacker News",
-     "u": "https://news.ycombinator.com/item?id=51090202",
+     "u": "https://news.ycombinator.com/item?id=51133672",
      "l": "Commenti su Hacker News"
-    }
-   ]
-  },
-  {
-   "id": "abf09fdc6044",
-   "s": "tech",
-   "c": "GitHub",
-   "f": "GitHub",
-   "t": "colombo-77/Trapman",
-   "d": "Endless honeypot maze for AI attack agents",
-   "u": "https://github.com/colombo-77/Trapman",
-   "p": "2026-12-28T20:59:58+00:00",
-   "img": "",
-   "yt": "",
-   "n": 1131,
-   "lang": "JavaScript",
-   "fonti": [
-    {
-     "f": "GitHub",
-     "u": "https://github.com/colombo-77/Trapman",
-     "l": "Apri su GitHub"
-    }
-   ]
-  },
-  {
-   "id": "3cd06eb94c9c",
-   "s": "tech",
-   "c": "GitHub",
-   "f": "GitHub",
-   "t": "kklemon/gpucc",
-   "d": "An experimental fully GPU-based C compiler",
-   "u": "https://github.com/kklemon/gpucc",
-   "p": "2026-12-25T22:15:27+00:00",
-   "img": "",
-   "yt": "",
-   "n": 1087,
-   "lang": "Cuda",
-   "fonti": [
-    {
-     "f": "GitHub",
-     "u": "https://github.com/kklemon/gpucc",
-     "l": "Apri su GitHub"
-    }
-   ]
-  },
-  {
-   "id": "cfe26a2cffd3",
-   "s": "tech",
-   "c": "GitHub",
-   "f": "GitHub",
-   "t": "perfree/deskglaze",
-   "d": "DeskGlaze 琉璃桌面 · 为 Windows 10/11 添加可定制的 Dock 和顶栏，支持灵动岛、桌面小组件、主题和插件，可保留系统任务栏。 | A customizable Dock and top bar for Windows 10/11, built with Rust and Win32.",
-   "u": "https://github.com/perfree/deskglaze",
-   "p": "2026-12-24T02:22:39+00:00",
-   "img": "",
-   "yt": "",
-   "n": 1084,
-   "lang": "Rust",
-   "fonti": [
-    {
-     "f": "GitHub",
-     "u": "https://github.com/perfree/deskglaze",
-     "l": "Apri su GitHub"
     }
    ]
   },
@@ -2719,26 +2754,26 @@
    ]
   },
   {
-   "id": "30ad3e9051d1",
+   "id": "b261d60ae7cd",
    "s": "tech",
    "c": "Tendenze",
    "f": "Hacker News",
-   "t": "Claude Sift Beacon Evidence",
-   "d": "580 punti, 214 commenti",
-   "u": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-   "p": "2026-12-31T08:50:46+00:00",
+   "t": "Tell HN: Happy New Year",
+   "d": "584 punti, 219 commenti",
+   "u": "https://news.ycombinator.com/item?id=51130763",
+   "p": "2026-12-31T10:11:24+00:00",
    "img": "",
    "yt": "",
-   "n": 580,
+   "n": 584,
    "fonti": [
     {
      "f": "Hacker News",
-     "u": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+     "u": "https://news.ycombinator.com/item?id=51130763",
      "l": "Leggi l’articolo"
     },
     {
      "f": "Hacker News",
-     "u": "https://news.ycombinator.com/item?id=51130170",
+     "u": "https://news.ycombinator.com/item?id=51130763",
      "l": "Commenti su Hacker News"
     }
    ]
@@ -2869,6 +2904,31 @@
    ]
   },
   {
+   "id": "e9123203131f",
+   "s": "tech",
+   "c": "Tendenze",
+   "f": "Hacker News",
+   "t": "Most frontier labs are tracking you, and you cannot stop them",
+   "d": "362 punti, 170 commenti",
+   "u": "https://awfulaitools.com/blog",
+   "p": "2026-12-31T17:22:05+00:00",
+   "img": "",
+   "yt": "",
+   "n": 362,
+   "fonti": [
+    {
+     "f": "Hacker News",
+     "u": "https://awfulaitools.com/blog",
+     "l": "Leggi l’articolo"
+    },
+    {
+     "f": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=51135759",
+     "l": "Commenti su Hacker News"
+    }
+   ]
+  },
+  {
    "id": "afa079acf892",
    "s": "tech",
    "c": "Tendenze",
@@ -2919,6 +2979,31 @@
    ]
   },
   {
+   "id": "30ad3e9051d1",
+   "s": "tech",
+   "c": "Tendenze",
+   "f": "Hacker News",
+   "t": "Claude Sift Beacon Evidence",
+   "d": "323 punti, 480 commenti",
+   "u": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+   "p": "2026-12-31T16:22:24+00:00",
+   "img": "",
+   "yt": "",
+   "n": 323,
+   "fonti": [
+    {
+     "f": "Hacker News",
+     "u": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+     "l": "Leggi l’articolo"
+    },
+    {
+     "f": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=51134890",
+     "l": "Commenti su Hacker News"
+    }
+   ]
+  },
+  {
    "id": "a6f96c9f371c",
    "s": "tech",
    "c": "Tendenze",
@@ -2964,6 +3049,31 @@
     {
      "f": "Hacker News",
      "u": "https://news.ycombinator.com/item?id=51105149",
+     "l": "Commenti su Hacker News"
+    }
+   ]
+  },
+  {
+   "id": "7d747892f22d",
+   "s": "tech",
+   "c": "Tendenze",
+   "f": "Hacker News",
+   "t": "US enacts first law banning prediction market contracts tied to war, terrorism",
+   "d": "311 punti, 202 commenti",
+   "u": "https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html",
+   "p": "2026-12-31T14:48:13+00:00",
+   "img": "",
+   "yt": "",
+   "n": 311,
+   "fonti": [
+    {
+     "f": "Hacker News",
+     "u": "https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html",
+     "l": "Leggi l’articolo"
+    },
+    {
+     "f": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=51133483",
      "l": "Commenti su Hacker News"
     }
    ]
@@ -3144,6 +3254,81 @@
    ]
   },
   {
+   "id": "3359edddece3",
+   "s": "tech",
+   "c": "Tendenze",
+   "f": "Hacker News",
+   "t": "Performance Prompts",
+   "d": "242 punti, 38 commenti",
+   "u": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+   "p": "2026-12-31T12:15:39+00:00",
+   "img": "",
+   "yt": "",
+   "n": 242,
+   "fonti": [
+    {
+     "f": "Hacker News",
+     "u": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+     "l": "Leggi l’articolo"
+    },
+    {
+     "f": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=51131787",
+     "l": "Commenti su Hacker News"
+    }
+   ]
+  },
+  {
+   "id": "d4ba8511066d",
+   "s": "tech",
+   "c": "Tendenze",
+   "f": "Hacker News",
+   "t": "Every new Democrat in the House has campaign money from people at Anthropic",
+   "d": "240 punti, 145 commenti",
+   "u": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
+   "p": "2026-12-31T19:00:34+00:00",
+   "img": "",
+   "yt": "",
+   "n": 240,
+   "fonti": [
+    {
+     "f": "Hacker News",
+     "u": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
+     "l": "Leggi l’articolo"
+    },
+    {
+     "f": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=51137223",
+     "l": "Commenti su Hacker News"
+    }
+   ]
+  },
+  {
+   "id": "f0da20c6e88e",
+   "s": "tech",
+   "c": "Tendenze",
+   "f": "Hacker News",
+   "t": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
+   "d": "237 punti, 73 commenti",
+   "u": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
+   "p": "2026-12-31T07:49:12+00:00",
+   "img": "",
+   "yt": "",
+   "n": 237,
+   "fonti": [
+    {
+     "f": "Hacker News",
+     "u": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
+     "l": "Leggi l’articolo"
+    },
+    {
+     "f": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=51129807",
+     "l": "Commenti su Hacker News"
+    }
+   ]
+  },
+  {
    "id": "398585670b88",
    "s": "tech",
    "c": "Tendenze",
@@ -3169,31 +3354,6 @@
    ]
   },
   {
-   "id": "b261d60ae7cd",
-   "s": "tech",
-   "c": "Tendenze",
-   "f": "Hacker News",
-   "t": "Tell HN: Happy New Year",
-   "d": "228 punti, 82 commenti",
-   "u": "https://news.ycombinator.com/item?id=51130763",
-   "p": "2026-12-31T10:11:24+00:00",
-   "img": "",
-   "yt": "",
-   "n": 228,
-   "fonti": [
-    {
-     "f": "Hacker News",
-     "u": "https://news.ycombinator.com/item?id=51130763",
-     "l": "Leggi l’articolo"
-    },
-    {
-     "f": "Hacker News",
-     "u": "https://news.ycombinator.com/item?id=51130763",
-     "l": "Commenti su Hacker News"
-    }
-   ]
-  },
-  {
    "id": "bf0067a8e875",
    "s": "tech",
    "c": "Tendenze",
@@ -3214,6 +3374,31 @@
     {
      "f": "Hacker News",
      "u": "https://news.ycombinator.com/item?id=51108351",
+     "l": "Commenti su Hacker News"
+    }
+   ]
+  },
+  {
+   "id": "3fc130e1fa57",
+   "s": "tech",
+   "c": "Tendenze",
+   "f": "Hacker News",
+   "t": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
+   "d": "225 punti, 226 commenti",
+   "u": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
+   "p": "2026-12-31T15:09:24+00:00",
+   "img": "",
+   "yt": "",
+   "n": 225,
+   "fonti": [
+    {
+     "f": "Hacker News",
+     "u": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
+     "l": "Leggi l’articolo"
+    },
+    {
+     "f": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=51133791",
      "l": "Commenti su Hacker News"
     }
    ]
@@ -3344,6 +3529,31 @@
    ]
   },
   {
+   "id": "bd1241982bca",
+   "s": "tech",
+   "c": "Tendenze",
+   "f": "Hacker News",
+   "t": "\"Good Enough\" Local Inference on Mac",
+   "d": "200 punti, 117 commenti",
+   "u": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
+   "p": "2026-12-31T14:04:36+00:00",
+   "img": "",
+   "yt": "",
+   "n": 200,
+   "fonti": [
+    {
+     "f": "Hacker News",
+     "u": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
+     "l": "Leggi l’articolo"
+    },
+    {
+     "f": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=51132881",
+     "l": "Commenti su Hacker News"
+    }
+   ]
+  },
+  {
    "id": "7d4fd3519742",
    "s": "tech",
    "c": "Tendenze",
@@ -3364,6 +3574,31 @@
     {
      "f": "Hacker News",
      "u": "https://news.ycombinator.com/item?id=51115843",
+     "l": "Commenti su Hacker News"
+    }
+   ]
+  },
+  {
+   "id": "badcad045c5b",
+   "s": "tech",
+   "c": "Tendenze",
+   "f": "Hacker News",
+   "t": "Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
+   "d": "188 punti, 37 commenti",
+   "u": "https://github.com/sunmodza/picgrep",
+   "p": "2026-12-31T07:55:34+00:00",
+   "img": "",
+   "yt": "",
+   "n": 188,
+   "fonti": [
+    {
+     "f": "Hacker News",
+     "u": "https://github.com/sunmodza/picgrep",
+     "l": "Leggi l’articolo"
+    },
+    {
+     "f": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=51129845",
      "l": "Commenti su Hacker News"
     }
    ]
@@ -3469,6 +3704,31 @@
    ]
   },
   {
+   "id": "09d55d0f2fd5",
+   "s": "tech",
+   "c": "Tendenze",
+   "f": "Hacker News",
+   "t": "ARTEX attacks and how to stop them",
+   "d": "159 punti, 87 commenti",
+   "u": "https://stopartex.com/ttps",
+   "p": "2026-12-31T09:42:04+00:00",
+   "img": "",
+   "yt": "",
+   "n": 159,
+   "fonti": [
+    {
+     "f": "Hacker News",
+     "u": "https://stopartex.com/ttps",
+     "l": "Leggi l’articolo"
+    },
+    {
+     "f": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=51130541",
+     "l": "Commenti su Hacker News"
+    }
+   ]
+  },
+  {
    "id": "0fb2b8443f32",
    "s": "tech",
    "c": "Tendenze",
@@ -3492,6 +3752,138 @@
      "l": "Commenti su Hacker News"
     }
    ]
+  },
+  {
+   "id": "19a1059a5a0c",
+   "s": "tech",
+   "c": "Sviluppo",
+   "f": "InfoQ",
+   "t": "DBTrail Uses DuckDB and Parquet for PostgreSQL Analytics",
+   "d": "DBTrail has added PostgreSQL support to its open source database reporting tool. Using logical replication, DBTrail maintains a near-real-time copy of…",
+   "u": "https://www.infoq.com/news/2026/12/dbtrail-postgresql-analytics/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "p": "2026-12-31T19:52:00+00:00",
+   "img": "",
+   "yt": ""
+  },
+  {
+   "id": "a1e8725328a2",
+   "s": "tech",
+   "c": "AI",
+   "f": "TechCrunch",
+   "t": "AI is coming up with math that even experts find strange",
+   "d": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+   "u": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+   "p": "2026-12-31T19:27:58+00:00",
+   "img": "",
+   "yt": ""
+  },
+  {
+   "id": "787488f77b6e",
+   "s": "tech",
+   "c": "AI",
+   "f": "TechCrunch",
+   "t": "The AI graveyard: a running list of projects and startups that didn’t make it",
+   "d": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+   "u": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+   "p": "2026-12-31T18:30:00+00:00",
+   "img": "",
+   "yt": ""
+  },
+  {
+   "id": "e3018ba00ee5",
+   "s": "tech",
+   "c": "Sviluppo",
+   "f": "InfoQ",
+   "t": "Rebuilding PayPal's Chargehound in One Week with a Coordinated Multi-Agent Workflow",
+   "d": "PayPal used a coordinated multi-agent workflow to rebuild the front end of its chargeback dispute product, cutting an estimated 18-month rewrite down to a…",
+   "u": "https://www.infoq.com/news/2026/12/paypal-multi-agent-workflow/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "p": "2026-12-31T17:00:00+00:00",
+   "img": "",
+   "yt": ""
+  },
+  {
+   "id": "34108a0d3617",
+   "s": "tech",
+   "c": "Informatica",
+   "f": "Punto Informatico",
+   "t": "A2A conferma il furto di dati, anche quelli bancari",
+   "d": "Rubate informazioni personali e dati bancari: A2A conferma il furto messo a segno con strumenti AI, nella notte della vigilia di Natale. The post A2A conferma…",
+   "u": "https://www.punto-informatico.it/a2a-conferma-furto-dati-bancari/",
+   "p": "2026-12-31T15:59:05+00:00",
+   "img": "",
+   "yt": ""
+  },
+  {
+   "id": "370e404c4f3d",
+   "s": "tech",
+   "c": "Informatica",
+   "f": "Punto Informatico",
+   "t": "Transizione 5.0, prenotati quasi 12 miliardi di euro",
+   "d": "Le imprese italiane hanno prenotato investimenti per quasi 12 miliardi di euro: il commento del ministro al nuovo Piano Transizione 5.0. The post Transizione…",
+   "u": "https://www.punto-informatico.it/transizione-5-0-prenotati-quasi-12-miliardi-euro/",
+   "p": "2026-12-31T15:35:11+00:00",
+   "img": "",
+   "yt": ""
+  },
+  {
+   "id": "e454b50d53a7",
+   "s": "tech",
+   "c": "Informatica",
+   "f": "Punto Informatico",
+   "t": "Bug nel kernel Linux consente di aggirare il firewall",
+   "d": "Una vulnerabilità presente da 12 anni nel kernel Linux, denominata BunkerBuster, permette di aggirare le regole del firewall e raggiungere i servizi. The post…",
+   "u": "https://www.punto-informatico.it/bug-kernel-linux-consente-aggirare-firewall/",
+   "p": "2026-12-31T15:28:08+00:00",
+   "img": "",
+   "yt": ""
+  },
+  {
+   "id": "9b84708413b1",
+   "s": "tech",
+   "c": "Sviluppo",
+   "f": "InfoQ",
+   "t": "Google and Harbor Converge on ATIF v2.0 to Record AI Agent Trajectories across Harnesses",
+   "d": "Google and the Harbor project released version 2.0 of ATIF, an open format for recording AI agent runs. It adds append-only event streaming, normalized tool…",
+   "u": "https://www.infoq.com/news/2026/12/google-harbor-atif-v20/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "p": "2026-12-31T15:00:00+00:00",
+   "img": "",
+   "yt": ""
+  },
+  {
+   "id": "18f8240b95d3",
+   "s": "tech",
+   "c": "AI",
+   "f": "Punto Informatico",
+   "t": "Il 2027 che ci aspetta: con l’AI, stiamo cambiando anche noi",
+   "d": "Ci aspetta un 2027 dominato dall'intelligenza artificiale e dalle implicazioni che porta con sé il rapido sviluppo di questa tecnologia. The post Il 2027 che…",
+   "u": "https://www.punto-informatico.it/il-2027-che-ci-aspetta-con-lai-stiamo-cambiando-anche-noi/",
+   "p": "2026-12-31T14:58:31+00:00",
+   "img": "",
+   "yt": ""
+  },
+  {
+   "id": "d35c8a7a1474",
+   "s": "tech",
+   "c": "Informatica",
+   "f": "Punto Informatico",
+   "t": "Artemis III: test di caricamento del propellente il 6 gennaio",
+   "d": "Il 6 gennaio 2027 è previsto il test di caricamento del propellente nel primo stadio del razzo SLS che verrà utilizzato per la missione Artemis III. The post…",
+   "u": "https://www.punto-informatico.it/artemis-iii-test-di-caricamento-del-propellente-il-6-gennaio/",
+   "p": "2026-12-31T14:38:36+00:00",
+   "img": "",
+   "yt": ""
+  },
+  {
+   "id": "ca73397b80a3",
+   "s": "tech",
+   "c": "AI",
+   "f": "Punto Informatico",
+   "t": "Anthropic ha rilevato e bloccato un accesso ai sistemi interni",
+   "d": "Anthropic ha rilevato e bloccato diversi tentativi di accesso ai sistemi interni, evitando il furto di dati, come è invece accaduto per Google. The post…",
+   "u": "https://www.punto-informatico.it/anthropic-rilevato-bloccato-accesso-sistemi-interni/",
+   "p": "2026-12-31T13:51:51+00:00",
+   "img": "",
+   "yt": ""
   },
   {
    "id": "2d0b88ca614a",
@@ -3678,7 +4070,7 @@
    "s": "tech",
    "c": "Sviluppo",
    "f": "InfoQ",
-   "t": "Symantec Uncovers Mooncrack, a Credential-Stealing Campaign Against LiteLLM Gateways and MCP Servers",
+   "t": "Symantec Uncovers Mooncrack, a Credential-Stealing Campaign against LiteLLM Gateways and MCP Servers",
    "d": "Symantec reported \"Mooncrack,\" a campaign against LiteLLM proxies and MCP tool interfaces, observed on one honeypot from a single IP. The actor attempted…",
    "u": "https://www.infoq.com/news/2026/12/mooncrack-credential-stealing/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
    "p": "2026-12-31T07:07:00+00:00",
@@ -3714,7 +4106,7 @@
    "s": "tech",
    "c": "Sviluppo",
    "f": "InfoQ",
-   "t": "Uber Migrates its Huge Data Lake to the Cloud Without Halting Production",
+   "t": "Uber Migrates its Huge Data Lake to the Cloud without Halting Production",
    "d": "Uber completed a three-year migration of its 750 petabytes, on-premises Hadoop-based data lake to Google Cloud Platform, maintaining uninterrupted production…",
    "u": "https://www.infoq.com/news/2026/12/uber-data-lake-migration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
    "p": "2026-12-30T17:00:00+00:00",
@@ -4404,51 +4796,38 @@
    "p": "2026-12-28T21:27:00+00:00",
    "img": "",
    "yt": ""
-  },
-  {
-   "id": "c7432ebaf234",
-   "s": "tech",
-   "c": "AI",
-   "f": "TechCrunch",
-   "t": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-   "d": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay…",
-   "u": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
-   "p": "2026-12-28T20:33:01+00:00",
-   "img": "",
-   "yt": ""
-  },
-  {
-   "id": "147f39d6b3d9",
-   "s": "tech",
-   "c": "Sviluppo",
-   "f": "InfoQ",
-   "t": "Java News Roundup: TomEE 11, GlassFish, Hardwood, Multik, Jakarta Agentic AI, jHive, Jersey",
-   "d": "This week's Java roundup for December 21st, 2026, features news highlighting: TomEE JakartaEE API 11; point releases of Hardwood and Multik; maintenance…",
-   "u": "https://www.infoq.com/news/2026/12/java-news-roundup-dec21-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-   "p": "2026-12-28T19:00:00+00:00",
-   "img": "",
-   "yt": ""
-  },
-  {
-   "id": "a111e7ec5df8",
-   "s": "tech",
-   "c": "Sviluppo",
-   "f": "InfoQ",
-   "t": "Grab Redesigns Shared Merchant Data Service to Contain Cascading Failures",
-   "d": "Grab redesigned its Merchant Data Service to contain cache failures using admission control, workload isolation, circuit breakers, traffic controls, and…",
-   "u": "https://www.infoq.com/news/2026/12/grab-merchant-data-resilience/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-   "p": "2026-12-28T14:08:00+00:00",
-   "img": "",
-   "yt": ""
   }
  ],
  "avvisi": [
   {
    "ids": [
+    "989fd693e5b3",
+    "629745313f30",
+    "9a3697ba985b"
+   ],
+   "t": "Cuba, Díaz-Canel chiude un anno \"amaro\" mentre L'Avana nega negoziati con Washington",
+   "u": "https://it.euronews.com/2026/12/31/cuba-diaz-canel-chiude-un-anno-amaro-mentre-lavana-nega-negoziati-con-washington",
+   "giorno": "2026-12-31",
+   "quando": "2026-12-31T20:34:14+00:00"
+  },
+  {
+   "ids": [
+    "96bc601a1a53",
+    "f3e29a616334",
+    "016ac7a18f5b"
+   ],
+   "t": "Cuba, ambasciata Usa ad americani: \"Valutate di lasciare Paese\". Soldati a L'Avana. LIVE",
+   "u": "https://tg24.sky.it/mondo/2026/12/31/usa-cuba-trump-news-diretta",
+   "giorno": "2026-12-31",
+   "quando": "2026-12-31T20:34:14+00:00"
+  },
+  {
+   "ids": [
     "57867f3cc62d",
-    "d9222559cd05",
+    "8d27a10e8f58",
+    "a2e5f04698e0",
     "b44206a100aa",
-    "a2e5f04698e0"
+    "d9222559cd05"
    ],
    "t": "Kashmir, valanga su un villaggio: si temono almeno 65 morti",
    "u": "https://tg24.sky.it/mondo/video/2026/12/31/kashmir-valanga-villaggio-gurez-1150608",
@@ -4486,22 +4865,6 @@
    "u": "https://tg24.sky.it/mondo/2026/12/29/cuba-attacco-usa-news-diretta",
    "giorno": "2026-12-29",
    "quando": "2026-12-29T20:58:36+00:00"
-  },
-  {
-   "ids": [
-    "06de5712a453",
-    "3fd794ff9482",
-    "4a654e0559a0",
-    "579c0341f638",
-    "7e2b407c922c",
-    "d4e1ba5bd81d",
-    "debc812c1e25",
-    "e3902ccfcde6"
-   ],
-   "t": "Guerra Ucraina, possibile nuovo scambio progionieri",
-   "u": "https://tg24.sky.it/mondo/video/2026/12/29/guerra-ucraina-possibile-nuovo-scambio-progionieri-1150259",
-   "giorno": "2026-12-29",
-   "quando": "2026-12-29T13:36:22+00:00"
   }
  ],
  "fonti": [
