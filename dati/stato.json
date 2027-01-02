@@ -5,6 +5,42 @@
  },
  "voci": [
   {
+   "id": "7a8ade43f3d5",
+   "s": "serio",
+   "c": "Mondo",
+   "f": "ANSA",
+   "t": "Messico, la settimana lavorativa scende da 48 a 46 ore",
+   "d": "Taglio graduale fino a 40 nel 2030, sale il salario minimo",
+   "u": "https://www.ansa.it/sito/notizie/mondo/americalatina/2027/01/02/messico-la-settimana-lavorativa-scende-da-48-a-46-ore_bb10ef5a-490e-48ff-afb2-7041583bb2fd.html",
+   "p": "2027-01-02T00:57:05+00:00",
+   "img": "",
+   "yt": ""
+  },
+  {
+   "id": "f6a22fffc6e1",
+   "s": "serio",
+   "c": "Mondo",
+   "f": "ANSA",
+   "t": "Lula attacca Putin e Trump, 'falsi pretesti per le guerre'",
+   "d": "Parallelo tra Ucraina e attacchi a Cuba e Iran, citato anche l'Iraq",
+   "u": "https://www.ansa.it/sito/notizie/mondo/americalatina/2027/01/02/lula-attacca-putin-e-trump-falsi-pretesti-per-le-guerre_d1177b94-b5f6-45c6-8344-2d06b3b4ca55.html",
+   "p": "2027-01-01T23:37:46+00:00",
+   "img": "",
+   "yt": ""
+  },
+  {
+   "id": "47c2114453d6",
+   "s": "serio",
+   "c": "Mondo",
+   "f": "ANSA",
+   "t": "Axios, Usa e Israele hanno lanciato attacco a Iran",
+   "d": "",
+   "u": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2027/01/02/axios-usa-e-israele-hanno-lanciato-attacco-a-iran_2dbd8566-aee2-4a41-a9ec-c9981410c105.html",
+   "p": "2027-01-01T23:02:22+00:00",
+   "img": "",
+   "yt": ""
+  },
+  {
    "id": "1f285e360d72",
    "s": "serio",
    "c": "Mondo",
@@ -509,18 +545,6 @@
    "yt": ""
   },
   {
-   "id": "383dc408bd5b",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "ANSA",
-   "t": "Liberato a Cuba l'oppositore Manuel Cuesta",
-   "d": "Era stato arrestato subito dopo il raid Usa sull'Avana",
-   "u": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/31/liberato-a-cuba-loppositore-manuel-cuesta_e864df6f-4813-4b28-a87f-e1148b4924e6.html",
-   "p": "2026-12-31T13:41:51+00:00",
-   "img": "",
-   "yt": ""
-  },
-  {
    "id": "119e086151ae",
    "s": "serio",
    "c": "Mondo",
@@ -545,122 +569,86 @@
    "yt": ""
   },
   {
-   "id": "142efd5f8bc9",
+   "id": "04a931e24478",
    "s": "serio",
    "c": "Mondo",
-   "f": "ANSA",
-   "t": "Putin nel messaggio di Capodanno ai russi, 'insieme vinceremo'",
-   "d": "Nell'Estremo Oriente del Paese è scoccata la mezzanotte",
-   "u": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/31/putin-nel-messaggio-di-capodanno-ai-russi-insieme-vinceremo_3688a794-1178-4e50-8bb4-6d66e6337d1e.html",
-   "p": "2026-12-31T12:57:27+00:00",
+   "f": "Sky TG24",
+   "t": "Attacco all'Iran, Teheran: metteremo in ginocchio Usa e Israele",
+   "d": "\"I combattenti coraggiosi e pronti al sacrificio del Paese metteranno in ginocchio l'America bellicista, il regime sionista assassino di bambini e i loro…",
+   "u": "https://tg24.sky.it/mondo/2027/01/02/attacco-iran-teheran",
+   "p": "2027-01-02T01:59:52+00:00",
    "img": "",
    "yt": ""
   },
   {
-   "id": "7974a322bb90",
+   "id": "e40eac46eef0",
    "s": "serio",
    "c": "Mondo",
-   "f": "ANSA",
-   "t": "Alina Castro, 'per la prima volta qualcuno ha osato opporsi al regime'",
-   "d": "La figlia di Fidel descrive il raid Usa su Cuba come una 'puntura di zanzara'",
-   "u": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/31/alina-castro-per-la-prima-volta-qualcuno-ha-osato-opporsi-al-regime_6b189199-3fd2-4676-8ff2-15c625ce4398.html",
-   "p": "2026-12-31T12:30:36+00:00",
+   "f": "Sky TG24",
+   "t": "Attacco all'Iran, Tajani: no escalation. Farnesina: convocato vertice",
+   "d": "\"Ho sentito la nostra Ambasciata a Teheran che conferma forti esplosioni in città. I nostri diplomatici sono in contatto con gli italiani registrati in Iran…",
+   "u": "https://tg24.sky.it/mondo/2027/01/02/attacco-iran-tajani",
+   "p": "2027-01-02T01:57:17+00:00",
    "img": "",
    "yt": ""
   },
   {
-   "id": "e51147eb799c",
+   "id": "f31f5af12b97",
    "s": "serio",
    "c": "Mondo",
-   "f": "ANSA",
-   "t": "Nel mondo almeno 37 voli decollano nel 2027 e atterrano nel 2026",
-   "d": "Alcuni viaggiatori avranno l'opportunità di festeggiare il Capodanno 2 volte",
-   "u": "https://www.ansa.it/sito/notizie/mondo/asia/2026/12/31/nel-mondo-almeno-37-voli-decollano-nel-2027-e-atterrano-nel-2026_402e5ffa-cee6-4e59-8929-a5e578cfb7c7.html",
-   "p": "2026-12-31T11:59:27+00:00",
+   "f": "Sky TG24",
+   "t": "Attacco all'Iran, Eisenkot: \"Potrebbe servire sforzo prolungato\"",
+   "d": "''Il nostro obiettivo è rimuovere una grave minaccia e aprire la porta a un cambiamento strategico positivo e di lungo periodo\", ha detto il premier israeliano…",
+   "u": "https://tg24.sky.it/mondo/2027/01/02/attacco-iran-messaggio-eisenkot",
+   "p": "2027-01-02T01:47:30+00:00",
    "img": "",
    "yt": ""
   },
   {
-   "id": "8430f0523d70",
+   "id": "3e2c0cb562c1",
    "s": "serio",
    "c": "Mondo",
-   "f": "ANSA",
-   "t": "Roger Waters a Brasilia per l'insediamento di Lula, polemica sul suo show",
-   "d": "Ong ebraiche lo accusano di antisemitismo e criticano il governo brasiliano",
-   "u": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/31/roger-waters-a-brasilia-per-linsediamento-di-lula-polemica-sul-suo-show_7c7f9e2b-cc5b-41f9-b153-5e3cc8301738.html",
-   "p": "2026-12-31T11:16:03+00:00",
+   "f": "Sky TG24",
+   "t": "Guerra Iran, Usa e Israele lanciano attacco. Trump: \"Colpiremo come mai prima\". DIRETTA",
+   "d": "Esplosioni segnalate in molte città, compresa Mashhad, nel Nord Est del Paese: qui l'obiettivo sarebbe stato Mojtaba Khamenei. Il regime degli ayatollah…",
+   "u": "https://tg24.sky.it/mondo/2027/01/02/guerra-iran-usa-trump-news-diretta",
+   "p": "2027-01-02T01:45:00+00:00",
    "img": "",
    "yt": ""
   },
   {
-   "id": "899273e3f7fb",
+   "id": "ba35921d653e",
    "s": "serio",
    "c": "Mondo",
-   "f": "ANSA",
-   "t": "Per la notte di Capodanno 93.000 poliziotti mobilitati in tutta la Francia",
-   "d": "Nunez: 'il dispositivo delle forze dell'ordine sarà molto reattivo\"",
-   "u": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/31/per-la-notte-di-capodanno-93.000-poliziotti-mobilitati-in-tutta-la-francia_735bc6e3-d7ff-4133-a59c-fa249c247aad.html",
-   "p": "2026-12-31T11:05:42+00:00",
+   "f": "Sky TG24",
+   "t": "Iran, le prime immagini dell'attacco a Teheran",
+   "d": "La notte tra l'1 e il 2 gennaio, Stati Uniti e Israele hanno lanciato un nuovo attacco su vasta scala contro l'Iran. Ecco le prime immagini della capitale…",
+   "u": "https://tg24.sky.it/mondo/video/2027/01/02/iran-attacco-usa-teheran-foto-1150823",
+   "p": "2027-01-02T01:36:07+00:00",
    "img": "",
    "yt": ""
   },
   {
-   "id": "85e8fd77a501",
+   "id": "bf8cc9c393e0",
    "s": "serio",
    "c": "Mondo",
-   "f": "ANSA",
-   "t": "Araghchi, 'l'Iran è più pronto che mai alla guerra'",
-   "d": "Il ministro degli Esteri ha messo in guardia gli Usa: 'Non ci arrenderemo'",
-   "u": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/31/araghchi-liran-e-piu-pronto-che-mai-alla-guerra_78db977e-a828-4baf-9e96-c48964aae0ad.html",
-   "p": "2026-12-31T10:47:51+00:00",
+   "f": "Sky TG24",
+   "t": "Attacco all'Iran, media: \"Colpito edifico con Mojtaba Khamenei\"",
+   "d": "Alcuni degli attacchi sferrati da Stati Uniti e Israele nella città di Mashhad avrebbero colpito la zona in cui sarebbe nascosta la guida suprema dell'Iran. Al…",
+   "u": "https://tg24.sky.it/mondo/2027/01/02/attacco-usa-iran-obiettivo-mojtaba-khamenei",
+   "p": "2027-01-02T01:31:10+00:00",
    "img": "",
    "yt": ""
   },
   {
-   "id": "b943db8cb788",
+   "id": "3b60a8eaebd4",
    "s": "serio",
    "c": "Mondo",
-   "f": "ANSA",
-   "t": "Media, Eisenkot convoca gabinetto sicurezza dopo incontro Alon e Vance su Iran",
-   "d": "'Su tensioni regionali e su temi dei colloqui'",
-   "u": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/31/media-eisenkot-convoca-gabinetto-sicurezza-dopo-incontro-alon-e-vance-su-iran_d7bddec8-8505-4d57-b6ba-0e38a5e11b09.html",
-   "p": "2026-12-31T10:47:05+00:00",
-   "img": "",
-   "yt": ""
-  },
-  {
-   "id": "5993c070207e",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "ANSA",
-   "t": "Trump impone dazi del 15% sul rame a partire dal 1° gennaio",
-   "d": "La misura, che raddoppierà al 30% entro il 2028, vuole tutelare l'industria nazionale Usa",
-   "u": "https://www.ansa.it/sito/notizie/mondo/2026/12/31/trump-impone-dazi-del-15-sul-rame-a-partire-dal-1-gennaio_e51a9230-60a9-4f8b-8de6-f41233ae1b63.html",
-   "p": "2026-12-31T10:35:22+00:00",
-   "img": "",
-   "yt": ""
-  },
-  {
-   "id": "046e18d82548",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "ANSA",
-   "t": "Media, Israele testa con successo la versione potenziata di Iron Dome",
-   "d": "",
-   "u": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/31/media-israele-testa-con-successo-la-versione-potenziata-di-iron-dome_3c097e57-bdcf-4d35-ae26-35434bdc5972.html",
-   "p": "2026-12-31T10:21:31+00:00",
-   "img": "",
-   "yt": ""
-  },
-  {
-   "id": "3534b897ea4f",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "ANSA",
-   "t": "Trump parla di 'ottime conversazioni con Cuba' ma L'Avana smentisce: 'Nessun negoziato né dialogo'",
-   "d": "Lo afferma su X il viceministro degli Esteri cubano de Cossío",
-   "u": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/31/cuba-al-momento-nessun-negoziato-ne-dialogo-con-gli-usa_1846689f-4ff6-4796-8c5f-03fd625bd38d.html",
-   "p": "2026-12-31T12:25:52+00:00",
+   "f": "Sky TG24",
+   "t": "Attacco all’Iran, Trump: \"Il Congresso e il mondo capiscano che dovevo farlo\"",
+   "d": "Il presidente americano su Truth poco dopo l’inizio della nuova ondata di attacchi contro Teheran: “Operazione di una portata raramente vista nell'era militare…",
+   "u": "https://tg24.sky.it/mondo/2027/01/02/trump-post-truth-attacco-usa-iran",
+   "p": "2027-01-02T01:03:00+00:00",
    "img": "",
    "yt": ""
   },
@@ -669,10 +657,10 @@
    "s": "serio",
    "c": "Mondo",
    "f": "Sky TG24",
-   "t": "Guerra Iran, Trump ha sentito Eisenkot: Idf in allerta. Uk richiama i diplomatici. LIVE",
-   "d": "Secondo quanto riportato da Axios, il presidente Usa ha avuto una telefonata col premier israeliano per valutare una possibile ripresa degli attacchi contro…",
+   "t": "Iran, Usa e Israele lanciano nuovo attacco su larga scala. Rappresaglia di Teheran",
+   "d": "Esplosioni segnalate in molte città, compresa Mashhad, nel Nord Est del Paese: qui l'obiettivo sarebbe stato Mojtaba Khamenei. Il regime degli ayatollah…",
    "u": "https://tg24.sky.it/mondo/2027/01/01/guerra-iran-usa-trump-news-diretta",
-   "p": "2027-01-01T21:02:12+00:00",
+   "p": "2027-01-02T00:55:00+00:00",
    "img": "",
    "yt": ""
   },
@@ -681,10 +669,10 @@
    "s": "serio",
    "c": "Mondo",
    "f": "Sky TG24",
-   "t": "Usa Cuba, L'Avana: \"In sito colpito dagli Usa prodotti droni a scopo difensivo\". LIVE",
+   "t": "Usa Cuba, Wsj: \"Usa schierano mezzi per possibile seconda ondata di raid\"",
    "d": "Il capitano Lazaro Hernandez Gomez, direttore dell'Impresa industriale militare Granma, situata nel quartiere Casablanca conferma che il raid americano ha…",
    "u": "https://tg24.sky.it/mondo/2027/01/01/usa-cuba-trump-news-diretta",
-   "p": "2027-01-01T21:02:12+00:00",
+   "p": "2027-01-01T23:59:00+00:00",
    "img": "",
    "yt": ""
   },
@@ -693,10 +681,34 @@
    "s": "serio",
    "c": "Mondo",
    "f": "Sky TG24",
-   "t": "Ucraina Russia, Kiev: \"Violazione russa della tregua\". Mosca: \"La stiamo rispettando\" LIVE",
-   "d": "Sarebbero 5.726 le violazioni del cessate il fuoco di Capodanno - che dovrebbe concludersi stasera alle 22.01 - attribuite alla Russia dall'Ucraina, con un…",
+   "t": "Ucraina Russia, tregua di Capodanno conclusa. Sirene anti-missile suonano a Kiev",
+   "d": "Sarebbero 5.726 le violazioni del cessate il fuoco di Capodanno - conclusasi alle 22.01 - attribuite alla Russia dall'Ucraina, con un bilancio di sei civili…",
    "u": "https://tg24.sky.it/mondo/2027/01/01/guerra-ucraina-russia-ultime-notizie-diretta",
-   "p": "2027-01-01T21:02:12+00:00",
+   "p": "2027-01-01T23:59:00+00:00",
+   "img": "",
+   "yt": ""
+  },
+  {
+   "id": "aa0dc87addce",
+   "s": "serio",
+   "c": "Mondo",
+   "f": "Sky TG24",
+   "t": "Gaza, almeno 20 morti negli attacchi israeliani",
+   "d": "È salito a venti morti, tra cui due bambini e sette membri della stessa famiglia, il bilancio degli attacchi sferrati nelle ultime ore dalle truppe israeliane…",
+   "u": "https://tg24.sky.it/mondo/video/2027/01/01/gaza-attacchi-israele-1150812",
+   "p": "2027-01-01T22:50:15+00:00",
+   "img": "",
+   "yt": ""
+  },
+  {
+   "id": "1180dc367239",
+   "s": "serio",
+   "c": "Mondo",
+   "f": "Sky TG24",
+   "t": "Oceano Indiano, barca con migranti alle Comore si ribalta: un morto e 17 dispersi",
+   "d": "La barca, partita dalla Tanzania, era diretta verso Mayotte, dipartimento francese d'oltremare che rappresenta un punto di arrivo abituale per i migranti e si…",
+   "u": "https://tg24.sky.it/mondo/2027/01/01/naufragio-comore-oceano-indiano",
+   "p": "2027-01-01T21:51:27+00:00",
    "img": "",
    "yt": ""
   },
@@ -1373,159 +1385,27 @@
    "yt": ""
   },
   {
-   "id": "94321484aae7",
+   "id": "6a8453256ee9",
    "s": "serio",
    "c": "Mondo",
-   "f": "Sky TG24",
-   "t": "Guerra Ucraina, Putin nel messaggio di Capodanno ai russi: \"Insieme vinceremo\"",
-   "d": "Il presidente russo ha ringraziato i concittadini per il fatto di essere rimasti uniti e, nel suo discorso, durato tre minuti e mezzo, si è rivolto anche ai…",
-   "u": "https://tg24.sky.it/mondo/2026/12/31/putin-messaggio-capodanno",
-   "p": "2026-12-31T13:53:34+00:00",
-   "img": "",
+   "f": "AGI",
+   "t": "Attacchi di Usa e Israele contro l'Iran: esplosioni in diverse città. Trump: \"Risposta a c...",
+   "d": "AGI - Il presidente americano, Donald Trump , ha ordinato un nuovo attacco all'Iran. Lo riporta il New York Post, dopo le prime notizie di esplosioni a Mashaad…",
+   "u": "https://www.agi.it/estero/news/2027-01-01/usa-iran-donald-trump-40776893/",
+   "p": "2027-01-02T01:14:18+00:00",
+   "img": "https://images.agi.it/pictures/agi/agi/2027/01/01/235537512-3fd3bd6d-1925-41a9-9242-4943996e8e41.jpg",
    "yt": ""
   },
   {
-   "id": "5e01e4e9e352",
+   "id": "44bf1adb35af",
    "s": "serio",
    "c": "Mondo",
-   "f": "Sky TG24",
-   "t": "Usa, la Route 66 diventa patrimonio storico nazionale nell'anno del centenario",
-   "d": "Il presidente americano Donald Trump ha firmato una legge che trasforma la celebre strada in un itinerario federale protetto. Lunga 3.900 chilometri da Chicago…",
-   "u": "https://tg24.sky.it/mondo/2026/12/31/route-66-patrimonio-storico-nazionale",
-   "p": "2026-12-31T13:39:24+00:00",
-   "img": "",
-   "yt": ""
-  },
-  {
-   "id": "57867f3cc62d",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "Sky TG24",
-   "t": "Kashmir, valanga su un villaggio: si temono almeno 65 morti",
-   "d": "A Sonamarg, nel Kashmir, i militari dell'esercito indiano stanno sfidando forti nevicate per cercare due guardie di sicurezza disperse mentre nel distretto di…",
-   "u": "https://tg24.sky.it/mondo/video/2026/12/31/kashmir-valanga-villaggio-gurez-1150608",
-   "p": "2026-12-31T13:28:00+00:00",
-   "img": "",
-   "yt": ""
-  },
-  {
-   "id": "602f44b0b5ca",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "Sky TG24",
-   "t": "Usa, esplosione in un impianto petrolifero in Texas: residenti evacuati",
-   "d": "L'esplosione è avvenuta in una struttura della Gulf Mex Energy Services, affiliata alla 4J Energy, nella contea di Brazos. Al momento non si segnalano feriti…",
-   "u": "https://tg24.sky.it/mondo/2026/12/31/usa-esplosione-impianto-petrolifero-texas",
-   "p": "2026-12-31T12:43:03+00:00",
-   "img": "",
-   "yt": ""
-  },
-  {
-   "id": "082d1036d739",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "Sky TG24",
-   "t": "New York, massima sicurezza per il Capodanno a Times Square",
-   "d": "Per i festeggiamenti di Capodanno New York dispiegherà migliaia di agenti e unità speciali attorno a Times Square, dove è atteso circa un milione di persone…",
-   "u": "https://tg24.sky.it/mondo/video/2026/12/31/new-york-sicurezza-capodanno-times-square-1150594",
-   "p": "2026-12-31T12:21:49+00:00",
-   "img": "",
-   "yt": ""
-  },
-  {
-   "id": "ab2e147627be",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "Sky TG24",
-   "t": "Ecuador, aereo militare si schianta in città a Cuenca",
-   "d": "In Ecuador un piccolo aereo militare si è schiantato in un'area urbana di Cuenca dopo un tentativo fallito di atterraggio all'aeroporto Mariscal La Mar. Il…",
-   "u": "https://tg24.sky.it/mondo/video/2026/12/31/ecuador-aereo-caduto-cuenca-1150592",
-   "p": "2026-12-31T11:45:23+00:00",
-   "img": "",
-   "yt": ""
-  },
-  {
-   "id": "debc812c1e25",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "Sky TG24",
-   "t": "Guerra Ucraina, al via tregua e scambio prigionieri",
-   "d": "Regge, per ora, la tregua di Capodanno tra Russia e Ucraina. Oggi in Bielorussia la seconda parte dello scambio di prigionieri. Ma Mosca accusa Kiev per…",
-   "u": "https://tg24.sky.it/mondo/video/2026/12/31/guerra-ucraina-al-via-tregua-e-scambio-prigionieri-1150591",
-   "p": "2026-12-31T11:39:56+00:00",
-   "img": "",
-   "yt": ""
-  },
-  {
-   "id": "5540fe961cc6",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "Sky TG24",
-   "t": "Bus turistico esce di strada in Turchia: almeno 23 morti",
-   "d": "Un autobus turistico è uscito di strada, si è ribaltato ed è precipitato per 50 metri lungo una scarpata a Erzurum, nel distretto di Tortum, nel nordest della…",
-   "u": "https://tg24.sky.it/mondo/video/2026/12/31/bus-incidente-turchia-morti-1150585",
-   "p": "2026-12-31T10:24:27+00:00",
-   "img": "",
-   "yt": ""
-  },
-  {
-   "id": "e7c6ccfef196",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "Sky TG24",
-   "t": "California, tempeste e allagamenti: strade e auto sommerse",
-   "d": "Piogge torrenziali e tempeste in sequenza hanno provocato allagamenti, frane e blackout in California, con auto sommerse e mezzi di soccorso in azione a Marin…",
-   "u": "https://tg24.sky.it/mondo/video/2026/12/31/california-tempeste-allagamenti-maltempo-1150584",
-   "p": "2026-12-31T10:24:19+00:00",
-   "img": "",
-   "yt": ""
-  },
-  {
-   "id": "9eb67a01f385",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "Sky TG24",
-   "t": "Russia, crollo in una grotta in Siberia: 11 turisti intrappolati, nessun ferito",
-   "d": "Il cedimento si è verificato all'ingresso della grotta Podarok, nella regione siberiana di Krasnoyarsk. I turisti facevano parte di un gruppo di 15 persone che…",
-   "u": "https://tg24.sky.it/mondo/2026/12/31/russia-crollo-grotta-siberia-turisti-intrappolati",
-   "p": "2026-12-31T10:13:42+00:00",
-   "img": "",
-   "yt": ""
-  },
-  {
-   "id": "62ad3ca9fe95",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "Sky TG24",
-   "t": "Francia, attacco hacker al sito delle patenti: portale sospeso",
-   "d": "Il ministro dell'Interno Laurent Nunez ha assicurato che non sono stati sottratti dati. Il servizio resterà offline per consentire le verifiche necessarie",
-   "u": "https://tg24.sky.it/mondo/2026/12/31/francia-cyberattacco-patenti",
-   "p": "2026-12-31T09:56:00+00:00",
-   "img": "",
-   "yt": ""
-  },
-  {
-   "id": "d9222559cd05",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "Sky TG24",
-   "t": "India, valanga su villaggio nel Kashmir: almeno 65 morti",
-   "d": "E' il bilancio ancora provvisorio delle persone che hanno perso la vita dopo che una valanga di neve ha colpito il villaggio di Gurez",
-   "u": "https://tg24.sky.it/mondo/2026/12/31/india-valanga-kashmir-morti",
-   "p": "2026-12-31T09:38:40+00:00",
-   "img": "",
-   "yt": ""
-  },
-  {
-   "id": "e2771ef393d2",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "Sky TG24",
-   "t": "Usa, protesta a Mar-a-Lago contro gli attacchi a Cuba",
-   "d": "Manifestanti contro la guerra si sono radunati mercoledì 30 dicembre al George Petty Park di West Palm Beach, in Florida, sull'altra sponda del canale rispetto…",
-   "u": "https://tg24.sky.it/mondo/video/2026/12/31/usa-protesta-mar-a-lago-attacchi-cuba-1150582",
-   "p": "2026-12-31T09:32:01+00:00",
-   "img": "",
+   "f": "AGI",
+   "t": "India, raccolti distrutti e debiti: 66 agricoltori chiedono l'eutanasia",
+   "d": "AGI - Cinquanta agricoltori e sedici donne senza terra del distretto di Hingoli, in India, hanno chiesto al primo ministro dello Stato del Maharashtra…",
+   "u": "https://www.agi.it/estero/news/2027-01-01/india-agricoltura-siccita-eutanasia-40776634/",
+   "p": "2027-01-01T21:25:35+00:00",
+   "img": "https://images.agi.it/pictures/agi/agi/2027/01/01/212525192-0d064942-f3d4-4a98-94ec-4fc45f20c61d.jpg",
    "yt": ""
   },
   {
@@ -1697,42 +1577,6 @@
    "yt": ""
   },
   {
-   "id": "840a491771ae",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "AGI",
-   "t": "Capodanno, il decollo nel 2027 e l'atterraggio nel 2026: i 37 voli che 'viaggiano nel passato'",
-   "d": "AGI - Almeno 37 voli , molti dei quali collegano la Cina o il Giappone agli Stati Uniti o alle isole del Pacifico , decolleranno nel 2027 per atterrare a…",
-   "u": "https://www.agi.it/estero/news/2026-12-31/capodanno-aerei-voli-2027-40748565/",
-   "p": "2026-12-31T11:09:56+00:00",
-   "img": "https://images.agi.it/pictures/agi/agi/2026/12/31/110827461-5167bbff-ede5-4c92-918e-734c444a498f.jpg",
-   "yt": ""
-  },
-  {
-   "id": "84cf77f7e2a4",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "AGI",
-   "t": "Trump valuta nuovi attacchi in Iran, Teheran: \"Siamo pronti alla guerra\"",
-   "d": "AGI - Donald Trump sta valutando seriamente la ripresa degli attacchi militari su larga scala contro l'Iran, dopo settimane di crescente frustrazione per gli…",
-   "u": "https://www.agi.it/estero/news/2026-12-31/trump-nuovo-attacco-iran-israele-40744725/",
-   "p": "2026-12-31T10:58:36+00:00",
-   "img": "https://images.agi.it/pictures/agi/agi/2026/12/31/060021673-126c83d1-eb49-482b-82c5-d8f2130d001f.jpg",
-   "yt": ""
-  },
-  {
-   "id": "850e9580d69b",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "AGI",
-   "t": "Turchia, bus di turisti precipita in un burrone: 23 morti e 25 feriti",
-   "d": "Almeno 23 persone sono morte e 25 sono rimaste ferite in un incidente stradale avvenuto nell'est della Turchia. Un pullman che trasportava turisti diretti in…",
-   "u": "https://www.agi.it/estero/news/2026-12-31/incidente-bus-capodanno-turchia-morti-40747275/",
-   "p": "2026-12-31T10:23:15+00:00",
-   "img": "https://images.agi.it/pictures/agi/agi/2026/12/31/102205500-7e0b126c-cd31-4de0-8401-b97cfb8c5dae.jpg",
-   "yt": ""
-  },
-  {
    "id": "863b816374e2",
    "s": "serio",
    "c": "Mondo",
@@ -1893,7 +1737,7 @@
    "s": "serio",
    "c": "Mondo",
    "f": "Euronews",
-   "t": "Macron nel suo ultimo discorso di fine anno: 'La storia giudicherà i miei dieci anni all'Eliseo'",
+   "t": "Macron nel suo ultimo discorso di fine anno: \"La storia giudicherà i miei dieci anni all'Eliseo\"",
    "d": "Macron, eletto per la prima volta nel 2017 e rieletto nel 2022, dovrebbe lasciare l'incarico a un successore in maggio. Le elezioni presidenziali francesi sono…",
    "u": "https://it.euronews.com/2027/01/01/macron-nel-suo-ultimo-discorso-di-fine-anno-la-storia-giudichera-i-miei-dieci-anni-allelis",
    "p": "2027-01-01T07:09:48+00:00",
@@ -1985,50 +1829,38 @@
    "yt": ""
   },
   {
-   "id": "bc57de4a2684",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "Euronews",
-   "t": "Nuova Zelanda entra nel 2027: fuochi d'artificio sulla Sky Tower di Auckland",
-   "d": "La Sky Tower di Auckland si è illuminata con colori cangianti e fuochi d'artificio, mentre la Nuova Zelanda è stata tra i primi Paesi a festeggiare il 2027 con…",
-   "u": "https://it.euronews.com/video/2026/12/31/nuova-zelanda-entra-nel-2027-fuochi-dartificio-sulla-sky-tower-di-auckland",
-   "p": "2026-12-31T13:40:42+00:00",
+   "id": "a621cea105b4",
+   "s": "faceto",
+   "c": "Gossip e TV",
+   "f": "Biccy",
+   "t": "Tristan Schukraft: “Ho 6 fidanzati e un assistente per gestirli tutti”",
+   "d": "Tristan Schukraft è un noto imprenditore americano fondatore di MISTR, una piattaforma specializzata nello screening e nella fornitura della PrEP negli Stati…",
+   "u": "https://www.biccy.it/tristan-schukraft-6-fidanzati/",
+   "p": "2027-01-02T00:55:56+00:00",
    "img": "",
    "yt": ""
   },
   {
-   "id": "c091489be08c",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "Euronews",
-   "t": "Sydney Harbour, grandi folle per i fuochi d'artificio di Capodanno",
-   "d": "Nonostante la pioggia, folle si sono radunate a Sydney Harbour per assicurarsi un posto allo spettacolo di fuochi d’artificio di Capodanno, lungo 12 minuti…",
-   "u": "https://it.euronews.com/video/2026/12/31/sydney-harbour-grandi-folle-per-i-fuochi-dartificio-di-capodanno",
-   "p": "2026-12-31T13:06:51+00:00",
+   "id": "cc0ee6995fa5",
+   "s": "faceto",
+   "c": "Gossip e TV",
+   "f": "Biccy",
+   "t": "Diaco, multa e compensi decurtati dalla Rai: le nuove indiscrezioni e l’intervento del Codacons",
+   "d": "A distanza di due mesi dall’intervista di Alberto Ravagnani il caso di Pierluigi Diaco è ancora aperto e lo stesso conduttore lo scorso 30 dicembre ha…",
+   "u": "https://www.biccy.it/diaco-multa-compensi-decurtati-dalla-rai/",
+   "p": "2027-01-02T00:36:40+00:00",
    "img": "",
    "yt": ""
   },
   {
-   "id": "cee1355f3676",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "Euronews",
-   "t": "Media Usa: Trump valuta nuovi attacchi all'Iran dopo il bombardamento a Cuba",
-   "d": "Sebbene le principali operazioni di combattimento tra Usa e Iran siano sospese da alcuni mesi, nella regione si registrano tensioni legate al conflitto, tra…",
-   "u": "https://it.euronews.com/2026/12/31/media-usa-trump-valuta-nuovi-attacchi-alliran-dopo-il-bombardamento-a-cuba",
-   "p": "2026-12-31T10:46:14+00:00",
-   "img": "",
-   "yt": ""
-  },
-  {
-   "id": "016ac7a18f5b",
-   "s": "serio",
-   "c": "Mondo",
-   "f": "Euronews",
-   "t": "L'ambasciata degli Stati Uniti a L'Avana invita i propri cittadini a lasciare Cuba",
-   "d": "L'ambasciata ha raccomandato di rimanere al riparo e a considerare di lasciare l'isola. Media Usa rivelano che, secondo la Cia, i droni cubani non potevano…",
-   "u": "https://it.euronews.com/2026/12/31/lambasciata-degli-stati-uniti-a-lavana-invita-i-propri-cittadini-a-lasciare-cuba",
-   "p": "2026-12-31T10:05:50+00:00",
+   "id": "97fc748cc0bb",
+   "s": "faceto",
+   "c": "Gossip e TV",
+   "f": "Biccy",
+   "t": "Erica Martinelli: “Non trovo giusto che Diaco venga riammesso in Rai”",
+   "d": "Sono passati due mesi da quando Pierluigi Diaco ha intervistato Alberto Ravagnani a BellaMa‘, insistendo per conoscere il suo orientamento. Negli ultimi giorni…",
+   "u": "https://www.biccy.it/erica-martinelli-diaco/",
+   "p": "2027-01-02T00:14:24+00:00",
    "img": "",
    "yt": ""
   },
@@ -2201,42 +2033,6 @@
    "yt": ""
   },
   {
-   "id": "3a8e1de26651",
-   "s": "faceto",
-   "c": "Gossip e TV",
-   "f": "Biccy",
-   "t": "GF Vip 10, Selvaggia Lucarelli torna come opinionista: “Ho un contratto”",
-   "d": "Il GF Vip 10 tornerà con molta probabilità la prossima primavera per continuare la staffetta voluta da Pier Silvio Berlusconi delle due edizioni annue della…",
-   "u": "https://www.biccy.it/gf-vip-10-selvaggia-lucarelli-opinionista/",
-   "p": "2026-12-30T01:38:27+00:00",
-   "img": "",
-   "yt": ""
-  },
-  {
-   "id": "07bb1aaab626",
-   "s": "faceto",
-   "c": "Gossip e TV",
-   "f": "Biccy",
-   "t": "“L’Isola dei Famosi c’è”, cosa ha scritto Selvaggia Lucarelli sulla sua newsletter",
-   "d": "“L’Isola dei Famosi c’è“. Lo ha scritto Selvaggia Lucarelli nella sua newsletter, arrivata con 24 ore di ritardo a causa di un imprevisto personale che aveva…",
-   "u": "https://www.biccy.it/isola-dei-famosi-selvaggia-lucarelli-newsletter/",
-   "p": "2026-12-30T00:57:36+00:00",
-   "img": "",
-   "yt": ""
-  },
-  {
-   "id": "538720bb62bc",
-   "s": "faceto",
-   "c": "Gossip e TV",
-   "f": "Biccy",
-   "t": "Gabriele Ghione debutta in tv: i suoi talenti speciali, le differenze col padre e i piani per il futuro",
-   "d": "21 anni, alto 1,95, castano con gli occhi chiari, Gabriele Ghione sembra l’incarnazione di un principe Disney, già tre anni fa noi di Biccy l’avevamo notato e…",
-   "u": "https://www.biccy.it/gabriele-ghione-debutta-in-tv-talenti-e-futuro/",
-   "p": "2026-12-29T23:10:00+00:00",
-   "img": "",
-   "yt": ""
-  },
-  {
    "id": "efd9e65f8e83",
    "s": "faceto",
    "c": "Gossip e TV",
@@ -2369,17 +2165,42 @@
    "yt": ""
   },
   {
+   "id": "fc8b7ec607a9",
+   "s": "tech",
+   "c": "Tendenze",
+   "f": "Hacker News",
+   "t": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
+   "d": "154 punti, 48 commenti",
+   "u": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
+   "p": "2027-01-01T20:14:16+00:00",
+   "img": "",
+   "yt": "",
+   "n": 154,
+   "fonti": [
+    {
+     "f": "Hacker News",
+     "u": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
+     "l": "Leggi l’articolo"
+    },
+    {
+     "f": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=51151577",
+     "l": "Commenti su Hacker News"
+    }
+   ]
+  },
+  {
    "id": "cf0de158900a",
    "s": "tech",
    "c": "Tendenze",
    "f": "Hacker News",
    "t": "Tell HN: Travis CI shutting down by July 2027",
-   "d": "161 punti, 37 commenti",
+   "d": "325 punti, 87 commenti",
    "u": "https://news.ycombinator.com/item?id=51150413",
    "p": "2027-01-01T18:48:35+00:00",
    "img": "",
    "yt": "",
-   "n": 161,
+   "n": 325,
    "fonti": [
     {
      "f": "Hacker News",
@@ -2389,6 +2210,256 @@
     {
      "f": "Hacker News",
      "u": "https://news.ycombinator.com/item?id=51150413",
+     "l": "Commenti su Hacker News"
+    }
+   ]
+  },
+  {
+   "id": "2d6c79949b34",
+   "s": "tech",
+   "c": "Tendenze",
+   "f": "Hacker News",
+   "t": "TRELLIS.3",
+   "d": "686 punti, 231 commenti",
+   "u": "https://microsoft.github.io/TRELLIS.3/",
+   "p": "2027-01-01T17:06:58+00:00",
+   "img": "",
+   "yt": "",
+   "n": 686,
+   "fonti": [
+    {
+     "f": "Hacker News",
+     "u": "https://microsoft.github.io/TRELLIS.3/",
+     "l": "Leggi l’articolo"
+    },
+    {
+     "f": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=51148915",
+     "l": "Commenti su Hacker News"
+    }
+   ]
+  },
+  {
+   "id": "511a81fa11bc",
+   "s": "tech",
+   "c": "Tendenze",
+   "f": "Hacker News",
+   "t": "Newer Claude seems more willing to implement user tracking",
+   "d": "262 punti, 95 commenti",
+   "u": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+   "p": "2027-01-01T16:38:30+00:00",
+   "img": "",
+   "yt": "",
+   "n": 262,
+   "fonti": [
+    {
+     "f": "Hacker News",
+     "u": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+     "l": "Leggi l’articolo"
+    },
+    {
+     "f": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=51148557",
+     "l": "Commenti su Hacker News"
+    }
+   ]
+  },
+  {
+   "id": "ae1f821a8a66",
+   "s": "tech",
+   "c": "Tendenze",
+   "f": "Hacker News",
+   "t": "Chongqing on Cyberpunk 35mm",
+   "d": "207 punti, 54 commenti",
+   "u": "https://shellzine.net/chongqing-on-cyberpunk-35mm/",
+   "p": "2027-01-01T16:32:13+00:00",
+   "img": "",
+   "yt": "",
+   "n": 207,
+   "fonti": [
+    {
+     "f": "Hacker News",
+     "u": "https://shellzine.net/chongqing-on-cyberpunk-35mm/",
+     "l": "Leggi l’articolo"
+    },
+    {
+     "f": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=51148479",
+     "l": "Commenti su Hacker News"
+    }
+   ]
+  },
+  {
+   "id": "09e6e4c93d57",
+   "s": "tech",
+   "c": "Tendenze",
+   "f": "Hacker News",
+   "t": "What if the bottleneck is software demand, not supply?",
+   "d": "475 punti, 455 commenti",
+   "u": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+   "p": "2027-01-01T15:43:02+00:00",
+   "img": "",
+   "yt": "",
+   "n": 475,
+   "fonti": [
+    {
+     "f": "Hacker News",
+     "u": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+     "l": "Leggi l’articolo"
+    },
+    {
+     "f": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=51147917",
+     "l": "Commenti su Hacker News"
+    }
+   ]
+  },
+  {
+   "id": "0d418c92aa20",
+   "s": "tech",
+   "c": "Tendenze",
+   "f": "Hacker News",
+   "t": "The frustrations of Show HN in the AI age",
+   "d": "295 punti, 183 commenti",
+   "u": "https://timjansen.id/p/feed/post/21",
+   "p": "2027-01-01T15:42:20+00:00",
+   "img": "",
+   "yt": "",
+   "n": 295,
+   "fonti": [
+    {
+     "f": "Hacker News",
+     "u": "https://timjansen.id/p/feed/post/21",
+     "l": "Leggi l’articolo"
+    },
+    {
+     "f": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=51147905",
+     "l": "Commenti su Hacker News"
+    }
+   ]
+  },
+  {
+   "id": "0cd76b46ab14",
+   "s": "tech",
+   "c": "Tendenze",
+   "f": "Hacker News",
+   "t": "Ask HN: What tools are you using to avoid AI lock in?",
+   "d": "272 punti, 250 commenti",
+   "u": "https://news.ycombinator.com/item?id=51147014",
+   "p": "2027-01-01T14:12:19+00:00",
+   "img": "",
+   "yt": "",
+   "n": 272,
+   "fonti": [
+    {
+     "f": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=51147014",
+     "l": "Leggi l’articolo"
+    },
+    {
+     "f": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=51147014",
+     "l": "Commenti su Hacker News"
+    }
+   ]
+  },
+  {
+   "id": "fd7000602dea",
+   "s": "tech",
+   "c": "Tendenze",
+   "f": "Hacker News",
+   "t": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+   "d": "168 punti, 94 commenti",
+   "u": "https://ooopsie.dev/",
+   "p": "2027-01-01T13:29:19+00:00",
+   "img": "",
+   "yt": "",
+   "n": 168,
+   "fonti": [
+    {
+     "f": "Hacker News",
+     "u": "https://ooopsie.dev/",
+     "l": "Leggi l’articolo"
+    },
+    {
+     "f": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=51146566",
+     "l": "Commenti su Hacker News"
+    }
+   ]
+  },
+  {
+   "id": "a4b09ac8ea2b",
+   "s": "tech",
+   "c": "Tendenze",
+   "f": "Hacker News",
+   "t": "Ask HN: What career will you switch to when AI replaces developers?",
+   "d": "416 punti, 875 commenti",
+   "u": "https://news.ycombinator.com/item?id=51146328",
+   "p": "2027-01-01T13:04:49+00:00",
+   "img": "",
+   "yt": "",
+   "n": 416,
+   "fonti": [
+    {
+     "f": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=51146328",
+     "l": "Leggi l’articolo"
+    },
+    {
+     "f": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=51146328",
+     "l": "Commenti su Hacker News"
+    }
+   ]
+  },
+  {
+   "id": "a6a0e07060c5",
+   "s": "tech",
+   "c": "Tendenze",
+   "f": "Hacker News",
+   "t": "localhost has automatic subdomains",
+   "d": "886 punti, 199 commenti",
+   "u": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+   "p": "2027-01-01T12:46:10+00:00",
+   "img": "",
+   "yt": "",
+   "n": 886,
+   "fonti": [
+    {
+     "f": "Hacker News",
+     "u": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+     "l": "Leggi l’articolo"
+    },
+    {
+     "f": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=51146184",
+     "l": "Commenti su Hacker News"
+    }
+   ]
+  },
+  {
+   "id": "90f724a692a3",
+   "s": "tech",
+   "c": "Tendenze",
+   "f": "Hacker News",
+   "t": "River-1-Base: 2.66T-parameter open-weight model",
+   "d": "1083 punti, 263 commenti",
+   "u": "https://river.ai/river-1-base",
+   "p": "2026-12-31T18:35:42+00:00",
+   "img": "",
+   "yt": "",
+   "n": 1083,
+   "fonti": [
+    {
+     "f": "Hacker News",
+     "u": "https://river.ai/river-1-base",
+     "l": "Leggi l’articolo"
+    },
+    {
+     "f": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=51136885",
      "l": "Commenti su Hacker News"
     }
    ]
@@ -2444,131 +2515,6 @@
    ]
   },
   {
-   "id": "2d6c79949b34",
-   "s": "tech",
-   "c": "Tendenze",
-   "f": "Hacker News",
-   "t": "TRELLIS.3",
-   "d": "402 punti, 129 commenti",
-   "u": "https://microsoft.github.io/TRELLIS.3/",
-   "p": "2027-01-01T17:06:58+00:00",
-   "img": "",
-   "yt": "",
-   "n": 402,
-   "fonti": [
-    {
-     "f": "Hacker News",
-     "u": "https://microsoft.github.io/TRELLIS.3/",
-     "l": "Leggi l’articolo"
-    },
-    {
-     "f": "Hacker News",
-     "u": "https://news.ycombinator.com/item?id=51148915",
-     "l": "Commenti su Hacker News"
-    }
-   ]
-  },
-  {
-   "id": "511a81fa11bc",
-   "s": "tech",
-   "c": "Tendenze",
-   "f": "Hacker News",
-   "t": "Newer Claude seems more willing to implement user tracking",
-   "d": "178 punti, 53 commenti",
-   "u": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
-   "p": "2027-01-01T16:38:30+00:00",
-   "img": "",
-   "yt": "",
-   "n": 178,
-   "fonti": [
-    {
-     "f": "Hacker News",
-     "u": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
-     "l": "Leggi l’articolo"
-    },
-    {
-     "f": "Hacker News",
-     "u": "https://news.ycombinator.com/item?id=51148557",
-     "l": "Commenti su Hacker News"
-    }
-   ]
-  },
-  {
-   "id": "ae1f821a8a66",
-   "s": "tech",
-   "c": "Tendenze",
-   "f": "Hacker News",
-   "t": "Chongqing on Cyberpunk 35mm",
-   "d": "159 punti, 34 commenti",
-   "u": "https://shellzine.net/chongqing-on-cyberpunk-35mm/",
-   "p": "2027-01-01T16:32:13+00:00",
-   "img": "",
-   "yt": "",
-   "n": 159,
-   "fonti": [
-    {
-     "f": "Hacker News",
-     "u": "https://shellzine.net/chongqing-on-cyberpunk-35mm/",
-     "l": "Leggi l’articolo"
-    },
-    {
-     "f": "Hacker News",
-     "u": "https://news.ycombinator.com/item?id=51148479",
-     "l": "Commenti su Hacker News"
-    }
-   ]
-  },
-  {
-   "id": "09e6e4c93d57",
-   "s": "tech",
-   "c": "Tendenze",
-   "f": "Hacker News",
-   "t": "What if the bottleneck is software demand, not supply?",
-   "d": "272 punti, 293 commenti",
-   "u": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
-   "p": "2027-01-01T15:43:02+00:00",
-   "img": "",
-   "yt": "",
-   "n": 272,
-   "fonti": [
-    {
-     "f": "Hacker News",
-     "u": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
-     "l": "Leggi l’articolo"
-    },
-    {
-     "f": "Hacker News",
-     "u": "https://news.ycombinator.com/item?id=51147917",
-     "l": "Commenti su Hacker News"
-    }
-   ]
-  },
-  {
-   "id": "0d418c92aa20",
-   "s": "tech",
-   "c": "Tendenze",
-   "f": "Hacker News",
-   "t": "The frustrations of Show HN in the AI age",
-   "d": "205 punti, 136 commenti",
-   "u": "https://timjansen.id/p/feed/post/21",
-   "p": "2027-01-01T15:42:20+00:00",
-   "img": "",
-   "yt": "",
-   "n": 205,
-   "fonti": [
-    {
-     "f": "Hacker News",
-     "u": "https://timjansen.id/p/feed/post/21",
-     "l": "Leggi l’articolo"
-    },
-    {
-     "f": "Hacker News",
-     "u": "https://news.ycombinator.com/item?id=51147905",
-     "l": "Commenti su Hacker News"
-    }
-   ]
-  },
-  {
    "id": "6f442c8be207",
    "s": "tech",
    "c": "Tendenze",
@@ -2589,56 +2535,6 @@
     {
      "f": "Hacker News",
      "u": "https://news.ycombinator.com/item?id=51147543",
-     "l": "Commenti su Hacker News"
-    }
-   ]
-  },
-  {
-   "id": "a4b09ac8ea2b",
-   "s": "tech",
-   "c": "Tendenze",
-   "f": "Hacker News",
-   "t": "Ask HN: What career will you switch to when AI replaces developers?",
-   "d": "245 punti, 524 commenti",
-   "u": "https://news.ycombinator.com/item?id=51146328",
-   "p": "2027-01-01T13:04:49+00:00",
-   "img": "",
-   "yt": "",
-   "n": 245,
-   "fonti": [
-    {
-     "f": "Hacker News",
-     "u": "https://news.ycombinator.com/item?id=51146328",
-     "l": "Leggi l’articolo"
-    },
-    {
-     "f": "Hacker News",
-     "u": "https://news.ycombinator.com/item?id=51146328",
-     "l": "Commenti su Hacker News"
-    }
-   ]
-  },
-  {
-   "id": "a6a0e07060c5",
-   "s": "tech",
-   "c": "Tendenze",
-   "f": "Hacker News",
-   "t": "localhost has automatic subdomains",
-   "d": "737 punti, 163 commenti",
-   "u": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
-   "p": "2027-01-01T12:46:10+00:00",
-   "img": "",
-   "yt": "",
-   "n": 737,
-   "fonti": [
-    {
-     "f": "Hacker News",
-     "u": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
-     "l": "Leggi l’articolo"
-    },
-    {
-     "f": "Hacker News",
-     "u": "https://news.ycombinator.com/item?id=51146184",
      "l": "Commenti su Hacker News"
     }
    ]
@@ -2714,31 +2610,6 @@
     {
      "f": "Hacker News",
      "u": "https://news.ycombinator.com/item?id=51143406",
-     "l": "Commenti su Hacker News"
-    }
-   ]
-  },
-  {
-   "id": "90f724a692a3",
-   "s": "tech",
-   "c": "Tendenze",
-   "f": "Hacker News",
-   "t": "River-1-Base: 2.66T-parameter open-weight model",
-   "d": "1050 punti, 261 commenti",
-   "u": "https://river.ai/river-1-base",
-   "p": "2026-12-31T18:35:42+00:00",
-   "img": "",
-   "yt": "",
-   "n": 1050,
-   "fonti": [
-    {
-     "f": "Hacker News",
-     "u": "https://river.ai/river-1-base",
-     "l": "Leggi l’articolo"
-    },
-    {
-     "f": "Hacker News",
-     "u": "https://news.ycombinator.com/item?id=51136885",
      "l": "Commenti su Hacker News"
     }
    ]
@@ -3844,106 +3715,6 @@
    ]
   },
   {
-   "id": "46ddb5d571c3",
-   "s": "tech",
-   "c": "Tendenze",
-   "f": "Hacker News",
-   "t": "Happy 17th Birthday to Krebsonsecurity.com",
-   "d": "302 punti, 24 commenti",
-   "u": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
-   "p": "2026-12-29T23:33:38+00:00",
-   "img": "",
-   "yt": "",
-   "n": 302,
-   "fonti": [
-    {
-     "f": "Hacker News",
-     "u": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
-     "l": "Leggi l’articolo"
-    },
-    {
-     "f": "Hacker News",
-     "u": "https://news.ycombinator.com/item?id=51111927",
-     "l": "Commenti su Hacker News"
-    }
-   ]
-  },
-  {
-   "id": "a94292768676",
-   "s": "tech",
-   "c": "Tendenze",
-   "f": "Hacker News",
-   "t": "Why is everyone making the same game?",
-   "d": "616 punti, 416 commenti",
-   "u": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
-   "p": "2026-12-29T22:09:08+00:00",
-   "img": "",
-   "yt": "",
-   "n": 616,
-   "fonti": [
-    {
-     "f": "Hacker News",
-     "u": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
-     "l": "Leggi l’articolo"
-    },
-    {
-     "f": "Hacker News",
-     "u": "https://news.ycombinator.com/item?id=51110905",
-     "l": "Commenti su Hacker News"
-    }
-   ]
-  },
-  {
-   "id": "5f3bfd0ce70c",
-   "s": "tech",
-   "c": "Tendenze",
-   "f": "Hacker News",
-   "t": "String operations are evil",
-   "d": "206 punti, 100 commenti",
-   "u": "https://boppreh.com/strings",
-   "p": "2026-12-29T21:29:12+00:00",
-   "img": "",
-   "yt": "",
-   "n": 206,
-   "fonti": [
-    {
-     "f": "Hacker News",
-     "u": "https://boppreh.com/strings",
-     "l": "Leggi l’articolo"
-    },
-    {
-     "f": "Hacker News",
-     "u": "https://news.ycombinator.com/item?id=51110347",
-     "l": "Commenti su Hacker News"
-    }
-   ]
-  },
-  {
-   "id": "3935416eb397",
-   "s": "tech",
-   "c": "Tendenze",
-   "f": "Hacker News",
-   "t": "ChatGPT is not your friend",
-   "d": "166 punti, 180 commenti",
-   "u": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
-   "p": "2026-12-30T01:09:28+00:00",
-   "img": "",
-   "yt": "",
-   "n": 166,
-   "fonti": [
-    {
-     "f": "Hacker News",
-     "u": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
-     "l": "Leggi l’articolo"
-    },
-    {
-     "f": "Hacker News",
-     "u": "https://news.ycombinator.com/item?id=51112813",
-     "l": "Commenti su Hacker News"
-    }
-   ]
-  },
-  {
    "id": "141e9de57286",
    "s": "tech",
    "c": "AI",
@@ -3988,30 +3759,6 @@
    "d": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
    "u": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
    "p": "2026-12-30T15:27:00+00:00",
-   "img": "",
-   "yt": ""
-  },
-  {
-   "id": "fe00794231f4",
-   "s": "tech",
-   "c": "AI",
-   "f": "TechCrunch",
-   "t": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
-   "d": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
-   "u": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
-   "p": "2026-12-30T00:02:26+00:00",
-   "img": "",
-   "yt": ""
-  },
-  {
-   "id": "64ebc72ed8fe",
-   "s": "tech",
-   "c": "AI",
-   "f": "TechCrunch",
-   "t": "We dug, we pestered, we published: our favorite scoops of 2026",
-   "d": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
-   "u": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
-   "p": "2026-12-29T23:23:56+00:00",
    "img": "",
    "yt": ""
   },
@@ -5060,6 +4807,30 @@
    "yt": "WZBZunKLioQ"
   },
   {
+   "id": "8d8ed85bd9ac",
+   "s": "faceto",
+   "c": "Comici dal mondo",
+   "f": "Dry Bar Comedy",
+   "t": "1 Hour of The Best Jokes of 2026 | Dry Bar Comedy",
+   "d": "",
+   "u": "https://www.youtube.com/watch?v=yU-p9m8eS1A",
+   "p": "2027-01-02T01:38:47+00:00",
+   "img": "https://i.ytimg.com/vi/yU-p9m8eS1A/hqdefault.jpg",
+   "yt": "yU-p9m8eS1A"
+  },
+  {
+   "id": "3e5690508538",
+   "s": "faceto",
+   "c": "Comici dal mondo",
+   "f": "Dry Bar Comedy",
+   "t": "NAKED In My SON'S Livingroom #comedy #laugher #standupcomedy",
+   "d": "",
+   "u": "https://www.youtube.com/shorts/wrrpFAGb_QA",
+   "p": "2027-01-01T21:00:10+00:00",
+   "img": "https://i.ytimg.com/vi/wrrpFAGb_QA/hqdefault.jpg",
+   "yt": "wrrpFAGb_QA"
+  },
+  {
    "id": "2d732a89d6d5",
    "s": "faceto",
    "c": "Comici dal mondo",
@@ -5312,48 +5083,6 @@
    "yt": "8DBPEK8Xt50"
   },
   {
-   "id": "1e9160635e05",
-   "s": "tech",
-   "c": "GitHub",
-   "f": "GitHub",
-   "t": "anomalyco/bloodshot",
-   "d": "A code-first film studio written in Blood",
-   "u": "https://github.com/anomalyco/bloodshot",
-   "p": "2026-12-25T22:13:37+00:00",
-   "img": "",
-   "yt": "",
-   "n": 9019,
-   "lang": "C",
-   "fonti": [
-    {
-     "f": "GitHub",
-     "u": "https://github.com/anomalyco/bloodshot",
-     "l": "Apri su GitHub"
-    }
-   ]
-  },
-  {
-   "id": "4d00409c33c8",
-   "s": "tech",
-   "c": "GitHub",
-   "f": "GitHub",
-   "t": "context-dot-dev/blood-browser",
-   "d": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
-   "u": "https://github.com/context-dot-dev/blood-browser",
-   "p": "2026-12-25T22:36:33+00:00",
-   "img": "",
-   "yt": "",
-   "n": 6307,
-   "lang": "JavaScript",
-   "fonti": [
-    {
-     "f": "GitHub",
-     "u": "https://github.com/context-dot-dev/blood-browser",
-     "l": "Apri su GitHub"
-    }
-   ]
-  },
-  {
    "id": "db0a538f20fa",
    "s": "tech",
    "c": "GitHub",
@@ -5364,33 +5093,12 @@
    "p": "2026-12-28T04:20:34+00:00",
    "img": "",
    "yt": "",
-   "n": 5246,
+   "n": 5430,
    "lang": "Rust",
    "fonti": [
     {
      "f": "GitHub",
      "u": "https://github.com/zhinea/tinydroid",
-     "l": "Apri su GitHub"
-    }
-   ]
-  },
-  {
-   "id": "9f2017ab1b4e",
-   "s": "tech",
-   "c": "GitHub",
-   "f": "GitHub",
-   "t": "everettjf/PocketNT",
-   "d": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
-   "u": "https://github.com/everettjf/PocketNT",
-   "p": "2026-12-26T01:02:34+00:00",
-   "img": "",
-   "yt": "",
-   "n": 5150,
-   "lang": "C++",
-   "fonti": [
-    {
-     "f": "GitHub",
-     "u": "https://github.com/everettjf/PocketNT",
      "l": "Apri su GitHub"
     }
    ]
@@ -5406,12 +5114,33 @@
    "p": "2026-12-30T17:21:59+00:00",
    "img": "",
    "yt": "",
-   "n": 5133,
+   "n": 5325,
    "lang": "Python",
    "fonti": [
     {
      "f": "GitHub",
      "u": "https://github.com/DeadInternetStudios/wet-pixels",
+     "l": "Apri su GitHub"
+    }
+   ]
+  },
+  {
+   "id": "9f2017ab1b4e",
+   "s": "tech",
+   "c": "GitHub",
+   "f": "GitHub",
+   "t": "everettjf/PocketNT",
+   "d": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
+   "u": "https://github.com/everettjf/PocketNT",
+   "p": "2026-12-26T01:02:34+00:00",
+   "img": "",
+   "yt": "",
+   "n": 5273,
+   "lang": "C++",
+   "fonti": [
+    {
+     "f": "GitHub",
+     "u": "https://github.com/everettjf/PocketNT",
      "l": "Apri su GitHub"
     }
    ]
@@ -5427,7 +5156,7 @@
    "p": "2026-12-28T08:05:24+00:00",
    "img": "",
    "yt": "",
-   "n": 3616,
+   "n": 3645,
    "lang": "Kotlin",
    "fonti": [
     {
@@ -5448,7 +5177,7 @@
    "p": "2026-12-29T06:10:22+00:00",
    "img": "",
    "yt": "",
-   "n": 3124,
+   "n": 3148,
    "lang": "Lean",
    "fonti": [
     {
@@ -5469,33 +5198,12 @@
    "p": "2026-12-29T07:20:14+00:00",
    "img": "",
    "yt": "",
-   "n": 2441,
+   "n": 2534,
    "lang": "Python",
    "fonti": [
     {
      "f": "GitHub",
      "u": "https://github.com/mino-minomushi/NatuPy",
-     "l": "Apri su GitHub"
-    }
-   ]
-  },
-  {
-   "id": "439431158980",
-   "s": "tech",
-   "c": "GitHub",
-   "f": "GitHub",
-   "t": "rysana-os/ftlc",
-   "d": "FTLC is a C and C++ compiler",
-   "u": "https://github.com/rysana-os/ftlc",
-   "p": "2026-12-25T16:00:50+00:00",
-   "img": "",
-   "yt": "",
-   "n": 2324,
-   "lang": "C++",
-   "fonti": [
-    {
-     "f": "GitHub",
-     "u": "https://github.com/rysana-os/ftlc",
      "l": "Apri su GitHub"
     }
    ]
@@ -5511,7 +5219,7 @@
    "p": "2026-12-28T20:59:58+00:00",
    "img": "",
    "yt": "",
-   "n": 2187,
+   "n": 2481,
    "lang": "JavaScript",
    "fonti": [
     {
@@ -5532,7 +5240,7 @@
    "p": "2026-12-29T09:47:29+00:00",
    "img": "",
    "yt": "",
-   "n": 2172,
+   "n": 2176,
    "lang": "TypeScript",
    "fonti": [
     {
@@ -5553,54 +5261,12 @@
    "p": "2026-12-29T14:47:44+00:00",
    "img": "",
    "yt": "",
-   "n": 1994,
+   "n": 2122,
    "lang": "",
    "fonti": [
     {
      "f": "GitHub",
      "u": "https://github.com/anomalyco/bleed",
-     "l": "Apri su GitHub"
-    }
-   ]
-  },
-  {
-   "id": "3fb5b2fcc8e2",
-   "s": "tech",
-   "c": "GitHub",
-   "f": "GitHub",
-   "t": "brocketdesign/cat-cursor",
-   "d": "Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style.",
-   "u": "https://github.com/brocketdesign/cat-cursor",
-   "p": "2026-12-25T02:53:11+00:00",
-   "img": "",
-   "yt": "",
-   "n": 1893,
-   "lang": "Swift",
-   "fonti": [
-    {
-     "f": "GitHub",
-     "u": "https://github.com/brocketdesign/cat-cursor",
-     "l": "Apri su GitHub"
-    }
-   ]
-  },
-  {
-   "id": "ed9446347bd7",
-   "s": "tech",
-   "c": "GitHub",
-   "f": "GitHub",
-   "t": "AliSharjeell/BUADive",
-   "d": "an Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task",
-   "u": "https://github.com/AliSharjeell/BUADive",
-   "p": "2026-12-25T15:26:17+00:00",
-   "img": "",
-   "yt": "",
-   "n": 1642,
-   "lang": "Rust",
-   "fonti": [
-    {
-     "f": "GitHub",
-     "u": "https://github.com/AliSharjeell/BUADive",
      "l": "Apri su GitHub"
     }
    ]
@@ -5616,33 +5282,12 @@
    "p": "2026-12-28T08:46:30+00:00",
    "img": "",
    "yt": "",
-   "n": 1466,
+   "n": 1485,
    "lang": "C++",
    "fonti": [
     {
      "f": "GitHub",
      "u": "https://github.com/WindySha/WinDroid",
-     "l": "Apri su GitHub"
-    }
-   ]
-  },
-  {
-   "id": "0a9119849d3c",
-   "s": "tech",
-   "c": "GitHub",
-   "f": "GitHub",
-   "t": "andrewtdiz/anime-pilot",
-   "d": "An anime character built from code in Clay Engine",
-   "u": "https://github.com/andrewtdiz/anime-pilot",
-   "p": "2026-12-26T03:51:49+00:00",
-   "img": "",
-   "yt": "",
-   "n": 1412,
-   "lang": "TypeScript",
-   "fonti": [
-    {
-     "f": "GitHub",
-     "u": "https://github.com/andrewtdiz/anime-pilot",
      "l": "Apri su GitHub"
     }
    ]
@@ -5658,7 +5303,7 @@
    "p": "2026-12-28T21:47:40+00:00",
    "img": "",
    "yt": "",
-   "n": 1380,
+   "n": 1425,
    "lang": "C",
    "fonti": [
     {
@@ -5669,22 +5314,22 @@
    ]
   },
   {
-   "id": "146fab376b0a",
+   "id": "0a9119849d3c",
    "s": "tech",
    "c": "GitHub",
    "f": "GitHub",
-   "t": "EddizEge/nobody",
-   "d": "A man who does not exist, drawn live in your browser. Pull his cheek, splash him, make it snow, or drag him from 8 to 90. TypeScript, WebGPU and Web Audio: no image files, no 3D scans.",
-   "u": "https://github.com/EddizEge/nobody",
-   "p": "2026-12-27T20:51:38+00:00",
+   "t": "andrewtdiz/anime-pilot",
+   "d": "An anime character built from code in Clay Engine",
+   "u": "https://github.com/andrewtdiz/anime-pilot",
+   "p": "2026-12-26T03:51:49+00:00",
    "img": "",
    "yt": "",
-   "n": 1295,
+   "n": 1423,
    "lang": "TypeScript",
    "fonti": [
     {
      "f": "GitHub",
-     "u": "https://github.com/EddizEge/nobody",
+     "u": "https://github.com/andrewtdiz/anime-pilot",
      "l": "Apri su GitHub"
     }
    ]
@@ -5700,7 +5345,7 @@
    "p": "2026-12-30T14:23:02+00:00",
    "img": "",
    "yt": "",
-   "n": 1258,
+   "n": 1304,
    "lang": "Assembly",
    "fonti": [
     {
@@ -5711,43 +5356,22 @@
    ]
   },
   {
-   "id": "d482660733f2",
+   "id": "146fab376b0a",
    "s": "tech",
    "c": "GitHub",
    "f": "GitHub",
-   "t": "SenmuuuuW/dsh-Grind",
-   "d": "DSH-Grind：DeepSeek Harness 的白板导师。没懂的地方圈住就能问，听完换你讲一遍。",
-   "u": "https://github.com/SenmuuuuW/dsh-Grind",
-   "p": "2026-12-25T02:58:40+00:00",
+   "t": "EddizEge/nobody",
+   "d": "A man who does not exist, drawn live in your browser. Pull his cheek, splash him, make it snow, or drag him from 8 to 90. TypeScript, WebGPU and Web Audio: no image files, no 3D scans.",
+   "u": "https://github.com/EddizEge/nobody",
+   "p": "2026-12-27T20:51:38+00:00",
    "img": "",
    "yt": "",
-   "n": 1256,
+   "n": 1303,
    "lang": "TypeScript",
    "fonti": [
     {
      "f": "GitHub",
-     "u": "https://github.com/SenmuuuuW/dsh-Grind",
-     "l": "Apri su GitHub"
-    }
-   ]
-  },
-  {
-   "id": "427dee385911",
-   "s": "tech",
-   "c": "GitHub",
-   "f": "GitHub",
-   "t": "Revealer-team/Terminus",
-   "d": "",
-   "u": "https://github.com/Revealer-team/Terminus",
-   "p": "2026-12-25T23:54:20+00:00",
-   "img": "",
-   "yt": "",
-   "n": 1236,
-   "lang": "Objective-C",
-   "fonti": [
-    {
-     "f": "GitHub",
-     "u": "https://github.com/Revealer-team/Terminus",
+     "u": "https://github.com/EddizEge/nobody",
      "l": "Apri su GitHub"
     }
    ]
@@ -5763,33 +5387,12 @@
    "p": "2026-12-30T10:28:40+00:00",
    "img": "",
    "yt": "",
-   "n": 1225,
+   "n": 1244,
    "lang": "Swift",
    "fonti": [
     {
      "f": "GitHub",
      "u": "https://github.com/AffPapa/Kaban",
-     "l": "Apri su GitHub"
-    }
-   ]
-  },
-  {
-   "id": "3cd06eb94c9c",
-   "s": "tech",
-   "c": "GitHub",
-   "f": "GitHub",
-   "t": "kklemon/gpucc",
-   "d": "An experimental fully GPU-based C compiler",
-   "u": "https://github.com/kklemon/gpucc",
-   "p": "2026-12-25T22:15:27+00:00",
-   "img": "",
-   "yt": "",
-   "n": 1212,
-   "lang": "Cuda",
-   "fonti": [
-    {
-     "f": "GitHub",
-     "u": "https://github.com/kklemon/gpucc",
      "l": "Apri su GitHub"
     }
    ]
@@ -5805,7 +5408,7 @@
    "p": "2026-12-28T07:09:24+00:00",
    "img": "",
    "yt": "",
-   "n": 1199,
+   "n": 1205,
    "lang": "JavaScript",
    "fonti": [
     {
@@ -5816,22 +5419,190 @@
    ]
   },
   {
-   "id": "dd51ae59ebff",
+   "id": "d4783cfc3bce",
    "s": "tech",
    "c": "GitHub",
    "f": "GitHub",
-   "t": "Spynovastaple/Lossless-Scaling-Desktop",
-   "d": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
-   "u": "https://github.com/Spynovastaple/Lossless-Scaling-Desktop",
-   "p": "2026-12-30T18:40:25+00:00",
+   "t": "yasirnoori/unslop-dashboard",
+   "d": "A Claude skill that turns a vibecoded dashboard into one that looks designed.",
+   "u": "https://github.com/yasirnoori/unslop-dashboard",
+   "p": "2026-12-31T07:01:02+00:00",
    "img": "",
    "yt": "",
-   "n": 1158,
+   "n": 1193,
+   "lang": "CSS",
+   "fonti": [
+    {
+     "f": "GitHub",
+     "u": "https://github.com/yasirnoori/unslop-dashboard",
+     "l": "Apri su GitHub"
+    }
+   ]
+  },
+  {
+   "id": "6396aec831b3",
+   "s": "tech",
+   "c": "GitHub",
+   "f": "GitHub",
+   "t": "xraymemory/shrooms.md",
+   "d": "LOG IN, TURN ON, FREAK OUT",
+   "u": "https://github.com/xraymemory/shrooms.md",
+   "p": "2026-12-30T15:46:02+00:00",
+   "img": "",
+   "yt": "",
+   "n": 1159,
+   "lang": "",
+   "fonti": [
+    {
+     "f": "GitHub",
+     "u": "https://github.com/xraymemory/shrooms.md",
+     "l": "Apri su GitHub"
+    }
+   ]
+  },
+  {
+   "id": "d49525397600",
+   "s": "tech",
+   "c": "GitHub",
+   "f": "GitHub",
+   "t": "Momentumicompact/Lossless-Scaling-Desktop",
+   "d": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+   "u": "https://github.com/Momentumicompact/Lossless-Scaling-Desktop",
+   "p": "2027-01-01T22:44:30+00:00",
+   "img": "",
+   "yt": "",
+   "n": 1150,
    "lang": "HTML",
    "fonti": [
     {
      "f": "GitHub",
-     "u": "https://github.com/Spynovastaple/Lossless-Scaling-Desktop",
+     "u": "https://github.com/Momentumicompact/Lossless-Scaling-Desktop",
+     "l": "Apri su GitHub"
+    }
+   ]
+  },
+  {
+   "id": "edacf543e5d6",
+   "s": "tech",
+   "c": "GitHub",
+   "f": "GitHub",
+   "t": "Dafenxz0/blooddesk",
+   "d": "Ultra-fast, memory-safe AnyDesk/RustDesk reimagined in Blood: 1.2 MB single binary, 5.4 MiB RAM, 64x64 dirty-tile codec, unified hbbs+hbbr server, formal pkg/verify proofs, and zero-install 60 FPS…",
+   "u": "https://github.com/Dafenxz0/blooddesk",
+   "p": "2026-12-26T23:14:01+00:00",
+   "img": "",
+   "yt": "",
+   "n": 1133,
+   "lang": "C",
+   "fonti": [
+    {
+     "f": "GitHub",
+     "u": "https://github.com/Dafenxz0/blooddesk",
+     "l": "Apri su GitHub"
+    }
+   ]
+  },
+  {
+   "id": "f25a177da434",
+   "s": "tech",
+   "c": "GitHub",
+   "f": "GitHub",
+   "t": "Accio-org/SkyCUA",
+   "d": "⚡ SkyCUA | Real-time computer use — act fast, think when needed.",
+   "u": "https://github.com/Accio-org/SkyCUA",
+   "p": "2026-12-30T15:14:54+00:00",
+   "img": "",
+   "yt": "",
+   "n": 1106,
+   "lang": "Python",
+   "fonti": [
+    {
+     "f": "GitHub",
+     "u": "https://github.com/Accio-org/SkyCUA",
+     "l": "Apri su GitHub"
+    }
+   ]
+  },
+  {
+   "id": "ae64f32aea00",
+   "s": "tech",
+   "c": "GitHub",
+   "f": "GitHub",
+   "t": "iagoesteevezz/toysRust",
+   "d": "A lightweight, drop-in replacement for Microsoft PowerToys, written in Rust: 42 Windows utilities in one tiny process.",
+   "u": "https://github.com/iagoesteevezz/toysRust",
+   "p": "2026-12-27T13:01:40+00:00",
+   "img": "",
+   "yt": "",
+   "n": 1098,
+   "lang": "Rust",
+   "fonti": [
+    {
+     "f": "GitHub",
+     "u": "https://github.com/iagoesteevezz/toysRust",
+     "l": "Apri su GitHub"
+    }
+   ]
+  },
+  {
+   "id": "1b6185bf3f97",
+   "s": "tech",
+   "c": "GitHub",
+   "f": "GitHub",
+   "t": "stlin256/paper-broadside",
+   "d": "岸舰导弹-向海军论文开炮！ | Paper Broadside · Open research evidence registry",
+   "u": "https://github.com/stlin256/paper-broadside",
+   "p": "2026-12-29T07:53:03+00:00",
+   "img": "",
+   "yt": "",
+   "n": 1052,
+   "lang": "JavaScript",
+   "fonti": [
+    {
+     "f": "GitHub",
+     "u": "https://github.com/stlin256/paper-broadside",
+     "l": "Apri su GitHub"
+    }
+   ]
+  },
+  {
+   "id": "e73853252f5a",
+   "s": "tech",
+   "c": "GitHub",
+   "f": "GitHub",
+   "t": "destacalestari56/wan-motion-review",
+   "d": "Best Free AI Image And Realistic Video Generation Tools: https://pornsamurai.com/",
+   "u": "https://github.com/destacalestari56/wan-motion-review",
+   "p": "2026-12-31T20:57:16+00:00",
+   "img": "",
+   "yt": "",
+   "n": 979,
+   "lang": "",
+   "fonti": [
+    {
+     "f": "GitHub",
+     "u": "https://github.com/destacalestari56/wan-motion-review",
+     "l": "Apri su GitHub"
+    }
+   ]
+  },
+  {
+   "id": "55e2426c90c1",
+   "s": "tech",
+   "c": "GitHub",
+   "f": "GitHub",
+   "t": "Ping-2o/lara-f2",
+   "d": "lara customization toolbox ported to the ANE kernel R/W exploit.",
+   "u": "https://github.com/Ping-2o/lara-f2",
+   "p": "2026-12-26T03:44:53+00:00",
+   "img": "",
+   "yt": "",
+   "n": 957,
+   "lang": "Objective-C",
+   "fonti": [
+    {
+     "f": "GitHub",
+     "u": "https://github.com/Ping-2o/lara-f2",
      "l": "Apri su GitHub"
     }
    ]
